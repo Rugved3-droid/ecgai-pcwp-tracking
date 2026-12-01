@@ -1,0 +1,9 @@
+ids with >1 BASELINE block: {'TRM127-RHC1': 2, 'TRM145-RHC1': 2, 'TRM281-RHC1': 2, 'TRM270-RHC1': 2, 'TRM244-RHC1': 2, 'TRM252-RHC1': 2, 'TRM176-RHC1': 2, 'TRM175-RHC1': 2} unique baseline ids 80
+EF per record: 71 HF status: {True: 83}
+bl RHC pressure median in [-30,+60]s vs tabulated PCWM: |diff|>5 mmHg n= 8 of 25 implausible(<0 or >80): ['TRM199-RHC1', 'TRM203-RHC1']
+vi RHC pressure median in [-30,+60]s vs tabulated PCWM: |diff|>5 mmHg n= 8 of 25 implausible(<0 or >80): ['TRM203-RHC1']
+implausible PCWHR (<45): ['TRM166-RHC1', 'TRM181-RHC1'] interval BL->VI min: {'count': 25.0, 'mean': 31.7, 'std': 16.5, 'min': 12.2, '25%': 19.1, '50%': 25.6, '75%': 42.1, 'max': 79.2}
+timestamps <90 s from a record edge: ['TRM181-RHC1', 'TRM243-RHC1', 'TRM255-RHC1', 'TRM276-RHC1']   <120 s (±2 min sensitivity infeasible): ['TRM181-RHC1', 'TRM203-RHC1', 'TRM243-RHC1', 'TRM248-RHC1', 'TRM255-RHC1', 'TRM276-RHC1']
+rho(interval,dPCWP) -0.106 rho(baseline PCWP,dPCWP) -0.465
+{18: 0.619, 24: 0.545, 25: 0.535} =min |rho| for 80% power, two-sided .05 (Fisher z)
+notes mention AF: 32 PPM/CRT/ICD: 55 of 83

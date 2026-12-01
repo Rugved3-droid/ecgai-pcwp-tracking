@@ -1,0 +1,69 @@
+D:\ecgai-pcwp-tracking\src\phase0_audit_open.py:13: UserWarning: Pandas doesn't allow columns to be created via a new attribute name - see https://pandas.pydata.org/pandas-docs/stable/indexing.html#attribute-access
+  p=pd.read_csv(X/"ptbxl_database.csv");p.scp=p.scp_codes.map(ast.literal_eval);c=pd.Series(collections.Counter(k for s in p.scp for k in s));print("PTBXL",len(p),p.patient_id.nunique());sc=pd.read_csv(X/"scp_statements.csv",index_col=0)
+(243, 11)
+['Unnamed: 0', 'sudoID', 'apple_loc_ECG_243', 'clinical_loc_ECG_243', 'gender_x', 'RestingECG_PatientDemographics_Race_', 'age_at_ecg', 'ethnic', 'RestingECG_OriginalRestingECGMeasurements_VentricularRate_', 'ecgAvgHR', 'Minutes_ABS_Btw_Clinical_Apple']
+                                                                                          0  ...                                        2
+Unnamed: 0                                                                              131  ...                                      133
+sudoID                                                                              PID_131  ...                                  PID_133
+apple_loc_ECG_243                                      AppleECGs_full_243/apple_ecg_132.npy  ...     AppleECGs_full_243/apple_ecg_134.npy
+clinical_loc_ECG_243                                ClinicalECGs_full_243/apple_ecg_132.npy  ...  ClinicalECGs_full_243/apple_ecg_134.npy
+gender_x                                                                               Male  ...                                     Male
+RestingECG_PatientDemographics_Race_                                              CAUCASIAN  ...                                CAUCASIAN
+age_at_ecg                                                                        23.364384  ...                                42.591781
+ethnic                                                   Non Spanish speaking, Non Hispanic  ...       Non Spanish speaking, Non Hispanic
+RestingECG_OriginalRestingECGMeasurements_Ventr...                                       71  ...                                       80
+ecgAvgHR                                                                               69.0  ...                                     86.0
+Minutes_ABS_Btw_Clinical_Apple                                                         64.2  ...                                    66.45
+
+[11 rows x 3 columns]
+                                                            count unique                                      top freq        mean        std        min        25%        50%        75%          max
+Unnamed: 0                                                  243.0    NaN                                      NaN  NaN  253.271605  71.091027      131.0      191.5      254.0      314.5        375.0
+sudoID                                                        243    243                                  PID_131    1         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+apple_loc_ECG_243                                             243    243     AppleECGs_full_243/apple_ecg_132.npy    1         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+clinical_loc_ECG_243                                          243    243  ClinicalECGs_full_243/apple_ecg_132.npy    1         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+gender_x                                                      243      2                                     Male  122         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+RestingECG_PatientDemographics_Race_                          243      3                                CAUCASIAN  200         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+age_at_ecg                                                  243.0    NaN                                      NaN  NaN   36.227228   9.843203  22.013699  28.657534  35.076712  42.560274    69.238356
+ethnic                                                        243      5       Non Spanish speaking, Non Hispanic  233         NaN        NaN        NaN        NaN        NaN        NaN          NaN
+RestingECG_OriginalRestingECGMeasurements_VentricularRate_  243.0    NaN                                      NaN  NaN   75.353909  13.399082       41.0       66.0       74.0       84.0        121.0
+ecgAvgHR                                                    243.0    NaN                                      NaN  NaN   76.423868  12.987174       47.0       67.5       76.0       84.0        121.0
+Minutes_ABS_Btw_Clinical_Apple                              243.0    NaN                                      NaN  NaN   64.698217  94.884801   2.466667  64.608333  65.966667       67.0  1378.666667
+AppleECGs_full_243 243 ['D:\\ecgai-pcwp-tracking\\data\\raw\\sjlife\\x\\SJLIFE-Paired-Clinical-and-Apple-Watch-ECG-Repository-main/AppleECGs_full_243\\apple_ecg_132.npy', 'D:\\ecgai-pcwp-tracking\\data\\raw\\sjlife\\x\\SJLIFE-Paired-Clinical-and-Apple-Watch-ECG-Repository-main/AppleECGs_full_243\\apple_ecg_133.npy'] Counter({((15360,), 'float64'): 243})
+               min          max          sd    nan   zero       mdiff
+count   243.000000   243.000000  243.000000  243.0  243.0  243.000000
+mean  -1029.942445  1291.201552  182.244540    0.0    0.0    2.047690
+std     988.861381   840.659360   88.820183    0.0    0.0    0.823313
+min   -6017.007324   244.788666   36.472707    0.0    0.0    0.638279
+25%   -1324.786316   748.748291  120.440260    0.0    0.0    1.574251
+50%    -648.675964  1097.507690  165.014466    0.0    0.0    1.878517
+75%    -368.269440  1535.605286  213.780055    0.0    0.0    2.481369
+max    -119.735939  5652.217773  553.223670    0.0    0.0    8.475647
+ClinicalECGs_full_243 243 ['D:\\ecgai-pcwp-tracking\\data\\raw\\sjlife\\x\\SJLIFE-Paired-Clinical-and-Apple-Watch-ECG-Repository-main/ClinicalECGs_full_243\\clinical_ecg_132.npy', 'D:\\ecgai-pcwp-tracking\\data\\raw\\sjlife\\x\\SJLIFE-Paired-Clinical-and-Apple-Watch-ECG-Repository-main/ClinicalECGs_full_243\\clinical_ecg_133.npy'] Counter({((1, 12, 5000), 'float64'): 243})
+              min         max          sd    nan        zero       mdiff
+count  243.000000  243.000000  243.000000  243.0  243.000000  243.000000
+mean  -259.495885  340.530864   35.941546    0.0    0.023534    1.236626
+std     98.981946  110.506619   10.948902    0.0    0.011171    0.394403
+min   -835.000000  134.000000   13.389844    0.0    0.006917    1.000000
+25%   -284.000000  265.000000   28.259608    0.0    0.016667    1.000000
+50%   -238.000000  325.000000   34.143242    0.0    0.021483    1.000000
+75%   -195.250000  417.000000   42.701879    0.0    0.027067    1.500000
+max   -118.000000  719.000000   74.463516    0.0    0.108167    3.000000
+Counter({'.npy': 486})
+D:\ecgai-pcwp-tracking\data\raw\ptbxl\x\ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3
+PTBXL 21799 18869
+LVH 2132 left ventricular hypertrophy likelihood100: 1085 lk0: 0
+LAO/LAE 426 left atrial overload/enlargement likelihood100: 313 lk0: 0
+AFIB 1514 atrial fibrillation likelihood100: 48 lk0: 1466
+CLBBB 536 complete left bundle branch block likelihood100: 535 lk0: 0
+LVOLT 182 low QRS voltages in the frontal and horizontal leads likelihood100: 0 lk0: 182
+NORM 9514 normal ECG likelihood100: 7172 lk0: 0
+ILBBB 77 incomplete left bundle branch block likelihood100: 74 lk0: 0
+RAO/RAE 99 right atrial overload/enlargement likelihood100: 82 lk0: 0
+patients>=2 ECG 2111 ECGs 5041
+age>=89 (300 code) 391 age nan 0 {10: 2198, 3: 2192, 9: 2183, 2: 2181, 7: 2176, 1: 2175, 5: 2174, 4: 2174, 8: 2173, 6: 2173}
+gap days {'count': 2930.0, 'mean': 106.36518771331058, 'std': 227.81506102784058, 'min': 0.0, '25%': 3.0, '50%': 10.0, '75%': 85.0, 'max': 1707.0} same day 327 <=7d 1319
+ptbxl sha missing 0 mismatch 0
+CODE15 (345779, 15) ['exam_id', 'age', 'is_male', 'nn_predicted_age', '1dAVb', 'RBBB', 'LBBB', 'SB', 'ST', 'AF', 'patient_id', 'death', 'timey', 'normal_ecg', 'trace_file'] 233770 {'exams_part13.hdf5': 20000, 'exams_part14.hdf5': 20000, 'exams_part10.hdf5': 20000, 'exams_part0.hdf5': 20000, 'exams_part5.hdf5': 20000, 'exams_part1.hdf5': 20000, 'exams_part4.hdf5': 20000, 'exams_part3.hdf5': 20000, 'exams_part12.hdf5': 20000, 'exams_part8.hdf5': 20000, 'exams_part11.hdf5': 20000, 'exams_part15.hdf5': 20000, 'exams_part7.hdf5': 20000, 'exams_part9.hdf5': 20000, 'exams_part2.hdf5': 20000, 'exams_part6.hdf5': 20000, 'exams_part16.hdf5': 20000, 'exams_part17.hdf5': 5779}
+{'exam_id': ((5780,), 'int64'), 'tracings': ((5780, 4096, 12), 'float32')}
+std 1.3028901 range -26.935717 29.137444 lead zero-pad samples start/end med 581.0 581.0 [(2934, 106), (4096, 82), (2437, 1), (4000, 1)]
+III=II-I resid/sd 0.0023548787

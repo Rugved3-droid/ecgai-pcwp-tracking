@@ -1,0 +1,16 @@
+apple file idx - sudoID idx: {1: 243}
+csv clinical path exists: 0 apple path exists: 243
+assume watch fs=512 (30.0 s)
+watch sig HR vs csv ecgAvgHR r=0.980 med|d|=0.59 ratio=1.0018
+clinical sig HR vs csv VentricularRate r=0.951 med|d|=0.58 ratio=1.0010
+watch sig vs clinical sig r=0.901 med|d|=2.91 ratio=1.0124
+csv watch vs csv clinical r=0.926 med|d|=3.00 ratio=1.0119
+clinical Einthoven resid med/max 0.0 0.0
+clinical value fractions [0.]
+amplitude ratio watch/clinical lead I (QRS ptp median) 6.424436731270968
+watch vs clinical lead I own-pair beat r med 0.964, other med 0.758, own rank1 0.34, median rank 4, frac r<0 0.037, shifted-by-one med 0.745
+watch vs clinical lead II own-pair beat r med 0.918, other med 0.822, own rank1 0.10, median rank 29, frac r<0 0.037, shifted-by-one med 0.827
+watch vs clinical lead III own-pair beat r med 0.812, other med 0.760, own rank1 0.02, median rank 85, frac r<0 0.099, shifted-by-one med 0.760
+gap min quant {0.0: 2.5, 0.05: 6.4, 0.1: 6.9, 0.25: 64.6, 0.5: 66.0, 0.75: 67.0, 0.9: 69.0, 0.95: 72.5, 1.0: 1378.7} >120min 4 >12h 1
+{'Male': 122, 'Female': 121} {'CAUCASIAN': 200, 'BLACK': 38, 'HISPANIC': 5}
+watch sd>400 7

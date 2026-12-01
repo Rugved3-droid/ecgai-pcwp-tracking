@@ -1,0 +1,1 @@
+nonzero samples/400Hz: frac >=4000 (10 s): 0.416 frac 2800-3000 (~7.3 s): 0.556 n empty 9 n 5780

@@ -1,0 +1,122 @@
+id,phase,kind,n_ts,pcw_s,dur,ef,place,coarse
+TRM107-RHC1,BASELINE,BL,1,216.0,594.002,72,Below Jugular Notch,False
+TRM127-RHC1,BASELINE,BL,1,375.0,1694.002,67,Below Jugular Notch,False
+TRM127-RHC1,BASELINE,BL,0,,1694.002,67,Below Jugular Notch,False
+TRM128-RHC1,BASELINE,BL,1,337.0,514.002,13,Below Jugular Notch,False
+TRM137-RHC1,BASELINE,BL,1,192.0,357.002,12,Below Jugular Notch,False
+TRM137-RHC2,BASELINE,BL,1,84.0,870.002,59,Below Jugular Notch,True
+TRM145-RHC1,BASELINE,BL,1,2118.0,3006.002,51,Below Jugular Notch,False
+TRM145-RHC1,BASELINE,BL,0,,3006.002,51,Below Jugular Notch,False
+TRM145-RHC2,BASELINE,BL,1,1260.0,1336.002,73,Below Jugular Notch,False
+TRM152-RHC1,BASELINE,BL,2,168.0,2705.002,16,Below Jugular Notch,False
+TRM152-RHC1,S/P NIPRIDE CHALLENGE - Nitroprusside 0.25 mcg/kg/min,POST,1,2004.0,2705.002,16,Below Jugular Notch,False
+TRM153-RHC2,BASELINE,BL,1,730.0,946.002,24,Below Jugular Notch,True
+TRM155-RHC1,BASELINE,BL,1,90.0,467.002,35,Below Jugular Notch,False
+TRM158-RHC2,BASELINE - Milrinone 0.4 mcg/kg/min,BL,1,531.0,3923.002,40,Below Jugular Notch,False
+TRM158-RHC2,S/P Nipride Challenge - Nitroprusside 1.25 mcg/kg/min + Milrinone 0.4 mcg/kg/min,POST,1,3583.0,3923.002,40,Below Jugular Notch,False
+TRM158-RHC3,BASELINE,BL,1,548.0,1279.002,62,Below left clavicle &  approx. 5.5 cm from mid-sternum to center of wearable,False
+TRM158-RHC4,BASELINE,BL,1,362.0,487.002,65,Below Jugular Notch,False
+TRM159-RHC2,BASELINE,BL,1,244.0,605.002,,Below Jugular Notch,False
+TRM160-RHC1,BASELINE,BL,1,1092.0,1269.002,32,Below Jugular Notch,False
+TRM163-RHC1,BASELINE - Dobutamine 2 mcg/kg/min,BL,1,255.0,2107.002,17,Below Jugular Notch,False
+TRM163-RHC1,S/P NIPRIDE CHALLENGE - Nitroprusside 1.2 mcg/kg/min,POST,1,1401.0,2107.002,17,Below Jugular Notch,False
+TRM164-RHC1,BASELINE,BL,1,1122.0,3174.002,15,Below Jugular Notch,False
+TRM164-RHC1,S/P NIPRIDE CHALLENGE - Nitroprusside 1.5 mcg/kg/min,POST,1,2660.0,3174.002,15,Below Jugular Notch,False
+TRM166-RHC1,BASELINE,BL,1,312.0,2010.002,64,Below Jugular Notch,False
+TRM166-RHC1,S/P Nitro - Nitroglycerin SL 0.8 mg,POST,1,1642.0,2010.002,64,Below Jugular Notch,False
+TRM166-RHC2,BASELINE,BL,1,307.0,572.002,73,Below Jugular Notch,False
+TRM170-RHC1,BASELINE,BL,1,202.0,1377.002,50,Below Jugular Notch,False
+TRM170-RHC2,BASELINE,BL,1,200.0,2391.002,20,Below Jugular Notch,False
+TRM170-RHC2,S/P Dobutamine - Dobutamine IV 3 mcg/kg/min,POST,1,1972.0,2391.002,20,Below Jugular Notch,False
+TRM172-RHC1,BASELINE,BL,1,320.0,2704.002,58,Below Jugular Notch,False
+TRM172-RHC1,S/P Nitro - Nitroglycerin SL 0.8 mg,POST,1,1392.0,2704.002,58,Below Jugular Notch,False
+TRM172-RHC1,S/P MISC - CardioMEMS Implant,POST,0,,2704.002,58,Below Jugular Notch,False
+TRM174-RHC1,BASELINE,BL,1,412.0,837.002,61,Below Jugular Notch,False
+TRM175-RHC1,BASELINE - Dobutamine 3 mcg/kg/min,BL,3,909.0,2554.002,21,Below Jugular Notch,False
+TRM175-RHC1,BASELINE - Dobutamine 3 mcg/kg/min,BL,0,,2554.002,21,Below Jugular Notch,False
+TRM176-RHC1,BASELINE,BL,0,,1759.002,73,Below Jugular Notch,False
+TRM176-RHC1,BASELINE,BL,1,132.0,1759.002,73,Below Jugular Notch,False
+TRM176-RHC1,"Peak Exercise (3 Min, 60W)",POST,1,1302.0,1759.002,73,Below Jugular Notch,False
+TRM176-RHC1,Recovery 10 Min,POST,1,1718.0,1759.002,73,Below Jugular Notch,False
+TRM178-RHC1,BASELINE,BL,1,192.0,777.002,70,Below Jugular Notch,False
+TRM179-RHC1,BASELINE,BL,1,207.0,1565.002,34,Below Jugular Notch,False
+TRM181-RHC1,BASELINE,BL,2,242.0,1938.002,22,Below Jugular Notch,False
+TRM181-RHC1,S/P Nitro - Nitroglycerin SL 0.4 mg,POST,1,1861.0,1938.002,22,Below Jugular Notch,False
+TRM184-RHC1,BASELINE,BL,1,124.0,891.002,,Below Jugular Notch,True
+TRM186-RHC1,BASELINE,BL,1,394.0,520.002,,Below Jugular Notch,False
+TRM187-RHC1,BASELINE,BL,1,356.0,2871.002,35,Below Jugular Notch,False
+TRM195-RHC1,BASELINE,BL,1,355.0,1003.002,16,Below Jugular Notch,False
+TRM195-RHC2,BASELINE,BL,2,484.0,1427.002,35,Below Jugular Notch,False
+TRM196-RHC1,BASELINE,BL,1,1681.0,1717.002,30,Below Jugular Notch,True
+TRM197-RHC1,BASELINE,BL,1,1535.0,1804.002,29,Below Jugular Notch,False
+TRM198-RHC1,BASELINE,BL,1,202.0,5218.002,79,Below Jugular Notch,False
+TRM198-RHC1,S/P Nipride Challenge - Nitroprusside 1.5 mcg/kg/min,POST,1,4951.0,5218.002,79,Below Jugular Notch,False
+TRM199-RHC1,BASELINE,BL,1,411.0,3347.002,34,Below Jugular Notch,True
+TRM199-RHC1,S/P Nipride Challenge - Nitroprusside IV 1.25 mcg/kg/min,POST,1,3149.0,3347.002,34,Below Jugular Notch,True
+TRM201-RHC1,BASELINE,BL,1,805.0,943.002,45,Below Jugular Notch,False
+TRM203-RHC1,BASELINE,BL,2,437.0,2029.002,,Below Jugular Notch,False
+TRM203-RHC1,S/P Nitric Oxide - Nitric Oxide w/100% O2 @ 20 PPM,POST,1,1939.0,2029.002,,Below Jugular Notch,False
+TRM208-RHC1,BASELINE,BL,1,305.0,1012.002,45,Below Jugular Notch,False
+TRM215-RHC1,BASELINE,BL,2,305.0,2121.002,,Below Jugular Notch,False
+TRM215-RHC1,S/P Nitro - Nitroglycerin SL 0.8 mg,POST,2,1832.0,2121.002,,Below Jugular Notch,False
+TRM219-RHC1,BASELINE,BL,1,472.0,537.002,53,0.5 inch below Jugular Notch,False
+TRM220-RHC1,BASELINE,BL,1,896.0,1196.002,60,Below Jugular Notch,False
+TRM222-RHC1,BASELINE,BL,1,37.0,1488.002,29,Below Jugular Notch,False
+TRM222-RHC1,S/P Fluid Challenge - Saline IV 250 ml,POST,1,689.0,1488.002,29,Below Jugular Notch,False
+TRM223-RHC1,BASELINE,BL,1,223.0,438.002,15,Below Jugular Notch,False
+TRM229-RHC1,BASELINE,BL,1,428.0,500.002,53,Below Jugular Notch,False
+TRM231-RHC1,BASELINE,BL,1,246.0,757.002,,Below Jugular Notch,False
+TRM233-RHC1,BASELINE,BL,1,376.0,822.002,,Below Jugular Notch,False
+TRM234-RHC1,BASELINE,BL,1,825.0,1838.002,50,Below Jugular Notch,False
+TRM234-RHC1,S/P Nitro - Nitroglycerin SL 0.4 mg,POST,1,1555.0,1838.002,50,Below Jugular Notch,False
+TRM235-RHC1,BASELINE,BL,1,350.0,3871.002,21,Below Jugular Notch,False
+TRM235-RHC1,S/P Nipride Challenge - Nitroprusside IV 0.5 mcg/kg/min,POST,0,,3871.002,21,Below Jugular Notch,False
+TRM243-RHC1,BASELINE,BL,1,561.0,1770.002,16,Below Jugular Notch,False
+TRM243-RHC1,S/P Nitro - Nitroglycerin SL 800 mcg,POST,1,1687.0,1770.002,16,Below Jugular Notch,False
+TRM244-RHC1,BASELINE,BL,1,336.0,1076.002,21,Below Jugular Notch,False
+TRM244-RHC1,BASELINE,BL,0,,1076.002,21,Below Jugular Notch,False
+TRM245-RHC1,BASELINE,BL,1,1435.0,1620.002,40,Below Jugular Notch,False
+TRM246-RHC1,BASELINE,BL,1,878.0,1090.002,57,Below Jugular Notch,False
+TRM248-RHC1,BASELINE,BL,1,698.0,2713.002,15,Below Jugular Notch,False
+TRM248-RHC1,S/P Nipride Challenge - Nitroprusside IV 1.5 mcg/kg/min,POST,1,2615.0,2713.002,15,Below Jugular Notch,False
+TRM251-RHC1,BASELINE,BL,1,327.0,823.002,42,Below Jugular Notch,False
+TRM252-RHC1,BASELINE,BL,1,186.0,1186.002,26,Below Jugular Notch,False
+TRM252-RHC1,BASELINE,BL,0,,1186.002,26,Below Jugular Notch,False
+TRM253-RHC1,BASELINE,BL,1,611.0,2807.002,89,Below Jugular Notch,False
+TRM253-RHC1,S/P Nitric Oxide - Nitric Oxide w/100% O2 @ 20 PPM,POST,1,2206.0,2807.002,89,Below Jugular Notch,False
+TRM254-RHC1,BASELINE,BL,1,572.0,2310.002,16,Below Jugular Notch,False
+TRM254-RHC1,S/P Nipride Challenge - Nitroprusside IV 1.25 mcg/kg/min,POST,1,1716.0,2310.002,16,Below Jugular Notch,False
+TRM255-RHC1,BASELINE,BL,1,32.0,3613.002,22,Below Jugular Notch,False
+TRM255-RHC1,S/P Nipride Challenge - Nitroprusside IV 1.6 mcg/kg/min,POST,1,3219.0,3613.002,22,Below Jugular Notch,False
+TRM256-RHC1,BASELINE,BL,1,408.0,1071.002,20,Below Jugular Notch,False
+TRM258-RHC1,BASELINE,BL,1,265.0,1132.002,43,Below Jugular Notch,False
+TRM259-RHC1,BASELINE,BL,1,508.0,1044.002,40,Below Jugular Notch,False
+TRM259-RHC2,BASELINE,BL,1,639.0,2308.002,48,Below Jugular Notch,False
+TRM259-RHC2,Legs Up,POST,1,1355.0,2308.002,48,Below Jugular Notch,False
+TRM259-RHC2,Peak Exercise (2 Min 45 Secs @ 2.2 METS),POST,1,1883.0,2308.002,48,Below Jugular Notch,False
+TRM260-RHC1,BASELINE,BL,1,411.0,884.002,31,Below Jugular Notch,False
+TRM262-RHC1,BASELINE,BL,1,302.0,416.002,27,Below Jugular Notch,True
+TRM265-RHC1,BASELINE,BL,1,303.0,386.002,33,Below Jugular Notch,True
+TRM267-RHC1,BASELINE - Dobutamine 1 mcg/kg/min,BL,1,416.0,1950.002,,Below Jugular Notch,False
+TRM267-RHC1,S/P Nitro - Nitroglycerin SL 0.8 mg + Dobutamine 1 mcg/kg/min,POST,1,1754.0,1950.002,,Below Jugular Notch,False
+TRM268-RHC1,BASELINE,BL,1,1331.0,2967.002,15,Below Jugular Notch,False
+TRM268-RHC1,S/P Nipride Challenge - Nitroprusside IV 0.5 mcg/kg/min,POST,1,2405.0,2967.002,15,Below Jugular Notch,False
+TRM270-RHC1,BASELINE,BL,1,374.0,1567.002,13,Below Jugular Notch,False
+TRM270-RHC1,BASELINE,BL,0,,1567.002,13,Below Jugular Notch,False
+TRM272-RHC1,BASELINE,BL,1,453.0,2633.002,,Below Jugular Notch,False
+TRM272-RHC1,S/P Nitro - Nitroglycerin SL 0.8 mg,POST,1,2435.0,2633.002,,Below Jugular Notch,False
+TRM273-RHC1,BASELINE,BL,1,428.0,3314.002,27,Below Jugular Notch,False
+TRM273-RHC1,S/P Nitro - Nitroglycerin SL 800 mcg,POST,1,2954.0,3314.002,27,Below Jugular Notch,False
+TRM274-RHC1,BASELINE,BL,1,946.0,4043.002,32,Below Jugular Notch,False
+TRM274-RHC1,S/P Nitro - Nitroglycerin SL 800 mcg,POST,1,3636.0,4043.002,32,Below Jugular Notch,False
+TRM275-RHC1,BASELINE,BL,1,420.0,2041.002,14,Below right clavicle w/approx. 1.5 inches between pt's midline and center of wearable,False
+TRM276-RHC1,BASELINE,BL,1,426.0,1669.002,25,Below Jugular Notch,False
+TRM276-RHC1,S/P Nitro - Nitroglycerin SL 800 mcg,POST,1,1606.0,1669.002,25,Below Jugular Notch,False
+TRM277-RHC1,BASELINE,BL,1,286.0,916.002,43,Below Jugular Notch,True
+TRM278-RHC1,BASELINE,BL,1,685.0,4857.002,38,Below Jugular Notch,False
+TRM278-RHC1,S/P Nipride Challenge - Nitroprusside IV 2 mcg/kg/min,POST,1,4553.0,4857.002,38,Below Jugular Notch,False
+TRM279-RHC1,BASELINE,BL,1,555.0,2098.002,32,Below Jugular Notch,False
+TRM279-RHC1,S/P Nitro - Nitroglycerin SL 800 mcg,POST,1,1609.0,2098.002,32,Below Jugular Notch,False
+TRM281-RHC1,BASELINE,BL,1,202.0,1202.002,35,Below Jugular Notch,False
+TRM281-RHC1,BASELINE,BL,0,,1202.002,35,Below Jugular Notch,False
+TRM282-RHC1,BASELINE,BL,1,342.0,882.002,43,Below Jugular Notch,False
