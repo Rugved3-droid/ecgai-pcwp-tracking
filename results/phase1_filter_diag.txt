@@ -1,0 +1,4 @@
+CODE-15% (n 1002): median |raw-bp logit| 0.883; power share <0.5 Hz median 0.4886 (p90 0.8087); >40 Hz median 0.0008 (p90 0.0019); per-lead DC/SD median 0.763
+   Spearman of |raw-bp| with: <0.5 Hz share 0.09; >40 Hz share 0.08; DC 0.16
+PTB-XL (n 1000): median |raw-bp logit| 0.078; power share <0.5 Hz median 0.0450 (p90 0.3692); >40 Hz median 0.0061 (p90 0.0144); per-lead DC/SD median 0.015
+   Spearman of |raw-bp| with: <0.5 Hz share 0.32; >40 Hz share 0.10; DC 0.04
