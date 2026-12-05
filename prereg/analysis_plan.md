@@ -411,3 +411,7 @@ Also accepted under R-G (smaller proposals embedded in the text):
 ## Amendment 1 (2026-12-05, non-substantive): frozen student weights
 
 As required by §2.4 item 1 and §7 step 6: the lead-I student used for H1, H2 (primary), dense and H3 is `models/student_base.pt`, sha256 `ca0e6d89f9b50f24eb4cbff163d695b46c538893f2e292d1d8d1a183713ede89` (1,048,740 parameters; trained by `src/phase2_train.py` variant `base`, best validation epoch 10 of 15). Its input pipeline is fixed by `prereg/deviations.md` item 1. Held-out PTB-XL evaluation: `reports/phase2.md`. No SCG-RHC or SJLIFE data were used.
+
+## Amendment 2 (2026-12-05, non-substantive): student unvalidated on the patch
+
+The student's agreement with the teacher was checked only on 12-lead-cart lead I (PTB-XL). On the chest patch it is **unvalidated against the teacher**. The Mac-Lab lead-I analysis (S3) is therefore reported alongside the patch primary in every H2 table and figure, as the cross-check. The primary analysis and the claim criterion are unchanged. See `prereg/deviations.md` items 3–5 (item 3: base chosen after the held-out evaluation; item 5: over-read packet).

@@ -105,7 +105,10 @@ An OLS of the teacher bp PCWP logit on lead-I HR, fitted on the whole pool (n 42
 
 1. **The flip variant is not in the frozen plan.** It was declared in the training script before training and is reported only as a check. The student frozen at this gate is **base**.
 2. **AF definition:** "without AF" removes ECGs with the PTB-XL AFIB code at any likelihood. AFLT (14 ECGs) stays in. The Phase 3 rhythm handling uses the blinded over-read instead (plan §6).
-3. **Domain shift.** All agreement here is on PTB-XL 12-lead-cart lead I. How the student behaves on patch and watch ECGs is not measured in Phase 2. It enters H1/H2 through the frozen clean-window and polarity rules, and SJLIFE (H3) measures it directly.
+3. **Domain shift; the patch is unvalidated.** All agreement here is on PTB-XL 12-lead-cart lead I.
+   - **Chest patch:** the student's behaviour is **unvalidated against the teacher**, because no patch recording has a simultaneous 12-lead ECG suitable for the teacher. The Mac-Lab lead-I analysis (S3) is the cross-check and will be reported alongside the patch primary in every H2 table and figure (plan Amendment 2; `prereg/deviations.md` item 4).
+   - **Watch:** SJLIFE (H3) measures the watch directly.
+4. **Choice of base over flip was made after the held-out evaluation.** The plan did not say how a variant would be chosen. This is recorded as `prereg/deviations.md` item 3 (ICC 0.891 vs 0.895).
 
 ---
 

@@ -31,3 +31,30 @@ Each entry: date; what; why; whether any outcome-linked model output had been se
 - **Seen before choosing:** **both** variants' H4 results (`results/phase1_h4.csv`) were seen before this choice.
 - **Effect on conclusions:** none. All 5 labels are positive and Holm-significant in both variants; effect sizes differ by ≤ 0.06 SD (largest: CLBBB, 0.053). Both are reported.
 - **Outcome-linked model output seen:** none on SCG-RHC or SJLIFE.
+
+## 3. 2026-12-05: frozen student chosen as `base` after the held-out evaluation (deviation)
+
+- **What:** the frozen plan (§2.4 item 1) says the lead-I student is frozen at GATE 2. It does **not** say how a variant would be chosen if more than one were trained. Two were trained: `base` and `flip` (random polarity augmentation). `base` was frozen (Amendment 1).
+- **When the choice was made:** `src/phase2_eval.py` labels `base` "primary" in its docstring and tables. That file was last written at 10:56 on 2026-12-05 (file timestamp), before the one-time evaluation at about 16:36. It was first committed afterwards (`daca253`), so git cannot confirm the labelling preceded the evaluation. The choice is therefore recorded as made **after** folds 9–10 were seen.
+- **Held-out difference** (folds 9–10, n 4,381; `results/phase2_agreement.csv`): ICC(3,1) **0.891** (base) vs **0.895** (flip); κ 0.766 vs 0.755; Spearman 0.905 vs 0.902. The CIs overlap, so neither variant is better.
+- **Why base:** patch polarity is handled by the frozen per-recording rule (plan §2.3), so polarity augmentation is not needed. `base` is also the simpler model.
+- **Outcome-linked model output seen:** none. No model has been run on SCG-RHC or SJLIFE.
+
+## 4. 2026-12-05: the student is not validated on the chest patch (clarification of reporting)
+
+- The student has been checked against the teacher only on 12-lead-cart lead I (PTB-XL; `reports/phase2.md`). Its behaviour on the chest patch ECG is **not validated against the teacher**: no patch recording has a simultaneous 12-lead ECG suitable for the teacher (all 12 leads exist in only 4 SCG-RHC procedures, G0-1).
+- **Cross-check:** the Mac-Lab lead-I analysis (sensitivity set S3, already in the plan) is reported **alongside** the patch primary in every H2 table and figure, not only in a sensitivity appendix. The primary analysis and its claim criterion are unchanged.
+- Recorded in the plan as Amendment 2.
+- **Outcome-linked model output seen:** none.
+
+## 5. 2026-12-05: how the blinded over-read packet was built (clarification of plan §6)
+
+Built by `src/overread_packet.py` before any clean-window check, polarity rule or model run on SCG-RHC.
+- **Strips:** one 10-s strip per state for each of the 24 candidate pairs (48 strips). The window is [wedge timestamp − 10 s, wedge timestamp), one of the 12 primary ±60 s windows. Each strip shows the patch and every Mac-Lab ECG lead in the processed record, at 25 mm/s and 10 mm/mV with calibration pulses. The display filter is a 0.5 Hz high-pass only, so pacing spikes are not smoothed.
+- **Labels:** reader 1 labels one strip per state, so that strip's label is the state's rhythm class.
+- **Fixed options:** sinus; AF/flutter; atrial-paced; ventricular-paced (incl. biventricular); other (free text); uninterpretable. Plan §6 had "other/uninterpretable" as a single option; it is split here so the two can be told apart. "Uninterpretable" at either state still counts as a rhythm change (§6).
+- **Open item, to be settled before the key is joined:** whether "other" at both states counts as the same class. Proposal: the same class only if the free text names the same rhythm.
+- **Reader 2:** a random 10 of the 48 strips (20%, seed 20261206), drawn by the same script before reader 1 starts.
+- **Blinding:** random strip IDs (seed 20261207). The key (`overread/KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv`) is committed together with a sha256 manifest of the images. The key is not joined until reader 1's labels are committed.
+- **Not hidden:** the number and names of the leads shown (4 to 9 rows). Two strips from the same patient may look alike.
+- **Outcome-linked model output seen:** none.
