@@ -405,3 +405,9 @@ Also accepted under R-G (smaller proposals embedded in the text):
 - 10,000 permutations.
 - Patient-bootstrap seeds fixed at freezing.
 - Student evaluated on PTB-XL fold 10 for H4.
+
+---
+
+## Amendment 1 (2026-12-05, non-substantive): frozen student weights
+
+As required by §2.4 item 1 and §7 step 6: the lead-I student used for H1, H2 (primary), dense and H3 is `models/student_base.pt`, sha256 `ca0e6d89f9b50f24eb4cbff163d695b46c538893f2e292d1d8d1a183713ede89` (1,048,740 parameters; trained by `src/phase2_train.py` variant `base`, best validation epoch 10 of 15). Its input pipeline is fixed by `prereg/deviations.md` item 1. Held-out PTB-XL evaluation: `reports/phase2.md`. No SCG-RHC or SJLIFE data were used.

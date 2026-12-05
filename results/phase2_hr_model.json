@@ -1,0 +1,8 @@
+{
+ "intercept": -1.1675649424138967,
+ "slope_per_bpm": 0.005154572649870265,
+ "n": 42535,
+ "fitted_on": "pool: PTB-XL folds 1-8 + CODE-15%",
+ "target": "teacher bp PCWP>15 logit",
+ "hr": "60/median RR, src/features.py rpeaks, unfiltered lead I"
+}

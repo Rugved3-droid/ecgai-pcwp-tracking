@@ -1,0 +1,7 @@
+{
+ "variant": "base",
+ "sha256": "ca0e6d89f9b50f24eb4cbff163d695b46c538893f2e292d1d8d1a183713ede89",
+ "parameters": 1048740,
+ "best_val_mse": 0.25910118222236633,
+ "epochs": 15
+}

@@ -1,0 +1,37 @@
+Phase 2 one-time evaluation, PTB-XL folds 9-10 (n 4381 ECGs, 3846 patients; AFIB 303, AFLT 14).
+Teacher repeat-ECG noise floor (bp, first two ECGs, 2111 patients): ICC(3,1) 0.755 (0.730-0.778); kappa 0.608 (0.576-0.642).
+
+Agreement with the teacher PCWP>15 logit (bp):
+                  set                  model    n  patients  ICC31  ICC_lo  ICC_hi  pearson  spearman  sp_lo  sp_hi  kappa   k_lo   k_hi  mean_diff  loa_lo  loa_hi  share_pos_teacher  share_pos_model
+           folds 9-10 student base (primary) 4381      3846  0.891   0.884   0.898    0.899     0.905  0.898  0.911  0.766  0.745  0.787      0.008  -0.968   0.984              0.293            0.287
+           folds 9-10           student flip 4381      3846  0.895   0.887   0.901    0.898     0.902  0.894  0.909  0.755  0.733  0.777      0.044  -0.937   1.025              0.293            0.297
+           folds 9-10          HR-only model 4380      3846  0.036   0.029   0.043    0.195     0.137  0.103  0.170 -0.002 -0.005 -0.000     -0.085  -2.275   2.106              0.293            0.001
+folds 9-10 without AF student base (primary) 4078      3632  0.879   0.871   0.887    0.887     0.892  0.884  0.899  0.731  0.704  0.756      0.025  -0.898   0.948              0.245            0.238
+folds 9-10 without AF           student flip 4078      3632  0.882   0.873   0.890    0.885     0.889  0.881  0.897  0.716  0.690  0.742      0.051  -0.880   0.981              0.245            0.248
+folds 9-10 without AF          HR-only model 4077      3632  0.025   0.017   0.032    0.127     0.061  0.026  0.096 -0.002 -0.005 -0.000      0.051  -1.927   2.029              0.245            0.001
+              fold 10 student base (primary) 2198      1904  0.892   0.882   0.902    0.900     0.907  0.897  0.915  0.765  0.735  0.797      0.013  -0.957   0.983              0.297            0.286
+              fold 10           student flip 2198      1904  0.898   0.887   0.907    0.901     0.905  0.895  0.914  0.750  0.718  0.780      0.048  -0.919   1.014              0.297            0.294
+              fold 10          HR-only model 2198      1904  0.038   0.029   0.047    0.201     0.151  0.105  0.201 -0.004 -0.009  0.000     -0.083  -2.275   2.108              0.297            0.002
+               fold 9 student base (primary) 2183      1942  0.889   0.879   0.899    0.897     0.903  0.892  0.912  0.767  0.735  0.796      0.003  -0.980   0.986              0.289            0.288
+               fold 9           student flip 2183      1942  0.892   0.880   0.902    0.894     0.899  0.888  0.909  0.760  0.729  0.790      0.040  -0.956   1.036              0.289            0.301
+               fold 9          HR-only model 2182      1942  0.034   0.024   0.043    0.188     0.122  0.071  0.171 -0.001 -0.003  0.000     -0.087  -2.276   2.103              0.289            0.000
+
+Auxiliary heads, student base vs teacher, Pearson (folds 9-10): mPAP>20 0.892, PVR>3 0.894, CO 0.870
+
+H4 (effect in reference-SD units; student and teacher on fold 10, teacher also on all PTB-XL):
+                 model   label  n_label  n_ref  effect_sd    lo    hi p_cluster  p_holm
+ student base, fold 10     LVH    214.0  948.0      1.833 1.566 2.114   0.0e+00 0.0e+00
+ student base, fold 10 LAO/LAE     42.0  948.0      1.931 1.450 2.396   0.0e+00 0.0e+00
+ student base, fold 10    AFIB    152.0  948.0      3.735 3.398 4.087   0.0e+00 0.0e+00
+ student base, fold 10   CLBBB     54.0  948.0      3.733 3.308 4.225   0.0e+00 0.0e+00
+ student base, fold 10   LVOLT     18.0  948.0      1.589 1.045 2.173   0.0e+00 0.0e+00
+   teacher bp, fold 10     LVH    214.0  948.0      1.728 1.455 2.009   0.0e+00 0.0e+00
+   teacher bp, fold 10 LAO/LAE     42.0  948.0      1.654 1.221 2.102   0.0e+00 0.0e+00
+   teacher bp, fold 10    AFIB    152.0  948.0      3.534 3.210 3.865   0.0e+00 0.0e+00
+   teacher bp, fold 10   CLBBB     54.0  948.0      3.088 2.728 3.451   0.0e+00 0.0e+00
+   teacher bp, fold 10   LVOLT     18.0  948.0      1.431 0.886 2.007   0.0e+00 0.0e+00
+teacher bp, all PTB-XL     LVH      NaN    NaN      1.656 1.569 1.744       NaN     NaN
+teacher bp, all PTB-XL LAO/LAE      NaN    NaN      2.057 1.905 2.207       NaN     NaN
+teacher bp, all PTB-XL    AFIB      NaN    NaN      3.641 3.539 3.736       NaN     NaN
+teacher bp, all PTB-XL   CLBBB      NaN    NaN      2.855 2.748 2.967       NaN     NaN
+teacher bp, all PTB-XL   LVOLT      NaN    NaN      0.883 0.711 1.059       NaN     NaN

@@ -1,0 +1,7 @@
+{
+ "variant": "flip",
+ "sha256": "6f003f71fda271d023a2a2bc5c90c52887966f4086eab1c98cfc914437ce820d",
+ "parameters": 1048740,
+ "best_val_mse": 0.26507481932640076,
+ "epochs": 24
+}
