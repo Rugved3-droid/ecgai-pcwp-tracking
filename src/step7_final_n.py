@@ -8,6 +8,7 @@ file's text), on the processed 500 Hz signal of each window, as stored (no filte
   F flat run <= 1.0 s; H >= 4 R peaks (src/features.py v1) and HR 30-180; C median beat-template r >= c (0.54; 0.82 S8);
   W (patch only): no |sample| > 200 mV (processed = raw counts x 1e-6, so this is |raw| > 2e8 counts; Phase 0b).
   A window containing any non-finite sample fails (the frozen code cannot evaluate it; count reported).
+Deviations item 10A: W is not applied to TRM267 (steady DC offset); S11 applies it literally.
 Windows (plan 2.1): the 12 non-overlapping 10-s windows [t-60+10k, t-50+10k) around wedge time t, kept only if entirely
 inside the recording; S4: the 24 windows of +/-120 s. A state needs >= 3 clean windows.
 Rhythm: state class = majority of its 3 strips' labels (labels_reader1_v2.csv; "other" class = other + other_text),
@@ -74,9 +75,10 @@ for rec in PAIRS:
             for chan, inp in (("patch_ECG", "patch"), ("ECG_lead_I", "leadI")):
                 if chan not in h.sig_name: continue
                 W.append(dict(record=rec, state=st, input=inp, start=a, in60=(a >= t - 60) and (a + 10 <= t + 60), **win_stats(rec, a, chan, inp == "patch")))
-W = pd.DataFrame(W)
+W = pd.DataFrame(W); W["wrap_literal"] = W.wrap
+W.loc[W.record == "TRM267-RHC1", "wrap"] = False  # deviations item 10A: W rule not applied to TRM267
 def clean(d, c): return (~d.nonfinite) & (d.flat_s <= 1.0) & (d.n_beats >= 4) & d.hr.between(30, 180) & (d.tcorr >= c) & (~d.wrap)
-W["clean054"], W["clean082"] = clean(W, .54), clean(W, .82); W.to_csv(R / "results/step7_windows.csv", index=False)
+W["clean054"], W["clean082"] = clean(W, .54), clean(W, .82); W["clean054_literal"] = clean(W.assign(wrap=W.wrap_literal), .54); W.to_csv(R / "results/step7_windows.csv", index=False)
 def nclean(inp, col, win):
     d = W[(W.input == inp) & (W[win] if win == "in60" else True)]
     return d.groupby(["record", "state"])[col].sum().unstack().reindex(PAIRS).fillna(0)
@@ -89,7 +91,7 @@ T["mixed_or_noninterp"] = ST.groupby("record").apply(lambda g: (g.mixed | g.no_i
 T["any_low_conf"] = ST.groupby("record").any_low.any()
 T["af_or_vpaced"] = T[["cls_bl", "cls_vi"]].isin(["AF/flutter", "ventricular-paced"]).any(axis=1)
 for nm, inp, col, win in (("patch60_054", "patch", "clean054", "in60"), ("patch60_082", "patch", "clean082", "in60"),
-                          ("patch120_054", "patch", "clean054", "all"), ("leadI60_054", "leadI", "clean054", "in60")):
+                          ("patch120_054", "patch", "clean054", "all"), ("leadI60_054", "leadI", "clean054", "in60"), ("patch60_054lit", "patch", "clean054_literal", "in60")):
     n = nclean(inp, col, win); T[f"n_{nm}_bl"], T[f"n_{nm}_vi"] = n["baseline"], n["on-drug"]
     T[f"ok_{nm}"] = (T[f"n_{nm}_bl"] >= 3) & (T[f"n_{nm}_vi"] >= 3)
 T["primary"] = T.rhythm_concordant & T.ok_patch60_054
@@ -99,7 +101,8 @@ sets = {"primary": T.primary, "S1 traceable patch": T.primary & notin("S1"), "S2
         "S4 +/-120 s": T.rhythm_concordant & T.ok_patch120_054, "S5 no co-treatment": T.primary & notin("S5"),
         "S6 TRM203 dropped": T.primary & notin("S6"), "S7 no AF / V-paced": T.primary & ~T.af_or_vpaced,
         "S8 c = 0.82": T.rhythm_concordant & T.ok_patch60_082, "S9 rhythm stability": T.primary & ~T.mixed_or_noninterp,
-        "S10 no low-confidence strip": T.primary & ~T.any_low_conf}
+        "S10 no low-confidence strip": T.primary & ~T.any_low_conf,
+        "S11 literal wrap rule": T.rhythm_concordant & T.ok_patch60_054lit, "S12 primary + TRM166": T.primary | (T.index == "TRM166-RHC1")}
 for k, v in sets.items(): T[k] = v
 T.to_csv(R / "results/step7_pairs.csv")
 

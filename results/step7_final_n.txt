@@ -51,7 +51,7 @@ TRM278-RHC1  on-drug           ventricular-paced  False      False              
 TRM279-RHC1 baseline                       sinus   True      False                                                    sinus | sinus | AF/flutter     True
 TRM279-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus     True
 
-rhythm-concordant pairs 23; pairs with >=3 clean patch windows (+/-60 s, c 0.54) at both states 22
+rhythm-concordant pairs 23; pairs with >=3 clean patch windows (+/-60 s, c 0.54) at both states 23
 
 Pair table:
                                   cls_bl             cls_vi  rhythm_concordant  n_patch60_054_bl  n_patch60_054_vi  n_patch60_082_bl  n_patch60_082_vi  n_patch120_054_bl  n_patch120_054_vi  n_leadI60_054_bl  n_leadI60_054_vi  mixed_or_noninterp  any_low_conf  af_or_vpaced  primary
@@ -72,7 +72,7 @@ TRM181-RHC1            ventricular-paced  ventricular-paced               True  
 TRM215-RHC1                   AF/flutter         AF/flutter               True                11                12                 9                12                 23                 24               0.0               0.0               False          True          True     True
 TRM234-RHC1            ventricular-paced  ventricular-paced               True                12                12                12                12                 24                 24               0.0               0.0               False         False          True     True
 TRM243-RHC1                   AF/flutter         AF/flutter               True                 2                 7                 0                 1                  9                 15              12.0              12.0               False          True          True    False
-TRM267-RHC1            other: junctional  other: junctional               True                 0                 0                 0                 0                  0                  0               0.0               0.0               False          True         False    False
+TRM267-RHC1            other: junctional  other: junctional               True                11                 8                 4                 3                 23                 20               0.0               0.0               False          True         False     True
 TRM272-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24               9.0              12.0               False          True         False     True
 TRM273-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0                True          True         False     True
 TRM274-RHC1                        sinus              sinus               True                12                12                11                12                 24                 24              12.0              12.0               False          True         False     True
@@ -82,17 +82,19 @@ TRM203-RHC1                        sinus              sinus               True  
 TRM253-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0               False         False         False     True
 
 Final n per set:
-  primary: 21   excluded vs 24: TRM166, TRM243, TRM267
+  primary: 22   excluded vs 24: TRM166, TRM243
   S1 traceable patch: 17   excluded vs 24: TRM158, TRM166, TRM234, TRM243, TRM267, TRM276, TRM279
-  S2 systemic only: 19   excluded vs 24: TRM166, TRM243, TRM267, TRM203, TRM253
+  S2 systemic only: 20   excluded vs 24: TRM166, TRM243, TRM203, TRM253
   S3 Mac-Lab lead I: 16   excluded vs 24: TRM158, TRM254, TRM278, TRM166, TRM215, TRM234, TRM267, TRM279
-  S4 +/-120 s: 22   excluded vs 24: TRM166, TRM267
+  S4 +/-120 s: 23   excluded vs 24: TRM166
   S5 no co-treatment: 19   excluded vs 24: TRM158, TRM163, TRM166, TRM243, TRM267
-  S6 TRM203 dropped: 20   excluded vs 24: TRM166, TRM243, TRM267, TRM203
-  S7 no AF / V-paced: 11   excluded vs 24: TRM152, TRM158, TRM163, TRM255, TRM278, TRM166, TRM172, TRM181, TRM215, TRM234, TRM243, TRM267, TRM276
-  S8 c = 0.82: 19   excluded vs 24: TRM158, TRM166, TRM243, TRM267, TRM276
-  S9 rhythm stability: 19   excluded vs 24: TRM166, TRM243, TRM267, TRM273, TRM279
+  S6 TRM203 dropped: 21   excluded vs 24: TRM166, TRM243, TRM203
+  S7 no AF / V-paced: 12   excluded vs 24: TRM152, TRM158, TRM163, TRM255, TRM278, TRM166, TRM172, TRM181, TRM215, TRM234, TRM243, TRM276
+  S8 c = 0.82: 20   excluded vs 24: TRM158, TRM166, TRM243, TRM276
+  S9 rhythm stability: 20   excluded vs 24: TRM166, TRM243, TRM273, TRM279
   S10 no low-confidence strip: 10   excluded vs 24: TRM152, TRM248, TRM254, TRM166, TRM172, TRM181, TRM215, TRM243, TRM267, TRM272, TRM273, TRM274, TRM276, TRM279
+  S11 literal wrap rule: 21   excluded vs 24: TRM166, TRM243, TRM267
+  S12 primary + TRM166: 23   excluded vs 24: TRM243
 
 Dense:
      record  pa_windows  pa_and_clean  rhythm_concordant  dense  D1 nitroprusside  D2 traceable patch
@@ -119,25 +121,25 @@ TRM279-RHC1         105           104               True   True             Fals
   dense n 19; D1 9; D2 14
 
 Clean-window pass rates by state (window level, +/-60 s windows, pairs in each set before the >=3-window minimum; T-3 flag if |diff| > 10 pp):
-  primary                      patch c=0.54: baseline 83.9% (n 273), on-drug 91.3% (n 276), diff +7.4 pp
-  primary                      patch c=0.82: baseline 75.1% (n 273), on-drug 79.3% (n 276), diff +4.3 pp
+  primary                      patch c=0.54: baseline 87.9% (n 273), on-drug 94.2% (n 276), diff +6.3 pp
+  primary                      patch c=0.82: baseline 76.6% (n 273), on-drug 80.4% (n 276), diff +3.9 pp
   S1 traceable patch           patch c=0.54: baseline 97.0% (n 201), on-drug 99.5% (n 204), diff +2.5 pp
   S1 traceable patch           patch c=0.82: baseline 90.0% (n 201), on-drug 95.1% (n 204), diff +5.0 pp
-  S2 systemic only             patch c=0.54: baseline 82.3% (n 249), on-drug 90.5% (n 252), diff +8.1 pp
-  S2 systemic only             patch c=0.82: baseline 72.7% (n 249), on-drug 78.6% (n 252), diff +5.9 pp
+  S2 systemic only             patch c=0.54: baseline 86.7% (n 249), on-drug 93.7% (n 252), diff +6.9 pp
+  S2 systemic only             patch c=0.82: baseline 74.3% (n 249), on-drug 79.8% (n 252), diff +5.5 pp
   S3 Mac-Lab lead I            leadI c=0.54: baseline 84.0% (n 213), on-drug 89.4% (n 216), diff +5.3 pp
   S3 Mac-Lab lead I            leadI c=0.82: baseline 76.1% (n 213), on-drug 78.2% (n 216), diff +2.2 pp
   S5 no co-treatment           patch c=0.54: baseline 89.9% (n 237), on-drug 96.2% (n 240), diff +6.4 pp
   S5 no co-treatment           patch c=0.82: baseline 83.1% (n 237), on-drug 88.8% (n 240), diff +5.6 pp
-  S6 TRM203 dropped            patch c=0.54: baseline 83.1% (n 261), on-drug 90.9% (n 264), diff +7.8 pp
-  S6 TRM203 dropped            patch c=0.82: baseline 73.9% (n 261), on-drug 79.5% (n 264), diff +5.6 pp
-  S7 no AF / V-paced           patch c=0.54: baseline 88.9% (n 144), on-drug 91.7% (n 144), diff +2.8 pp
-  S7 no AF / V-paced           patch c=0.82: baseline 87.5% (n 144), on-drug 89.6% (n 144), diff +2.1 pp
-  S9 rhythm stability          patch c=0.54: baseline 82.3% (n 249), on-drug 90.5% (n 252), diff +8.1 pp
-  S9 rhythm stability          patch c=0.82: baseline 72.7% (n 249), on-drug 77.4% (n 252), diff +4.7 pp
+  S6 TRM203 dropped            patch c=0.54: baseline 87.4% (n 261), on-drug 93.9% (n 264), diff +6.6 pp
+  S6 TRM203 dropped            patch c=0.82: baseline 75.5% (n 261), on-drug 80.7% (n 264), diff +5.2 pp
+  S7 no AF / V-paced           patch c=0.54: baseline 96.5% (n 144), on-drug 97.2% (n 144), diff +0.7 pp
+  S7 no AF / V-paced           patch c=0.82: baseline 90.3% (n 144), on-drug 91.7% (n 144), diff +1.4 pp
+  S9 rhythm stability          patch c=0.54: baseline 86.7% (n 249), on-drug 93.7% (n 252), diff +6.9 pp
+  S9 rhythm stability          patch c=0.82: baseline 74.3% (n 249), on-drug 78.6% (n 252), diff +4.3 pp
   S10 no low-confidence strip  patch c=0.54: baseline 93.2% (n 117), on-drug 97.5% (n 120), diff +4.3 pp
   S10 no low-confidence strip  patch c=0.82: baseline 86.3% (n 117), on-drug 81.7% (n 120), diff -4.7 pp
-  all 24 candidates            patch c=0.54: baseline 84.6% (n 285), on-drug 91.7% (n 288), diff +7.1 pp
-  all 24 candidates            patch c=0.82: baseline 75.8% (n 285), on-drug 80.2% (n 288), diff +4.4 pp
+  all 24 candidates            patch c=0.54: baseline 88.4% (n 285), on-drug 94.4% (n 288), diff +6.0 pp
+  all 24 candidates            patch c=0.82: baseline 77.2% (n 285), on-drug 81.2% (n 288), diff +4.1 pp
 
-Patch windows (+/-60 s): 573; non-finite 0; wrap 24; flat>1 s 0; HR/beats fail 4; tcorr<0.54 45
+Patch windows (+/-60 s): 573; non-finite 0; wrap 0; flat>1 s 0; HR/beats fail 4; tcorr<0.54 45

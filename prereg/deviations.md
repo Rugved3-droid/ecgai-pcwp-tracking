@@ -169,3 +169,64 @@ Decided by Rugved Parmar. Recorded and committed before the key was opened.
 - **Reader 2** (Md Fahim, 5 pairs, 30 strips) is unchanged. That comparison is now between the unreviewed AI labels and a human reader.
 - **Disclosure in the methods:** rhythm labels came from an AI model and were accepted by the clinician without strip-by-strip review. Reader-2 agreement, S9 and S10 are the checks.
 - **Outcome-linked model output seen:** none. No model has been run on SCG-RHC.
+
+## 10. 2026-12-05: TRM267 passes the wrap rule; new sets S11 and S12; Phase 3 implementation details fixed before any model run (change + clarifications)
+
+Decided by Rugved Parmar after the step-7 n were seen (`2ac4a37`). Recorded and committed before any model, feature or embedding was computed on SCG-RHC.
+
+**A. TRM267 and the int32-wrap rule (change):**
+- The wrap rule (plan §2.2, component W) targets corrupted raw samples.
+- TRM267's processed patch sits on a steady DC offset of about +220 to +230 mV, under an intact ECG. The 0.5–40 Hz input filter removes that offset.
+- So the rule is judged not to apply to TRM267, and its windows are evaluated without W. All 24 W failures in step 7 were TRM267's; no other record is affected.
+- **Primary n = 22** (excluded: TRM166 for rhythm, TRM243 for clean windows).
+
+**B. New sensitivity sets:**
+- **S11, literal wrap rule:** TRM267 excluded, n = 21.
+- **S12, primary + TRM166:** TRM166's only exclusion is a rhythm change, and that rests on a low-confidence call between complete heart block and ventricular pacing.
+- Both are reported like S1–S10, with the primary model.
+
+**C. Implementation details the frozen plan leaves open, fixed now, before any model run:**
+1. **Seeds:** the plan says "seed fixed at freezing" for the patient bootstrap and the Freedman–Lane permutation but gives no number. The project seed **20261205** is used, the only seed recorded at freezing (`results/prereg_clean_thresholds.json`).
+2. **Patch polarity (§2.3):**
+   - **Median beat:** the whole-recording median beat of the processed patch, from `src/features.py` `median_beat` (0.5–40 Hz band-pass, beats aligned on `rpeaks`, beats with r < 0.85 to the template dropped). Non-finite samples are set to 0 first.
+   - **Largest QRS deflection:** the sample of largest absolute value within ±100 ms of the fiducial. The recording is flipped if that sample is negative.
+   - **Scope:** applies to every patch recording used (pairs, dense and H1). Mac-Lab leads are not flipped.
+3. **Student input:**
+   - one 10-s window (5,000 samples, 500 Hz, as stored, polarity applied) → `prep()` of `src/phase2_train.py` without augmentation (0.5–40 Hz filter, 500 → 250 Hz, z-score) → `models/student_base.pt`;
+   - output: the PCWP > 15 logit.
+   - **State value:** the median over clean windows (plan §2.1).
+4. **ECG-derived HR per window:** 60 / median RR from `src/features.py` `rpeaks`, as in the clean-window check. The state value is the median over clean windows.
+5. **QT and QRS amplitude:** `src/features.py` `features()` v1 with the frozen parameters (`results/phase0b_features_dev_choice.json`: QF 0.08, QS 13, QT thr, TF 0.2), per clean window (`qt`, `qrs_ptp`). The state value is the median of the windows where the feature is measurable. A state needs at least 1 measurable window; otherwise the pair is missing for that feature and is listed.
+6. **ECGFounder:**
+   - **Model and input:** `src/encoder.py` (sha256-pinned 1-lead checkpoint), its own `prep()`, applied per clean patch window after polarity.
+   - **PCA:** fitted on the 1,024-dimensional embeddings of PTB-XL folds 1–8 lead I (all 17,418 ECGs). Each dimension is first z-scored with the folds 1–8 mean and SD, as in Phase 0b §4.1.
+   - **Use:** the first 4 PCs; state value = the median over clean windows.
+7. **Freedman–Lane:**
+   - **Statistic:** the partial F for adding ΔPC1–4 to the regression of ΔPCWP on ΔHR, baseline PCWP and elapsed time (with intercept).
+   - **Permutations:** permute the residuals of the covariates-only model, add them back to its fitted values, and refit both models; 10,000 permutations. p = (1 + #{F_perm ≥ F_obs}) / (1 + 10,000).
+8. **H2 partial r:** the correlation of the residuals of Δlogit and of ΔPCWP, each regressed on the 3 covariates. Bootstrap: 2,000 resamples of patients.
+9. **HR-only comparison:**
+   - The HR-only model (`results/phase2_hr_model.json`) is linear in HR with a positive slope, so ρ(Δ HR-only model, ΔPCWP) = ρ(ΔHR, ΔPCWP).
+   - Difference: ρ(Δlogit, ΔPCWP) − ρ(ΔHR, ΔPCWP), paired bootstrap of patients, 2,000 resamples.
+10. **Mixed model:**
+    - statsmodels MixedLM, REML: logit ~ PCWP + HR + elapsed + (1 | patient).
+    - Two rows per patient (baseline elapsed = 0; on-drug elapsed = wedge-to-wedge minutes), primary set.
+11. **Dense:**
+    - **Windows:** the record-grid 10-s windows of `results/phase0b_pa_windows.csv` that are PA-like, lie between baseline wedge − 120 s and on-drug wedge + 300 s, and are clean (patch, c 0.54).
+    - **Model:** per patient OLS of logit_w on 1 + z(PAM_w) + HR_w + time basis.
+    - **Spline basis:** natural cubic spline in the truncated-power form (Hastie et al., *Elements of Statistical Learning*, eq. 5.4–5.5) with knots at the minimum, 25%, 50% and 75% quantiles, and maximum of window time. That gives 4 columns besides the intercept.
+    - **Quadratic sensitivity:** t and t², with t centred.
+    - **PAD sensitivity:** z(PAD) replaces z(PAM).
+12. **H1:**
+    - **Cohort:** the 72 first procedures (`src/prereg_h1_cohort.py`). The baseline wedge time is the first PCW timestamp of the BASELINE phase (`results/scg_annotations.csv`).
+    - **Windows:** ±60 s, ≥ 3 clean patch windows; otherwise the patient is missing and listed.
+    - **AUROC vs 0.5:** tested by the two-sided Mann–Whitney U test.
+    - **Comparators:** leave-one-patient-out logistic regression, unpenalised (statsmodels Logit), with features HR, or HR + age + sex (male = 1).
+    - **ΔAUROC:** student vs HR + age + sex, paired bootstrap, 2,000 resamples.
+    - **Sensitivity:** the student on Mac-Lab lead I where the record has a lead I with ≥ 3 clean windows (no flip).
+13. **Sets S3 and S8:**
+    - **S3** uses the student on Mac-Lab lead I windows (clean-window check on lead I).
+    - **S8** uses c = 0.82 windows.
+    - Each set's state values come from that set's own clean windows.
+
+**Outcome-linked model output seen:** none.
