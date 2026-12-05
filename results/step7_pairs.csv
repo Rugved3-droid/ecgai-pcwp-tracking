@@ -1,0 +1,25 @@
+record,cls_bl,cls_vi,rhythm_concordant,mixed_or_noninterp,any_low_conf,af_or_vpaced,n_patch60_054_bl,n_patch60_054_vi,ok_patch60_054,n_patch60_082_bl,n_patch60_082_vi,ok_patch60_082,n_patch120_054_bl,n_patch120_054_vi,ok_patch120_054,n_leadI60_054_bl,n_leadI60_054_vi,ok_leadI60_054,primary,S1 traceable patch,S2 systemic only,S3 Mac-Lab lead I,S4 +/-120 s,S5 no co-treatment,S6 TRM203 dropped,S7 no AF / V-paced,S8 c = 0.82,S9 rhythm stability,S10 no low-confidence strip
+TRM152-RHC1,ventricular-paced,ventricular-paced,True,False,True,True,12,12,True,12,12,True,24,24,True,10.0,11.0,True,True,True,True,True,True,True,True,False,True,True,False
+TRM158-RHC2,ventricular-paced,ventricular-paced,True,False,False,True,5,10,True,0,0,False,9,19,True,1.0,6.0,False,True,False,True,False,True,False,True,False,False,True,True
+TRM163-RHC1,ventricular-paced,ventricular-paced,True,False,False,True,11,11,True,8,6,True,20,22,True,12.0,11.0,True,True,True,True,True,True,False,True,False,True,True,True
+TRM164-RHC1,sinus,sinus,True,False,False,False,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,True,True,True,True
+TRM198-RHC1,sinus,sinus,True,False,False,False,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,True,True,True,True
+TRM248-RHC1,sinus,sinus,True,False,True,False,8,12,True,7,12,True,14,21,True,6.0,11.0,True,True,True,True,True,True,True,True,True,True,True,False
+TRM254-RHC1,sinus,sinus,True,False,True,False,12,12,True,12,12,True,24,24,True,0.0,0.0,False,True,True,True,False,True,True,True,True,True,True,False
+TRM255-RHC1,ventricular-paced,ventricular-paced,True,False,False,True,9,12,True,9,11,True,15,24,True,9.0,11.0,True,True,True,True,True,True,True,True,False,True,True,True
+TRM268-RHC1,sinus,sinus,True,False,False,False,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,True,True,True,True
+TRM278-RHC1,ventricular-paced,ventricular-paced,True,False,False,True,12,12,True,12,12,True,24,23,True,0.0,0.0,False,True,True,True,False,True,True,True,False,True,True,True
+TRM166-RHC1,other: complete heart block,ventricular-paced,False,True,True,True,12,12,True,11,12,True,24,24,True,0.0,0.0,False,False,False,False,False,False,False,False,False,False,False,False
+TRM172-RHC1,AF/flutter,AF/flutter,True,False,True,True,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,False,True,True,False
+TRM181-RHC1,ventricular-paced,ventricular-paced,True,False,True,True,12,12,True,5,12,True,24,19,True,12.0,12.0,True,True,True,True,True,True,True,True,False,True,True,False
+TRM215-RHC1,AF/flutter,AF/flutter,True,False,True,True,11,12,True,9,12,True,23,24,True,0.0,0.0,False,True,True,True,False,True,True,True,False,True,True,False
+TRM234-RHC1,ventricular-paced,ventricular-paced,True,False,False,True,12,12,True,12,12,True,24,24,True,0.0,0.0,False,True,False,True,False,True,True,True,False,True,True,True
+TRM243-RHC1,AF/flutter,AF/flutter,True,False,True,True,2,7,False,0,1,False,9,15,True,12.0,12.0,True,False,False,False,True,True,False,False,False,False,False,False
+TRM267-RHC1,other: junctional,other: junctional,True,False,True,False,0,0,False,0,0,False,0,0,False,0.0,0.0,False,False,False,False,False,False,False,False,False,False,False,False
+TRM272-RHC1,sinus,sinus,True,False,True,False,12,12,True,12,12,True,24,24,True,9.0,12.0,True,True,True,True,True,True,True,True,True,True,True,False
+TRM273-RHC1,sinus,sinus,True,True,True,False,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,True,True,False,False
+TRM274-RHC1,sinus,sinus,True,False,True,False,12,12,True,11,12,True,24,24,True,12.0,12.0,True,True,True,True,True,True,True,True,True,True,True,False
+TRM276-RHC1,AF/flutter,AF/flutter,True,False,True,True,3,8,True,0,0,False,6,13,True,12.0,12.0,True,True,False,True,True,True,True,True,False,False,True,False
+TRM279-RHC1,sinus,sinus,True,True,True,False,12,12,True,12,12,True,24,23,True,0.0,0.0,False,True,False,True,False,True,True,True,True,True,False,False
+TRM203-RHC1,sinus,sinus,True,False,False,False,12,12,True,12,9,True,24,21,True,12.0,11.0,True,True,True,False,True,True,True,False,True,True,True,True
+TRM253-RHC1,sinus,sinus,True,False,False,False,12,12,True,12,12,True,24,24,True,12.0,12.0,True,True,True,False,True,True,True,True,True,True,True,True

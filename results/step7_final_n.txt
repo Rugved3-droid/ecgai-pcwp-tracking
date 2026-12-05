@@ -1,0 +1,143 @@
+Step 7 final n. Candidate pairs 24; strips 144; reader-1 labels = labels_reader1_v2.csv.
+
+Rhythm by state (majority of 3 strips):
+     record    state                   state_cls  mixed  no_interp                                                                        strips  any_low
+TRM152-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced     True
+TRM152-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM158-RHC2 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM158-RHC2  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM163-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM163-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM164-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM164-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM166-RHC1 baseline other: complete heart block   True      False ventricular-paced | other: complete heart block | other: complete heart block     True
+TRM166-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced     True
+TRM172-RHC1 baseline                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM172-RHC1  on-drug                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM181-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced     True
+TRM181-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced     True
+TRM198-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM198-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM203-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM203-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM215-RHC1 baseline                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM215-RHC1  on-drug                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM234-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM234-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM243-RHC1 baseline                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM243-RHC1  on-drug                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM248-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus     True
+TRM248-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM253-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM253-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM254-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus     True
+TRM254-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus     True
+TRM255-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM255-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM267-RHC1 baseline           other: junctional  False      False                     other: junctional | other: junctional | other: junctional    False
+TRM267-RHC1  on-drug           other: junctional  False      False                     other: junctional | other: junctional | other: junctional     True
+TRM268-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM268-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM272-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM272-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus     True
+TRM273-RHC1 baseline                       sinus   True      False                                             ventricular-paced | sinus | sinus     True
+TRM273-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM274-RHC1 baseline                       sinus  False      False                                                         sinus | sinus | sinus     True
+TRM274-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus    False
+TRM276-RHC1 baseline                  AF/flutter  False      False                                uninterpretable | uninterpretable | AF/flutter     True
+TRM276-RHC1  on-drug                  AF/flutter  False      False                                          AF/flutter | AF/flutter | AF/flutter     True
+TRM278-RHC1 baseline           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM278-RHC1  on-drug           ventricular-paced  False      False                     ventricular-paced | ventricular-paced | ventricular-paced    False
+TRM279-RHC1 baseline                       sinus   True      False                                                    sinus | sinus | AF/flutter     True
+TRM279-RHC1  on-drug                       sinus  False      False                                                         sinus | sinus | sinus     True
+
+rhythm-concordant pairs 23; pairs with >=3 clean patch windows (+/-60 s, c 0.54) at both states 22
+
+Pair table:
+                                  cls_bl             cls_vi  rhythm_concordant  n_patch60_054_bl  n_patch60_054_vi  n_patch60_082_bl  n_patch60_082_vi  n_patch120_054_bl  n_patch120_054_vi  n_leadI60_054_bl  n_leadI60_054_vi  mixed_or_noninterp  any_low_conf  af_or_vpaced  primary
+record                                                                                                                                                                                                                                                                                   
+TRM152-RHC1            ventricular-paced  ventricular-paced               True                12                12                12                12                 24                 24              10.0              11.0               False          True          True     True
+TRM158-RHC2            ventricular-paced  ventricular-paced               True                 5                10                 0                 0                  9                 19               1.0               6.0               False         False          True     True
+TRM163-RHC1            ventricular-paced  ventricular-paced               True                11                11                 8                 6                 20                 22              12.0              11.0               False         False          True     True
+TRM164-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0               False         False         False     True
+TRM198-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0               False         False         False     True
+TRM248-RHC1                        sinus              sinus               True                 8                12                 7                12                 14                 21               6.0              11.0               False          True         False     True
+TRM254-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24               0.0               0.0               False          True         False     True
+TRM255-RHC1            ventricular-paced  ventricular-paced               True                 9                12                 9                11                 15                 24               9.0              11.0               False         False          True     True
+TRM268-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0               False         False         False     True
+TRM278-RHC1            ventricular-paced  ventricular-paced               True                12                12                12                12                 24                 23               0.0               0.0               False         False          True     True
+TRM166-RHC1  other: complete heart block  ventricular-paced              False                12                12                11                12                 24                 24               0.0               0.0                True          True          True    False
+TRM172-RHC1                   AF/flutter         AF/flutter               True                12                12                12                12                 24                 24              12.0              12.0               False          True          True     True
+TRM181-RHC1            ventricular-paced  ventricular-paced               True                12                12                 5                12                 24                 19              12.0              12.0               False          True          True     True
+TRM215-RHC1                   AF/flutter         AF/flutter               True                11                12                 9                12                 23                 24               0.0               0.0               False          True          True     True
+TRM234-RHC1            ventricular-paced  ventricular-paced               True                12                12                12                12                 24                 24               0.0               0.0               False         False          True     True
+TRM243-RHC1                   AF/flutter         AF/flutter               True                 2                 7                 0                 1                  9                 15              12.0              12.0               False          True          True    False
+TRM267-RHC1            other: junctional  other: junctional               True                 0                 0                 0                 0                  0                  0               0.0               0.0               False          True         False    False
+TRM272-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24               9.0              12.0               False          True         False     True
+TRM273-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0                True          True         False     True
+TRM274-RHC1                        sinus              sinus               True                12                12                11                12                 24                 24              12.0              12.0               False          True         False     True
+TRM276-RHC1                   AF/flutter         AF/flutter               True                 3                 8                 0                 0                  6                 13              12.0              12.0               False          True          True     True
+TRM279-RHC1                        sinus              sinus               True                12                12                12                12                 24                 23               0.0               0.0                True          True         False     True
+TRM203-RHC1                        sinus              sinus               True                12                12                12                 9                 24                 21              12.0              11.0               False         False         False     True
+TRM253-RHC1                        sinus              sinus               True                12                12                12                12                 24                 24              12.0              12.0               False         False         False     True
+
+Final n per set:
+  primary: 21   excluded vs 24: TRM166, TRM243, TRM267
+  S1 traceable patch: 17   excluded vs 24: TRM158, TRM166, TRM234, TRM243, TRM267, TRM276, TRM279
+  S2 systemic only: 19   excluded vs 24: TRM166, TRM243, TRM267, TRM203, TRM253
+  S3 Mac-Lab lead I: 16   excluded vs 24: TRM158, TRM254, TRM278, TRM166, TRM215, TRM234, TRM267, TRM279
+  S4 +/-120 s: 22   excluded vs 24: TRM166, TRM267
+  S5 no co-treatment: 19   excluded vs 24: TRM158, TRM163, TRM166, TRM243, TRM267
+  S6 TRM203 dropped: 20   excluded vs 24: TRM166, TRM243, TRM267, TRM203
+  S7 no AF / V-paced: 11   excluded vs 24: TRM152, TRM158, TRM163, TRM255, TRM278, TRM166, TRM172, TRM181, TRM215, TRM234, TRM243, TRM267, TRM276
+  S8 c = 0.82: 19   excluded vs 24: TRM158, TRM166, TRM243, TRM267, TRM276
+  S9 rhythm stability: 19   excluded vs 24: TRM166, TRM243, TRM267, TRM273, TRM279
+  S10 no low-confidence strip: 10   excluded vs 24: TRM152, TRM248, TRM254, TRM166, TRM172, TRM181, TRM215, TRM243, TRM267, TRM272, TRM273, TRM274, TRM276, TRM279
+
+Dense:
+     record  pa_windows  pa_and_clean  rhythm_concordant  dense  D1 nitroprusside  D2 traceable patch
+TRM152-RHC1         199           199               True   True              True                True
+TRM158-RHC2         227           100               True   True              True               False
+TRM163-RHC1          67            50               True   True              True                True
+TRM164-RHC1         150           149               True   True              True                True
+TRM198-RHC1         249           248               True   True              True                True
+TRM254-RHC1          49            48               True   True              True                True
+TRM255-RHC1         170           168               True   True              True                True
+TRM268-RHC1          25            25               True   True              True                True
+TRM278-RHC1         256           256               True   True              True                True
+TRM166-RHC1         111           111              False  False             False               False
+TRM172-RHC1          26            26               True   True             False                True
+TRM181-RHC1          41            41               True   True             False                True
+TRM215-RHC1          96            96               True   True             False                True
+TRM234-RHC1          62            62               True   True             False               False
+TRM243-RHC1          90            44               True   True             False               False
+TRM272-RHC1          86            86               True   True             False                True
+TRM273-RHC1          73            73               True   True             False                True
+TRM274-RHC1          77            76               True   True             False                True
+TRM276-RHC1          67            23               True   True             False               False
+TRM279-RHC1         105           104               True   True             False               False
+  dense n 19; D1 9; D2 14
+
+Clean-window pass rates by state (window level, +/-60 s windows, pairs in each set before the >=3-window minimum; T-3 flag if |diff| > 10 pp):
+  primary                      patch c=0.54: baseline 83.9% (n 273), on-drug 91.3% (n 276), diff +7.4 pp
+  primary                      patch c=0.82: baseline 75.1% (n 273), on-drug 79.3% (n 276), diff +4.3 pp
+  S1 traceable patch           patch c=0.54: baseline 97.0% (n 201), on-drug 99.5% (n 204), diff +2.5 pp
+  S1 traceable patch           patch c=0.82: baseline 90.0% (n 201), on-drug 95.1% (n 204), diff +5.0 pp
+  S2 systemic only             patch c=0.54: baseline 82.3% (n 249), on-drug 90.5% (n 252), diff +8.1 pp
+  S2 systemic only             patch c=0.82: baseline 72.7% (n 249), on-drug 78.6% (n 252), diff +5.9 pp
+  S3 Mac-Lab lead I            leadI c=0.54: baseline 84.0% (n 213), on-drug 89.4% (n 216), diff +5.3 pp
+  S3 Mac-Lab lead I            leadI c=0.82: baseline 76.1% (n 213), on-drug 78.2% (n 216), diff +2.2 pp
+  S5 no co-treatment           patch c=0.54: baseline 89.9% (n 237), on-drug 96.2% (n 240), diff +6.4 pp
+  S5 no co-treatment           patch c=0.82: baseline 83.1% (n 237), on-drug 88.8% (n 240), diff +5.6 pp
+  S6 TRM203 dropped            patch c=0.54: baseline 83.1% (n 261), on-drug 90.9% (n 264), diff +7.8 pp
+  S6 TRM203 dropped            patch c=0.82: baseline 73.9% (n 261), on-drug 79.5% (n 264), diff +5.6 pp
+  S7 no AF / V-paced           patch c=0.54: baseline 88.9% (n 144), on-drug 91.7% (n 144), diff +2.8 pp
+  S7 no AF / V-paced           patch c=0.82: baseline 87.5% (n 144), on-drug 89.6% (n 144), diff +2.1 pp
+  S9 rhythm stability          patch c=0.54: baseline 82.3% (n 249), on-drug 90.5% (n 252), diff +8.1 pp
+  S9 rhythm stability          patch c=0.82: baseline 72.7% (n 249), on-drug 77.4% (n 252), diff +4.7 pp
+  S10 no low-confidence strip  patch c=0.54: baseline 93.2% (n 117), on-drug 97.5% (n 120), diff +4.3 pp
+  S10 no low-confidence strip  patch c=0.82: baseline 86.3% (n 117), on-drug 81.7% (n 120), diff -4.7 pp
+  all 24 candidates            patch c=0.54: baseline 84.6% (n 285), on-drug 91.7% (n 288), diff +7.1 pp
+  all 24 candidates            patch c=0.82: baseline 75.8% (n 285), on-drug 80.2% (n 288), diff +4.4 pp
+
+Patch windows (+/-60 s): 573; non-finite 0; wrap 24; flat>1 s 0; HR/beats fail 4; tcorr<0.54 45
