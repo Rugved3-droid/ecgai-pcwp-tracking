@@ -134,4 +134,6 @@ Decided by Rugved Parmar.
 
 **Instructions file:** the version-2 conventions are copied into `D:\overread_reader1\README_v2.md` (sha256 `24034c5007805ecb6d6b957506f2e49e2ac029f9e37e8d5e46f406ae533f66cc`).
 
+**Note (2026-12-05):** the line "Use `uninterpretable` only when no row allows a rhythm judgement." in `README_v2.md` (under "Conventions kept from version 1") was added by the AI assistant (Claude Code), not specified by Rugved Parmar, and was approved by Rugved Parmar after the fact. `README_v2.md` is unchanged: sha256 `24034c5007805ecb6d6b957506f2e49e2ac029f9e37e8d5e46f406ae533f66cc`, as recorded above.
+
 **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
