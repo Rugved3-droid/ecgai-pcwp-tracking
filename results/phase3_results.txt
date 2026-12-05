@@ -1,0 +1,63 @@
+=== H2 primary (patch, primary set, +/-60 s, c 0.54) ===
+n 22; b -0.0096 logit/mmHg, 95% CI -0.0305 to 0.0114 (t, df 17); p 0.3487; HC3 SE 0.0110, p 0.3979
+partial r -0.228 (bootstrap 95% CI -0.634 to 0.212; 2000 valid resamples)
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.3172      0.233      1.360      0.192      -0.175       0.809
+dpcwp         -0.0096      0.010     -0.964      0.349      -0.031       0.011
+d_hr           0.0109      0.010      1.064      0.302      -0.011       0.032
+pcwp_bl       -0.0114      0.010     -1.114      0.281      -0.033       0.010
+elapsed       -0.0022      0.003     -0.758      0.459      -0.008       0.004
+==============================================================================
+Tracking claim (b > 0 with 95% CI excluding 0): NOT MET: not detected at this n
+HR-only comparison: rho(dlogit, dPCWP) -0.120; rho(d HR-only model, dPCWP) = rho(dHR, dPCWP) -0.117; difference -0.003 (paired bootstrap 95% CI -0.657 to 0.674) -> superiority over HR not shown
+Mixed model (REML, 2 rows x 22): PCWP coef -0.0055 (95% CI -0.0175 to 0.0065); converged True
+Descriptive: dPCWP mean -7.64 (SD 6.18); dlogit mean 0.061 (SD 0.211); dHR mean -0.46 bpm (SD 4.76)
+ === H2 sensitivity sets (primary model) ===                         set  n       b      lo     hi      p  se_hc3  p_hc3  partial_r  rho_dlogit  rho_dhr
+                    primary 22 -0.0096 -0.0305 0.0114 0.3487  0.0110 0.3979    -0.2276     -0.1196  -0.1167
+         S1 traceable patch 17 -0.0019 -0.0203 0.0166 0.8292  0.0131 0.8885    -0.0635     -0.0062  -0.1784
+           S2 systemic only 20 -0.0103 -0.0315 0.0109 0.3161  0.0117 0.3929    -0.2587     -0.2679  -0.0174
+          S3 Mac-Lab lead I 16 -0.0158 -0.0611 0.0296 0.4609  0.0428 0.7198    -0.2245      0.0383  -0.3112
+                S4 +/-120 s 23 -0.0075 -0.0263 0.0114 0.4159  0.0080 0.3610    -0.1926     -0.1220  -0.1289
+         S5 no co-treatment 19 -0.0018 -0.0295 0.0258 0.8882  0.0114 0.8741    -0.0382     -0.0872  -0.2916
+          S6 TRM203 dropped 21 -0.0113 -0.0328 0.0102 0.2813  0.0125 0.3798    -0.2685     -0.1101  -0.1309
+         S7 no AF / V-paced 12 -0.0009 -0.0251 0.0233 0.9301  0.0193 0.9629    -0.0343     -0.0175  -0.3853
+                S8 c = 0.82 20  0.0035 -0.0134 0.0204 0.6630  0.0106 0.7441     0.1140      0.0385  -0.1003
+        S9 rhythm stability 20 -0.0133 -0.0363 0.0096 0.2346  0.0174 0.4547    -0.3045     -0.1894  -0.1351
+S10 no low-confidence strip 10 -0.0309 -0.0713 0.0095 0.1062  0.0134 0.0692    -0.6606     -0.1520  -0.4073
+      S11 literal wrap rule 21 -0.0056 -0.0276 0.0164 0.5982  0.0106 0.6043    -0.1332     -0.0470  -0.1461
+       S12 primary + TRM166 23 -0.0088 -0.0295 0.0119 0.3847  0.0104 0.4099    -0.2055     -0.1349  -0.1016
+Robustness (b keeps its sign in S1, S2, S3, S4): {'S1 traceable patch': np.True_, 'S2 systemic only': np.True_, 'S3 Mac-Lab lead I': np.True_, 'S4 +/-120 s': np.True_} -> ROBUST
+ === H2-arm (patch, +/-60 s, c 0.54) ===
+-- primary
+                 n         b        lo         hi         p                   missing         F     df  p_param    p_holm
+qt              20  2.963797 -4.616032  10.543626  0.417682  TRM276-RHC1, TRM253-RHC1       NaN    NaN      NaN  0.879362
+qrs_ptp         21 -0.015383 -0.045382   0.014616  0.293121               TRM276-RHC1       NaN    NaN      NaN  0.879362
+ecgfounder_4pc  22       NaN       NaN        NaN  0.762624                            0.449074  4, 14  0.77147  0.879362
+-- S1 traceable patch
+                 n         b        lo         hi        p      missing         F    df   p_param    p_holm
+qt              16  4.662503  -5.35024  14.675246  0.32742  TRM253-RHC1       NaN   NaN       NaN  0.982259
+qrs_ptp         17 -0.012037 -0.051472   0.027397  0.51858                    NaN   NaN       NaN  1.000000
+ecgfounder_4pc  17       NaN       NaN        NaN   0.9989               0.023353  4, 9  0.998725  1.000000
+ === Dense PA-pressure tracking (student, patch; secondary) ===
+                   analysis  n_patients  n_windows  mean_beta      lo     hi       t      p
+dense primary (PAM, spline)          19       1874    -0.0236 -0.0621 0.0149 -1.2873 0.2143
+             quadratic time          19       1874    -0.0140 -0.0491 0.0212 -0.8337 0.4154
+                        PAD          19       1874    -0.0142 -0.0429 0.0146 -1.0364 0.3137
+           D1 nitroprusside           9       1243    -0.0181 -0.0799 0.0438 -0.6727 0.5201
+         D2 traceable patch          14       1541    -0.0146 -0.0487 0.0194 -0.9306 0.3690
+ === H1 baseline discrimination (secondary) ===
+-- patch (primary): n 62 of 72; missing: TRM137-RHC1, TRM145-RHC1, TRM148-RHC1, TRM158-RHC1, TRM159-RHC1, TRM235-RHC1, TRM243-RHC1, TRM246-RHC1, TRM260-RHC1, TRM267-RHC1
+   Spearman rho(logit, PCWP) 0.090
+-- patch, W not applied: n 65 of 72; missing: TRM145-RHC1, TRM148-RHC1, TRM158-RHC1, TRM159-RHC1, TRM235-RHC1, TRM243-RHC1, TRM246-RHC1
+   Spearman rho(logit, PCWP) 0.048
+-- Mac-Lab lead I (sensitivity): n 49 of 72; missing: TRM148-RHC1, TRM158-RHC1, TRM159-RHC1, TRM166-RHC1, TRM175-RHC1, TRM215-RHC1, TRM219-RHC1, TRM220-RHC1, TRM229-RHC1, TRM231-RHC1, TRM233-RHC1, TRM234-RHC1, TRM254-RHC1, TRM260-RHC1, TRM262-RHC1, TRM265-RHC1, TRM267-RHC1, TRM270-RHC1, TRM277-RHC1, TRM278-RHC1, TRM279-RHC1, TRM281-RHC1, TRM282-RHC1
+   Spearman rho(logit, PCWP) 0.149
+                       input threshold  n  n_pos  auroc     lo     hi   p_mw  auroc_hr  auroc_hr_age_sex  d_auroc_vs_hr_age_sex    d_lo    d_hi  p_holm
+             patch (primary)       >15 62     33 0.5674 0.4130 0.7094 0.3666    0.5925            0.7179                -0.1505 -0.3334  0.0307  0.7150
+             patch (primary)       >18 62     26 0.5694 0.4214 0.7148 0.3575    0.6197            0.7842                -0.2147 -0.3905 -0.0202  0.7150
+        patch, W not applied       >15 65     34 0.5484 0.4080 0.6844 0.5072    0.5863            0.7163                -0.1679 -0.3410  0.0140  0.9200
+        patch, W not applied       >18 65     27 0.5546 0.4122 0.6970 0.4600    0.6082            0.7788                -0.2242 -0.4076 -0.0396  0.9200
+Mac-Lab lead I (sensitivity)       >15 49     26 0.6054 0.4400 0.7609 0.2105    0.4766            0.6020                 0.0033 -0.2058  0.2141  0.2105
+Mac-Lab lead I (sensitivity)       >18 49     23 0.6371 0.4697 0.7900 0.1025    0.4883            0.7040                -0.0669 -0.2759  0.1412  0.2051
