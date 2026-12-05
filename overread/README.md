@@ -23,6 +23,6 @@
 - AV-sequential pacing → `ventricular-paced`. Atrial flutter → `AF/flutter`.
 - For `other`, use consistent terms in `other_text` (e.g. always `junctional`). Two "other" labels count as the same rhythm only if this text matches.
 - Do not open `overread/KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv`.
-- Do not run `git show`, `git diff` or `git log -p` on the commit that added the key.
+- Do not run `git show`, `git diff` or `git log -p` on the commits that added or changed the key (`1e44d1f`, `1310ffc`).
 - Commit your labels first.
 - Reader 2 works independently and does not see reader 1's labels.
