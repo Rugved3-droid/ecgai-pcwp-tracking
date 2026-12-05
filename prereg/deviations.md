@@ -87,3 +87,16 @@ Decided by Rugved Parmar before any strip was labelled. This replaces the strip 
   - Atrial flutter counts as AF/flutter.
   - Sinus with first-degree AV block or with ectopy counts as sinus.
 - **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
+
+## 7. 2026-12-05: reader 1 changed from Rugved Parmar to an AI model reviewed by Rugved Parmar (change; before any labels)
+
+Decided by Rugved Parmar. No strip had been labelled (`overread/labels_reader1.csv` was blank when this was recorded).
+- **What:** plan §6 named Rugved Parmar (clinician) as reader 1. **Reader 1 is now an AI model:** a fresh Claude Code session, started in a separate folder outside this repository (`D:\overread_reader1\`).
+  - **What it is given:** only the 144 reader-1 strip images, the blank label template (`labels_reader1.csv`) and `README.md`.
+  - **What it is not given:** the key, the manifest, the reader-2 files, the repository or any study data.
+- **Human review:** Rugved Parmar reviews every AI label. Each override is recorded with the original AI label, the final label and a reason. The final labels are committed before the key is joined.
+  - **Proposed for confirmation:** the analyses use the final, reviewed labels, and the unreviewed AI labels are kept and reported.
+- **Reader 2 unchanged:** Md Fahim (human clinician) labels the reader-2 sample (5 pairs, 30 strips, seed 20261206). That sample now measures **AI–human agreement** (Cohen's κ with bootstrap 95% CI). Agreement between reader 2 and the reviewed labels is reported too.
+- **How isolated the AI reader is:** it works in a separate folder and is told to use only those files. Whether it can read other folders on the same computer depends on that session's permission settings; this is a procedural safeguard, not a technical one unless those settings deny it.
+- **Disclosure:** stated in the methods as a limitation: rhythm labels were produced by an AI model with clinician review, not by an independent clinician reader.
+- **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
