@@ -1,49 +1,145 @@
-strip_id,record,state,window_start_s,window_end_s,leads,rows_all_nan,in_reader2
-S106,TRM234-RHC1,on-drug,1545.0,1555.0,Patch II III aVR V1,,False
-S119,TRM215-RHC1,baseline,295.0,305.0,Patch II III aVR V1,,False
-S147,TRM268-RHC1,baseline,1321.0,1331.0,Patch I II V1,,True
-S213,TRM279-RHC1,on-drug,1599.0,1609.0,Patch II III aVR V2 V3 V4 V6,,False
-S224,TRM203-RHC1,on-drug,1929.0,1939.0,Patch I II III aVR V1,,False
-S234,TRM273-RHC1,baseline,418.0,428.0,Patch I II III aVR V1,,False
-S250,TRM248-RHC1,baseline,688.0,698.0,Patch I II III aVR,,True
-S251,TRM198-RHC1,on-drug,4941.0,4951.0,Patch I II III aVR V1,,False
-S261,TRM166-RHC1,baseline,302.0,312.0,Patch II III aVR V1,,True
-S329,TRM253-RHC1,on-drug,2196.0,2206.0,Patch I II III aVR V1,,False
-S333,TRM273-RHC1,on-drug,2944.0,2954.0,Patch I II III aVR V1,,True
-S348,TRM279-RHC1,baseline,545.0,555.0,Patch II III aVR V2 V3 V4 V6,,False
-S379,TRM172-RHC1,baseline,310.0,320.0,Patch I II III aVR V1,,False
-S380,TRM254-RHC1,on-drug,1706.0,1716.0,Patch I II III aVR V1,,True
-S388,TRM268-RHC1,on-drug,2395.0,2405.0,Patch I II V1,,False
-S394,TRM272-RHC1,on-drug,2425.0,2435.0,Patch I II III aVR V1,,True
-S403,TRM255-RHC1,baseline,22.0,32.0,Patch I II III aVR V1,,False
-S439,TRM274-RHC1,baseline,936.0,946.0,Patch I II III aVR V1,,False
-S457,TRM181-RHC1,baseline,232.0,242.0,Patch I II III aVR V1,,False
-S462,TRM158-RHC2,on-drug,3573.0,3583.0,Patch I II III aVR V1,,False
-S498,TRM248-RHC1,on-drug,2605.0,2615.0,Patch I II III aVR,,False
-S506,TRM278-RHC1,on-drug,4543.0,4553.0,Patch II III aVR V1 V2 V3 V4 V6,,False
-S524,TRM243-RHC1,on-drug,1677.0,1687.0,Patch I II III aVR V1,,False
-S542,TRM152-RHC1,baseline,158.0,168.0,Patch I II III aVR V1,,False
-S569,TRM267-RHC1,baseline,406.0,416.0,Patch II III V1,,False
-S572,TRM278-RHC1,baseline,675.0,685.0,Patch II III aVR V1 V2 V3 V4 V6,,False
-S592,TRM276-RHC1,on-drug,1596.0,1606.0,Patch I II III aVR V1,,False
-S598,TRM274-RHC1,on-drug,3626.0,3636.0,Patch I II III aVR V1,,False
-S610,TRM203-RHC1,baseline,427.0,437.0,Patch I II III aVR V1,,False
-S612,TRM276-RHC1,baseline,416.0,426.0,Patch I II III aVR V1,,False
-S632,TRM164-RHC1,baseline,1112.0,1122.0,Patch I II III aVR V1,,True
-S637,TRM243-RHC1,baseline,551.0,561.0,Patch I II III aVR V1,,False
-S644,TRM163-RHC1,on-drug,1391.0,1401.0,Patch I II III aVR V1,,False
-S648,TRM215-RHC1,on-drug,1822.0,1832.0,Patch II III aVR V1,,False
-S683,TRM166-RHC1,on-drug,1632.0,1642.0,Patch II III aVR V1,,True
-S729,TRM163-RHC1,baseline,245.0,255.0,Patch I II III aVR V1,,True
-S733,TRM255-RHC1,on-drug,3209.0,3219.0,Patch I II III aVR V1,,False
-S797,TRM172-RHC1,on-drug,1382.0,1392.0,Patch I II III aVR V1,,False
-S835,TRM158-RHC2,baseline,521.0,531.0,Patch I II III aVR V1,,False
-S837,TRM234-RHC1,baseline,815.0,825.0,Patch II III aVR V1,,False
-S847,TRM181-RHC1,on-drug,1851.0,1861.0,Patch I II III aVR V1,,False
-S888,TRM253-RHC1,baseline,601.0,611.0,Patch I II III aVR V1,,False
-S911,TRM198-RHC1,baseline,192.0,202.0,Patch I II III aVR V1,,False
-S939,TRM152-RHC1,on-drug,1994.0,2004.0,Patch I II III aVR V1,,False
-S948,TRM254-RHC1,baseline,562.0,572.0,Patch I II III aVR V1,,False
-S984,TRM267-RHC1,on-drug,1744.0,1754.0,Patch II III V1,,False
-S989,TRM272-RHC1,baseline,443.0,453.0,Patch I II III aVR V1,,True
-S994,TRM164-RHC1,on-drug,2650.0,2660.0,Patch I II III aVR V1,,False
+strip_id,record,state,position,wedge_s,window_start_s,window_end_s,leads,rows_all_nan,in_reader2
+S1094,TRM203-RHC1,baseline,middle,437.0,432.0,442.0,Patch I II III aVR V1,,True
+S1168,TRM272-RHC1,on-drug,end,2435.0,2485.0,2495.0,Patch I II III aVR V1,,False
+S1212,TRM215-RHC1,on-drug,start,1832.0,1772.0,1782.0,Patch II III aVR V1,,False
+S1252,TRM254-RHC1,baseline,end,572.0,622.0,632.0,Patch I II III aVR V1,,False
+S1407,TRM164-RHC1,on-drug,start,2660.0,2600.0,2610.0,Patch I II III aVR V1,,False
+S1464,TRM276-RHC1,baseline,start,426.0,366.0,376.0,Patch I II III aVR V1,,False
+S1680,TRM276-RHC1,baseline,end,426.0,476.0,486.0,Patch I II III aVR V1,,False
+S1699,TRM253-RHC1,on-drug,start,2206.0,2146.0,2156.0,Patch I II III aVR V1,,False
+S1802,TRM268-RHC1,baseline,middle,1331.0,1326.0,1336.0,Patch I II V1,,True
+S1891,TRM272-RHC1,baseline,end,453.0,503.0,513.0,Patch I II III aVR V1,,False
+S1915,TRM278-RHC1,on-drug,middle,4553.0,4548.0,4558.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S1931,TRM181-RHC1,on-drug,end,1861.0,1911.0,1921.0,Patch I II III aVR V1,,False
+S1968,TRM274-RHC1,on-drug,middle,3636.0,3631.0,3641.0,Patch I II III aVR V1,,False
+S2067,TRM248-RHC1,baseline,end,698.0,748.0,758.0,Patch I II III aVR,,False
+S2069,TRM254-RHC1,on-drug,end,1716.0,1766.0,1776.0,Patch I II III aVR V1,,False
+S2089,TRM267-RHC1,baseline,middle,416.0,411.0,421.0,Patch II III V1,,False
+S2122,TRM248-RHC1,baseline,middle,698.0,693.0,703.0,Patch I II III aVR,,False
+S2237,TRM152-RHC1,on-drug,end,2004.0,2054.0,2064.0,Patch I II III aVR V1,,False
+S2277,TRM255-RHC1,baseline,end,32.0,82.0,92.0,Patch I II III aVR V1,,True
+S2337,TRM243-RHC1,on-drug,start,1687.0,1627.0,1637.0,Patch I II III aVR V1,,False
+S2339,TRM198-RHC1,baseline,start,202.0,142.0,152.0,Patch I II III aVR V1,,False
+S2358,TRM166-RHC1,on-drug,start,1642.0,1582.0,1592.0,Patch II III aVR V1,,True
+S2366,TRM255-RHC1,on-drug,start,3219.0,3159.0,3169.0,Patch I II III aVR V1,,True
+S2479,TRM273-RHC1,baseline,middle,428.0,423.0,433.0,Patch I II III aVR V1,,False
+S2519,TRM203-RHC1,on-drug,middle,1939.0,1934.0,1944.0,Patch I II III aVR V1,,True
+S2614,TRM267-RHC1,on-drug,start,1754.0,1694.0,1704.0,Patch II III V1,,False
+S2705,TRM272-RHC1,on-drug,start,2435.0,2375.0,2385.0,Patch I II III aVR V1,,False
+S2779,TRM253-RHC1,baseline,end,611.0,661.0,671.0,Patch I II III aVR V1,,False
+S2806,TRM215-RHC1,on-drug,middle,1832.0,1827.0,1837.0,Patch II III aVR V1,,False
+S2859,TRM276-RHC1,on-drug,end,1606.0,1656.0,1666.0,Patch I II III aVR V1,,False
+S2868,TRM253-RHC1,baseline,middle,611.0,606.0,616.0,Patch I II III aVR V1,,False
+S3044,TRM276-RHC1,baseline,middle,426.0,421.0,431.0,Patch I II III aVR V1,,False
+S3098,TRM279-RHC1,baseline,middle,555.0,550.0,560.0,Patch II III aVR V2 V3 V4 V6,,False
+S3112,TRM172-RHC1,baseline,start,320.0,260.0,270.0,Patch I II III aVR V1,,True
+S3197,TRM273-RHC1,baseline,start,428.0,368.0,378.0,Patch I II III aVR V1,,False
+S3237,TRM234-RHC1,on-drug,end,1555.0,1605.0,1615.0,Patch II III aVR V1,,False
+S3263,TRM164-RHC1,baseline,middle,1122.0,1117.0,1127.0,Patch I II III aVR V1,,False
+S3283,TRM254-RHC1,baseline,start,572.0,512.0,522.0,Patch I II III aVR V1,,False
+S3369,TRM267-RHC1,on-drug,middle,1754.0,1749.0,1759.0,Patch II III V1,,False
+S3371,TRM267-RHC1,baseline,start,416.0,356.0,366.0,Patch II III V1,,False
+S3385,TRM267-RHC1,on-drug,end,1754.0,1804.0,1814.0,Patch II III V1,,False
+S3450,TRM164-RHC1,on-drug,middle,2660.0,2655.0,2665.0,Patch I II III aVR V1,,False
+S3546,TRM274-RHC1,baseline,middle,946.0,941.0,951.0,Patch I II III aVR V1,,False
+S3572,TRM198-RHC1,baseline,end,202.0,252.0,262.0,Patch I II III aVR V1,,False
+S3576,TRM279-RHC1,baseline,end,555.0,605.0,615.0,Patch II III aVR V2 V3 V4 V6,,False
+S3609,TRM273-RHC1,on-drug,end,2954.0,3004.0,3014.0,Patch I II III aVR V1,,False
+S3612,TRM273-RHC1,baseline,end,428.0,478.0,488.0,Patch I II III aVR V1,,False
+S3694,TRM278-RHC1,baseline,middle,685.0,680.0,690.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S3765,TRM158-RHC2,on-drug,end,3583.0,3633.0,3643.0,Patch I II III aVR V1,,False
+S3802,TRM243-RHC1,on-drug,end,1687.0,1737.0,1747.0,Patch I II III aVR V1,,False
+S3819,TRM243-RHC1,baseline,middle,561.0,556.0,566.0,Patch I II III aVR V1,,False
+S4040,TRM158-RHC2,baseline,middle,531.0,526.0,536.0,Patch I II III aVR V1,,False
+S4099,TRM274-RHC1,on-drug,end,3636.0,3686.0,3696.0,Patch I II III aVR V1,,False
+S4185,TRM234-RHC1,on-drug,middle,1555.0,1550.0,1560.0,Patch II III aVR V1,,False
+S4339,TRM163-RHC1,baseline,start,255.0,195.0,205.0,Patch I II III aVR V1,,False
+S4401,TRM255-RHC1,on-drug,middle,3219.0,3214.0,3224.0,Patch I II III aVR V1,,True
+S4433,TRM181-RHC1,on-drug,middle,1861.0,1856.0,1866.0,Patch I II III aVR V1,,False
+S4464,TRM267-RHC1,baseline,end,416.0,466.0,476.0,Patch II III V1,,False
+S4470,TRM181-RHC1,baseline,middle,242.0,237.0,247.0,Patch I II III aVR V1,,False
+S4563,TRM164-RHC1,baseline,end,1122.0,1172.0,1182.0,Patch I II III aVR V1,,False
+S4610,TRM166-RHC1,baseline,end,312.0,362.0,372.0,Patch II III aVR V1,,True
+S4645,TRM163-RHC1,baseline,end,255.0,305.0,315.0,Patch I II III aVR V1,,False
+S4752,TRM234-RHC1,baseline,start,825.0,765.0,775.0,Patch II III aVR V1,,False
+S4876,TRM248-RHC1,on-drug,middle,2615.0,2610.0,2620.0,Patch I II III aVR,,False
+S4950,TRM255-RHC1,baseline,middle,32.0,27.0,37.0,Patch I II III aVR V1,,True
+S4986,TRM279-RHC1,on-drug,middle,1609.0,1604.0,1614.0,Patch II III aVR V2 V3 V4 V6,,False
+S5026,TRM215-RHC1,on-drug,end,1832.0,1882.0,1892.0,Patch II III aVR V1,,False
+S5072,TRM268-RHC1,baseline,start,1331.0,1271.0,1281.0,Patch I II V1,,True
+S5081,TRM164-RHC1,on-drug,end,2660.0,2710.0,2720.0,Patch I II III aVR V1,,False
+S5193,TRM272-RHC1,baseline,middle,453.0,448.0,458.0,Patch I II III aVR V1,,False
+S5330,TRM273-RHC1,on-drug,middle,2954.0,2949.0,2959.0,Patch I II III aVR V1,,False
+S5510,TRM152-RHC1,baseline,end,168.0,218.0,228.0,Patch I II III aVR V1,,False
+S5607,TRM158-RHC2,on-drug,middle,3583.0,3578.0,3588.0,Patch I II III aVR V1,,False
+S5691,TRM172-RHC1,baseline,middle,320.0,315.0,325.0,Patch I II III aVR V1,,True
+S5702,TRM163-RHC1,on-drug,start,1401.0,1341.0,1351.0,Patch I II III aVR V1,,False
+S5724,TRM198-RHC1,on-drug,end,4951.0,5001.0,5011.0,Patch I II III aVR V1,,False
+S5733,TRM274-RHC1,on-drug,start,3636.0,3576.0,3586.0,Patch I II III aVR V1,,False
+S5776,TRM163-RHC1,baseline,middle,255.0,250.0,260.0,Patch I II III aVR V1,,False
+S5901,TRM279-RHC1,on-drug,start,1609.0,1549.0,1559.0,Patch II III aVR V2 V3 V4 V6,,False
+S6004,TRM203-RHC1,baseline,end,437.0,487.0,497.0,Patch I II III aVR V1,,True
+S6009,TRM243-RHC1,baseline,start,561.0,501.0,511.0,Patch I II III aVR V1,,False
+S6121,TRM166-RHC1,on-drug,middle,1642.0,1637.0,1647.0,Patch II III aVR V1,,True
+S6180,TRM272-RHC1,on-drug,middle,2435.0,2430.0,2440.0,Patch I II III aVR V1,,False
+S6224,TRM203-RHC1,on-drug,end,1939.0,1989.0,1999.0,Patch I II III aVR V1,,True
+S6391,TRM248-RHC1,baseline,start,698.0,638.0,648.0,Patch I II III aVR,,False
+S6516,TRM203-RHC1,on-drug,start,1939.0,1879.0,1889.0,Patch I II III aVR V1,,True
+S6595,TRM253-RHC1,baseline,start,611.0,551.0,561.0,Patch I II III aVR V1,,False
+S6643,TRM158-RHC2,on-drug,start,3583.0,3523.0,3533.0,Patch I II III aVR V1,,False
+S6679,TRM203-RHC1,baseline,start,437.0,377.0,387.0,Patch I II III aVR V1,,True
+S6722,TRM234-RHC1,baseline,end,825.0,875.0,885.0,Patch II III aVR V1,,False
+S6817,TRM248-RHC1,on-drug,start,2615.0,2555.0,2565.0,Patch I II III aVR,,False
+S6847,TRM278-RHC1,on-drug,start,4553.0,4493.0,4503.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S6886,TRM198-RHC1,on-drug,middle,4951.0,4946.0,4956.0,Patch I II III aVR V1,,False
+S6912,TRM172-RHC1,on-drug,middle,1392.0,1387.0,1397.0,Patch I II III aVR V1,,True
+S6970,TRM215-RHC1,baseline,start,305.0,245.0,255.0,Patch II III aVR V1,,False
+S6992,TRM163-RHC1,on-drug,end,1401.0,1451.0,1461.0,Patch I II III aVR V1,,False
+S7012,TRM152-RHC1,baseline,middle,168.0,163.0,173.0,Patch I II III aVR V1,,False
+S7170,TRM158-RHC2,baseline,end,531.0,581.0,591.0,Patch I II III aVR V1,,False
+S7230,TRM181-RHC1,baseline,end,242.0,292.0,302.0,Patch I II III aVR V1,,False
+S7387,TRM272-RHC1,baseline,start,453.0,393.0,403.0,Patch I II III aVR V1,,False
+S7452,TRM254-RHC1,on-drug,middle,1716.0,1711.0,1721.0,Patch I II III aVR V1,,False
+S7459,TRM181-RHC1,on-drug,start,1861.0,1801.0,1811.0,Patch I II III aVR V1,,False
+S7484,TRM268-RHC1,on-drug,end,2405.0,2455.0,2465.0,Patch I II V1,,True
+S7538,TRM166-RHC1,baseline,middle,312.0,307.0,317.0,Patch II III aVR V1,,True
+S7602,TRM253-RHC1,on-drug,end,2206.0,2256.0,2266.0,Patch I II III aVR V1,,False
+S7638,TRM215-RHC1,baseline,end,305.0,355.0,365.0,Patch II III aVR V1,,False
+S7672,TRM273-RHC1,on-drug,start,2954.0,2894.0,2904.0,Patch I II III aVR V1,,False
+S7743,TRM164-RHC1,baseline,start,1122.0,1062.0,1072.0,Patch I II III aVR V1,,False
+S7780,TRM253-RHC1,on-drug,middle,2206.0,2201.0,2211.0,Patch I II III aVR V1,,False
+S7859,TRM268-RHC1,on-drug,start,2405.0,2345.0,2355.0,Patch I II V1,,True
+S7872,TRM279-RHC1,on-drug,end,1609.0,1659.0,1669.0,Patch II III aVR V2 V3 V4 V6,,False
+S7896,TRM268-RHC1,on-drug,middle,2405.0,2400.0,2410.0,Patch I II V1,,True
+S7971,TRM166-RHC1,baseline,start,312.0,252.0,262.0,Patch II III aVR V1,,True
+S7976,TRM274-RHC1,baseline,end,946.0,996.0,1006.0,Patch I II III aVR V1,,False
+S8003,TRM172-RHC1,on-drug,end,1392.0,1442.0,1452.0,Patch I II III aVR V1,,True
+S8027,TRM255-RHC1,on-drug,end,3219.0,3269.0,3279.0,Patch I II III aVR V1,,True
+S8067,TRM234-RHC1,baseline,middle,825.0,820.0,830.0,Patch II III aVR V1,,False
+S8142,TRM215-RHC1,baseline,middle,305.0,300.0,310.0,Patch II III aVR V1,,False
+S8191,TRM268-RHC1,baseline,end,1331.0,1381.0,1391.0,Patch I II V1,,True
+S8339,TRM274-RHC1,baseline,start,946.0,886.0,896.0,Patch I II III aVR V1,,False
+S8453,TRM234-RHC1,on-drug,start,1555.0,1495.0,1505.0,Patch II III aVR V1,,False
+S8680,TRM152-RHC1,on-drug,middle,2004.0,1999.0,2009.0,Patch I II III aVR V1,,False
+S8702,TRM278-RHC1,baseline,start,685.0,625.0,635.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S8842,TRM172-RHC1,baseline,end,320.0,370.0,380.0,Patch I II III aVR V1,,True
+S8855,TRM163-RHC1,on-drug,middle,1401.0,1396.0,1406.0,Patch I II III aVR V1,,False
+S8864,TRM172-RHC1,on-drug,start,1392.0,1332.0,1342.0,Patch I II III aVR V1,,True
+S8874,TRM158-RHC2,baseline,start,531.0,471.0,481.0,Patch I II III aVR V1,,False
+S9000,TRM166-RHC1,on-drug,end,1642.0,1692.0,1702.0,Patch II III aVR V1,,True
+S9035,TRM276-RHC1,on-drug,middle,1606.0,1601.0,1611.0,Patch I II III aVR V1,,False
+S9037,TRM276-RHC1,on-drug,start,1606.0,1546.0,1556.0,Patch I II III aVR V1,,False
+S9061,TRM255-RHC1,baseline,start,32.0,2.0,12.0,Patch I II III aVR V1,,True
+S9066,TRM248-RHC1,on-drug,end,2615.0,2665.0,2675.0,Patch I II III aVR,,False
+S9082,TRM152-RHC1,baseline,start,168.0,108.0,118.0,Patch I II III aVR V1,,False
+S9116,TRM243-RHC1,baseline,end,561.0,611.0,621.0,Patch I II III aVR V1,,False
+S9130,TRM198-RHC1,on-drug,start,4951.0,4891.0,4901.0,Patch I II III aVR V1,,False
+S9182,TRM278-RHC1,on-drug,end,4553.0,4603.0,4613.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S9234,TRM181-RHC1,baseline,start,242.0,182.0,192.0,Patch I II III aVR V1,,False
+S9270,TRM279-RHC1,baseline,start,555.0,495.0,505.0,Patch II III aVR V2 V3 V4 V6,,False
+S9609,TRM243-RHC1,on-drug,middle,1687.0,1682.0,1692.0,Patch I II III aVR V1,,False
+S9878,TRM278-RHC1,baseline,end,685.0,735.0,745.0,Patch II III aVR V1 V2 V3 V4 V6,,False
+S9886,TRM254-RHC1,on-drug,start,1716.0,1656.0,1666.0,Patch I II III aVR V1,,False
+S9891,TRM152-RHC1,on-drug,start,2004.0,1944.0,1954.0,Patch I II III aVR V1,,False
+S9924,TRM198-RHC1,baseline,middle,202.0,197.0,207.0,Patch I II III aVR V1,,False
+S9945,TRM254-RHC1,baseline,middle,572.0,567.0,577.0,Patch I II III aVR V1,,False

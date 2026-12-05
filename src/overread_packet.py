@@ -1,17 +1,20 @@
 """Blinded rhythm over-read packet (plan section 6; section 7 step 7). Makes strips only: no clean-window check, no
 polarity rule, no feature, no model output, no pressure value is computed or shown.
 
-Strips: one 10-s strip per state for each of the 24 candidate two-state pairs (plan 1.1), i.e. 48 strips.
-  Window: [wedge timestamp - 10 s, wedge timestamp), which is one of the 12 primary +/-60 s grid windows (plan 2.1).
+Version 2 (2026-12-05, prereg/deviations.md item 6; replaces the 1-strip-per-state packet of commit 1e44d1f).
+Strips: three 10-s strips per state for each of the 24 candidate two-state pairs (plan 1.1), i.e. 144 strips:
+  start = the first, end = the last 10-s window of the +/-60 s analysis window (plan 2.1) lying entirely inside the
+  recording; middle = [wedge - 5 s, wedge + 5 s). Only TRM255 baseline (wedge at 32 s) is clipped: start [2, 12).
   Wedge timestamps: t_bl / t_vi in results/scg_vasodilator_pairs.csv (Phase 0, from the annotation files).
   Rows: the patch ECG, then every Mac-Lab ECG lead in the processed record (I, II, III, aVR, V1-V6 where present),
   shown as stored (no polarity change).
   Display: 25 mm/s, 10 mm/mV (units from the WFDB header), 1-mV x 200-ms calibration pulse on every row, 1/5-mm grid.
   Display filter only: 0.5 Hz order-2 zero-phase high-pass (removes baseline offset); no low-pass, so pacing spikes are
   not smoothed. Each row is centred on its median.
-Blinding: file name = random strip ID (seed 20261207); the image shows only the strip ID, lead names, scale and filter.
+Blinding: file name = random 4-digit strip ID (seed 20261208); the image shows only the strip ID, lead names, scale and filter.
   Record, state, time and pressures are not shown. The key goes to overread/KEY_*.csv.
-Reader 2: a random 20% of strip IDs (10 of 48), drawn here with seed 20261206 before reader 1 starts.
+Reader 2: a random 20% of PAIRS (round(0.2 x 24) = 5 pairs; all 6 strips of each, 30 strips), seed 20261206,
+  drawn here before reader 1 starts. Strip IDs are shuffled independently of the reader-2 sample.
 Usage: .venv/Scripts/python -I src/overread_packet.py <project root>
 Writes data/derived/overread/{reader1,reader2}/*.png and overread/{labels_reader1.csv, labels_reader2.csv,
   packet_manifest.csv, README.md, KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv}.
@@ -37,9 +40,14 @@ ORDER = [("patch_ECG", "Patch"), ("ECG_lead_I", "I"), ("ECG_lead_II", "II"), ("E
 FS = 500; HP = butter(2, .5, "high", fs=FS, output="sos"); PAD = 5.0
 P = pd.read_csv(R / "results/scg_vasodilator_pairs.csv").set_index("id")
 
-def strip(rec, t):
+def windows(t, dur):
+    g = [t - 60 + 10 * k for k in range(12) if t - 60 + 10 * k >= 0 and t - 50 + 10 * k <= dur]
+    assert g and t - 5 >= 0 and t + 5 <= dur, (t, dur)
+    return {"start": g[0], "middle": t - 5.0, "end": g[-1]}
+
+def strip(rec, a):
     h = wfdb.rdheader(str(S / rec)); dur = h.sig_len / FS
-    a, b = t - 10.0, t; assert 0 <= a and b <= dur, (rec, t, dur)
+    b = a + 10.0; assert 0 <= a and b <= dur, (rec, a, dur)
     s0, s1 = int(max(0, a - PAD) * FS), int(min(dur, b + PAD) * FS)
     x, f = wfdb.rdsamp(str(S / rec), sampfrom=s0, sampto=s1); names = f["sig_name"]
     rows = []
@@ -70,21 +78,27 @@ def draw(rows, sid, path):
     ax.text(L, 3.5, "10 s.  Display filter: 0.5 Hz high-pass only (no low-pass).  Leads as stored; patch polarity not changed.", fontsize=7, va="center")
     fig.savefig(path, dpi=200, metadata={"Software": None}); plt.close(fig)
 
-rng = np.random.default_rng(20261207)
-items = [(rec, st, P.loc[rec, "t_bl" if st == "baseline" else "t_vi"]) for rec in PAIRS for st in ("baseline", "on-drug")]
-ids = [f"S{v:03d}" for v in rng.choice(np.arange(100, 1000), len(items), replace=False)]
+rng = np.random.default_rng(20261208); items = []
+for rec in PAIRS:
+    dur = wfdb.rdheader(str(S / rec)).sig_len / FS
+    for st in ("baseline", "on-drug"):
+        t = float(P.loc[rec, "t_bl" if st == "baseline" else "t_vi"])
+        for pos, a in windows(t, dur).items(): items.append((rec, st, t, pos, a))
+assert len(items) == 144
+ids = [f"S{v:04d}" for v in rng.choice(np.arange(1000, 10000), len(items), replace=False)]
 key, man = [], []
-for (rec, st, t), sid in zip(items, ids):
-    rows, a, b = strip(rec, float(t)); p = OUTI / "reader1" / f"{sid}.png"; draw(rows, sid, p)
-    key.append(dict(strip_id=sid, record=rec, state=st, window_start_s=a, window_end_s=b, leads=" ".join(l for l, _ in rows),
+for (rec, st, t, pos, a0), sid in zip(items, ids):
+    rows, a, b = strip(rec, a0); p = OUTI / "reader1" / f"{sid}.png"; draw(rows, sid, p)
+    key.append(dict(strip_id=sid, record=rec, state=st, position=pos, wedge_s=t, window_start_s=a, window_end_s=b, leads=" ".join(l for l, _ in rows),
                     rows_all_nan=" ".join(l for l, y in rows if not np.isfinite(y).any())))
     man.append(dict(strip_id=sid, sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
 K = pd.DataFrame(key).sort_values("strip_id"); M = pd.DataFrame(man).sort_values("strip_id")
-r2 = sorted(np.random.default_rng(20261206).choice(sorted(ids), int(round(.2 * len(ids))), replace=False))
+r2p = sorted(np.random.default_rng(20261206).choice(sorted(PAIRS), int(round(.2 * len(PAIRS))), replace=False))
+r2 = sorted(K.strip_id[K.record.isin(r2p)]); assert len(r2) == 6 * len(r2p)
 K["in_reader2"] = K.strip_id.isin(r2); M["in_reader2"] = M.strip_id.isin(r2)
 for sid in r2: (OUTI / "reader2" / f"{sid}.png").write_bytes((OUTI / "reader1" / f"{sid}.png").read_bytes())
 K.to_csv(OUTL / "KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv", index=False)
 M.to_csv(OUTL / "packet_manifest.csv", index=False)
 for n, sel in (("labels_reader1.csv", sorted(ids)), ("labels_reader2.csv", r2)):
     pd.DataFrame(dict(strip_id=sel, rhythm="", other_text="", comment="")).to_csv(OUTL / n, index=False)
-print(f"strips {len(ids)} (records {len(PAIRS)} x 2 states); reader2 {len(r2)}; images in {OUTI}")
+print(f"strips {len(ids)} (records {len(PAIRS)} x 2 states x 3); reader2 {len(r2)} strips ({len(r2p)} pairs); images in {OUTI}")

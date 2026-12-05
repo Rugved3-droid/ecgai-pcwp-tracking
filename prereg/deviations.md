@@ -58,3 +58,30 @@ Built by `src/overread_packet.py` before any clean-window check, polarity rule o
 - **Blinding:** random strip IDs (seed 20261207). The key (`overread/KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv`) is committed together with a sha256 manifest of the images. The key is not joined until reader 1's labels are committed.
 - **Not hidden:** the number and names of the leads shown (4 to 9 rows). Two strips from the same patient may look alike.
 - **Outcome-linked model output seen:** none.
+
+## 6. 2026-12-05: over-read with 3 strips per state, majority rule and rhythm-stability set (change; before any labels)
+
+Decided by Rugved Parmar before any strip was labelled. This replaces the strip design in item 5; the rest of item 5 still applies.
+- **Reason:** a single strip could miss intermittent pacing, which nitroprusside-induced tachycardia can switch off.
+- **Strips** (`src/overread_packet.py` version 2): three 10-s strips per state, 144 in total. Strip IDs were drawn again, with 4 digits, seed 20261208.
+  - **start:** the first 10-s window of the ±60 s analysis window around the wedge timestamp;
+  - **middle:** [wedge − 5 s, wedge + 5 s);
+  - **end:** the last 10-s window.
+  - Only TRM255 baseline is clipped (wedge at 32 s): its start strip is [2, 12) s, the first analysis window inside the recording.
+- **Reader 2:** a fresh random 20% sampled at the pair level, seed 20261206: round(0.2 × 24) = 5 pairs, with all 6 strips of each (30 strips).
+- **Superseded packet:** the 48-strip version (`1e44d1f`) was never labelled, and its images were deleted. Its key remains in git history.
+- **State rhythm:** the majority label of the state's 3 strips. Uninterpretable strips are ignored.
+  - A state with one interpretable strip takes that strip's label.
+  - **Not specified in the decision; proposed, and to be confirmed before the key is joined:** a state with **no majority** (e.g. 1 vs 1 after ignoring an uninterpretable strip, or three different labels) is treated as **uninterpretable**.
+  - A state with **no interpretable strip** is uninterpretable.
+- **Primary (plan §6, unchanged):** a pair is excluded if its two state labels differ. Under the plan rule, "uninterpretable" at either state counts as different, so such pairs are already excluded from the primary.
+- **New sensitivity set S9, rhythm stability:** additionally excludes pairs with a mixed state (the 3 strips do not all agree, counting only interpretable strips) or a state with no interpretable strip.
+  - Under the plan rule the second condition already excludes the pair from the primary, so it adds nothing to S9 beyond the primary; it is listed for completeness.
+  - S9 is reported like S1–S8.
+- **"Other":** two "other" labels (across states, or across strips within a state) are the same class only if the free text names the same rhythm.
+  - **Implementation:** the reader writes the rhythm name in `other_text` using consistent terms, and matching is exact after lower-casing and trimming spaces. Any normalisation of the terms is done blind, before the key is joined.
+- **Labelling conventions:**
+  - Label the underlying rhythm only; ectopy goes in the free-text comment.
+  - AV-sequential pacing counts as ventricular-paced.
+  - Atrial flutter counts as AF/flutter.
+- **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
