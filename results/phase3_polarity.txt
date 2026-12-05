@@ -1,0 +1,78 @@
+Patch polarity (plan 2.3): recordings 73 (pairs 24, H1 72, both 23)
+flipped: all 33; among the 24 pairs 11; among H1 32
+no median beat: 3; H1 without a baseline wedge time: 3
+
+     record  flip   peak_mV  beats_used  nonfinite                        note  in_pairs  in_h1
+TRM107-RHC1 False  0.751276       399.0          0                                 False   True
+TRM127-RHC1  True -2.069202      2364.0          0                                 False   True
+TRM128-RHC1  True -2.452333       579.0          0                                 False   True
+TRM137-RHC1  True -1.085798       314.0          0                                 False   True
+TRM145-RHC1 False  1.393794      2692.0          0                                 False   True
+TRM148-RHC1 False  1.372929       299.0          0                                 False   True
+TRM152-RHC1  True -1.288707      3110.0          0                                  True   True
+TRM153-RHC2  True -0.582169       430.0          0                                 False   True
+TRM155-RHC1 False  3.112494       665.0          0                                 False   True
+TRM158-RHC1 False  0.996649         3.0          0                                 False   True
+TRM158-RHC2  True -0.399463        21.0          0                                  True  False
+TRM159-RHC1  True -1.120545      1161.0          0                                 False   True
+TRM160-RHC1  True -0.560217      1272.0          0                                 False   True
+TRM163-RHC1 False  1.464570       288.0          0                                  True   True
+TRM164-RHC1  True -1.270215      4012.0          0                                  True   True
+TRM166-RHC1 False  1.748931      1885.0          0                                  True   True
+TRM170-RHC1 False  0.584390       635.0          0                                 False   True
+TRM172-RHC1  True -0.820060      1334.0          0                                  True   True
+TRM174-RHC1 False  1.861034       739.0          0                                 False   True
+TRM175-RHC1 False  2.237998       585.0          0                                 False   True
+TRM176-RHC1 False  3.518091      2048.0          0                                 False   True
+TRM178-RHC1 False  1.052416        51.0          0                                 False   True
+TRM179-RHC1 False       NaN         NaN          0 no median beat; not flipped     False   True
+TRM181-RHC1 False  1.641387      1338.0          0                                  True   True
+TRM184-RHC1 False  1.310052       903.0          0                                 False   True
+TRM186-RHC1  True -1.877548       557.0          0                                 False   True
+TRM187-RHC1  True -0.827020      2222.0          0                                 False   True
+TRM195-RHC1 False  6.662730       851.0          0                                 False   True
+TRM196-RHC1 False  1.043581      1338.0          0                                 False   True
+TRM197-RHC1  True -0.421216      1585.0          0                                 False   True
+TRM198-RHC1 False  2.157485      4099.0          0                                  True   True
+TRM201-RHC1  True -2.291969      1045.0          0                                 False   True
+TRM203-RHC1  True -1.281107      1390.0          0                                  True   True
+TRM208-RHC1 False  0.973280      1051.0          0                                 False   True
+TRM215-RHC1  True -0.739833      1643.0          0                                  True   True
+TRM219-RHC1  True -0.652160       354.0          0                                 False   True
+TRM220-RHC1  True -0.718800      1077.0          0                                 False   True
+TRM222-RHC1 False  0.512810       731.0          0                                 False   True
+TRM223-RHC1 False  0.643543       590.0          0                                 False   True
+TRM229-RHC1  True -0.706059       464.0          0                                 False   True
+TRM231-RHC1  True -1.149070       127.0          0                                 False   True
+TRM233-RHC1  True -1.028433       999.0          0                                 False   True
+TRM234-RHC1  True -1.371331      2090.0          0                                  True   True
+TRM235-RHC1 False       NaN         NaN          0 no median beat; not flipped     False   True
+TRM243-RHC1 False  0.810109        89.0          0                                  True   True
+TRM244-RHC1 False  0.822131      1396.0          0                                 False   True
+TRM245-RHC1 False       NaN         NaN          0 no median beat; not flipped     False   True
+TRM246-RHC1  True -0.479093         4.0          0                                 False   True
+TRM248-RHC1 False  1.558470      4057.0          0                                  True   True
+TRM251-RHC1  True -0.989045       976.0          0                                 False   True
+TRM252-RHC1  True -1.496367      1094.0          0                                 False   True
+TRM253-RHC1 False  1.239202      2333.0          0                                  True   True
+TRM254-RHC1 False  0.823442      2571.0          0                                  True   True
+TRM255-RHC1 False  1.271470       160.0          0                                  True   True
+TRM256-RHC1  True -0.799991       534.0          0                                 False   True
+TRM258-RHC1  True -1.660552      1164.0          0                                 False   True
+TRM259-RHC1 False  1.324559      1034.0          0                                 False   True
+TRM260-RHC1 False  1.835814       984.0          0                                 False   True
+TRM262-RHC1 False  0.245020        82.0          0                                 False   True
+TRM265-RHC1 False  2.551734       439.0          0                                 False   True
+TRM267-RHC1  True -0.323929       345.0          0                                  True   True
+TRM268-RHC1 False  0.991346      3549.0          0                                  True   True
+TRM270-RHC1  True -2.385140      1328.0          0                                 False   True
+TRM272-RHC1 False  1.967998      2694.0          0                                  True   True
+TRM273-RHC1 False  2.947650      4162.0          0                                  True   True
+TRM274-RHC1  True -4.516166      4051.0          0                                  True   True
+TRM275-RHC1 False  0.266340       391.0          0                                 False   True
+TRM276-RHC1 False  0.247786         6.0          0                                  True   True
+TRM277-RHC1 False  2.049762      1070.0          0                                 False   True
+TRM278-RHC1  True -0.632127      4677.0          0                                  True   True
+TRM279-RHC1  True -0.421482      1782.0          0                                  True   True
+TRM281-RHC1  True -2.272154      1790.0          0                                 False   True
+TRM282-RHC1 False  0.716166      1244.0          0                                 False   True

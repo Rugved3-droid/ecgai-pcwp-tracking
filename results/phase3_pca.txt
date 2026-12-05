@@ -1,0 +1,2 @@
+ECGFounder PCA on PTB-XL folds 1-8 lead I: n 17418 ECGs; embedding dim 1024; minutes 18.0
+explained variance ratio PC1-4: [0.0497, 0.0443, 0.0355, 0.0308]; cumulative k=4,8,16,32: [0.16, 0.242, 0.344, 0.453]
