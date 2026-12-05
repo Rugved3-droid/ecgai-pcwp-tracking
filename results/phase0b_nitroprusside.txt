@@ -1,0 +1,21 @@
+Nitroprusside procedures (Mac-Lab pressure at 500 Hz in processed_data; raw Mac-Lab is 240 Hz)
+     record  baseline-to-drug wedge (min)  valid pressure in interval (%)  longest invalid gap (min)  PA-like time in interval (min)  longest gap between PA-like windows (min)  2-min bins with PA  2-min bins
+TRM152-RHC1                          30.6                           100.0                        0.2                            28.3                                        1.2                16.0        16.0
+TRM158-RHC2                          50.9                            87.5                        2.2                            34.2                                        9.0                23.0        26.0
+TRM163-RHC1                          19.1                           100.0                        0.2                            10.3                                        2.7                 9.0        10.0
+TRM164-RHC1                          25.6                           100.0                        0.2                            18.8                                        2.2                13.0        13.0
+TRM198-RHC1                          79.2                            72.4                       17.2                            39.0                                       24.3                26.0        40.0
+TRM199-RHC1                          45.6                            87.2                        4.5                            19.5                                       17.7                14.0        23.0
+TRM235-RHC1                           NaN                             NaN                        NaN                             NaN                                        NaN                 NaN         NaN
+TRM248-RHC1                          32.0                            99.0                        0.5                             1.0                                       20.8                 4.0        16.0
+TRM254-RHC1                          19.1                            96.5                        0.3                             5.2                                        2.7                 9.0        10.0
+TRM255-RHC1                          53.1                           100.0                        0.2                            24.0                                        5.3                21.0        27.0
+TRM268-RHC1                          17.9                            93.5                        1.0                             3.3                                        2.3                 8.0         9.0
+TRM278-RHC1                          64.5                           100.0                        0.2                            42.0                                        8.7                28.0        33.0
+
+procedures listed: 12; with both wedge times: 11; excluding TRM199: 10
+valid pressure >= 95% of the interval: 7 of 10
+PA-like >= 10 min in the interval: 7 of 10; >= 5 min: 8
+PA in >= 50% of 2-min bins: 9 of 10
+longest PA gap > 10 min: TRM198-RHC1, TRM248-RHC1
+Drug start and titration times are not documented in the dataset; the interval is wedge-to-wedge.

@@ -1,0 +1,9 @@
+{
+ "QF": 0.08,
+ "QS": 13,
+ "QT": "thr",
+ "TF": 0.2,
+ "dev_n": 2000,
+ "dev_seed": 20261204,
+ "reference": "Uni-G lead I (PTB-XL+ 1.0.1)"
+}

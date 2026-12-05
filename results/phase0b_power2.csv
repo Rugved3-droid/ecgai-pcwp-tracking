@@ -1,0 +1,316 @@
+block,exposure,drift,beta,rho,het,A,amp_sd,analysis,reject,mean_slope
+A: false positive under drift (beta=0),pad,none,0.0,0.55,0.3,0.0,0.5,none,0.0495,0.0032306482997839234
+A: false positive under drift (beta=0),pad,none,0.0,0.55,0.3,0.0,0.5,linear,0.049,0.004971392332357228
+A: false positive under drift (beta=0),pad,none,0.0,0.55,0.3,0.0,0.5,quadratic,0.05,0.004477980060094707
+A: false positive under drift (beta=0),pad,none,0.0,0.55,0.3,0.0,0.5,cubic,0.051,0.0044609587081884386
+A: false positive under drift (beta=0),pad,none,0.0,0.55,0.3,0.0,0.5,spline4,0.0495,0.004482375082406567
+A: false positive under drift (beta=0),pad,linear,0.0,0.55,0.3,1.5,0.5,none,0.543,-0.1946085232631653
+A: false positive under drift (beta=0),pad,linear,0.0,0.55,0.3,1.5,0.5,linear,0.0455,0.0031028695011284177
+A: false positive under drift (beta=0),pad,linear,0.0,0.55,0.3,1.5,0.5,quadratic,0.0525,-0.0033155999153200795
+A: false positive under drift (beta=0),pad,linear,0.0,0.55,0.3,1.5,0.5,cubic,0.0475,-0.0013930811195619153
+A: false positive under drift (beta=0),pad,linear,0.0,0.55,0.3,1.5,0.5,spline4,0.0525,-1.6618976037771737e-06
+A: false positive under drift (beta=0),pad,saturating,0.0,0.55,0.3,1.5,0.5,none,0.1565,-0.09310397218032454
+A: false positive under drift (beta=0),pad,saturating,0.0,0.55,0.3,1.5,0.5,linear,0.1405,0.07884023926096018
+A: false positive under drift (beta=0),pad,saturating,0.0,0.55,0.3,1.5,0.5,quadratic,0.0455,0.003268360272881395
+A: false positive under drift (beta=0),pad,saturating,0.0,0.55,0.3,1.5,0.5,cubic,0.046,0.004698308445671123
+A: false positive under drift (beta=0),pad,saturating,0.0,0.55,0.3,1.5,0.5,spline4,0.0475,0.0040036098506425356
+A: false positive under drift (beta=0),pad,step@30%,0.0,0.55,0.3,1.5,0.5,none,0.28,-0.14586312922239064
+A: false positive under drift (beta=0),pad,step@30%,0.0,0.55,0.3,1.5,0.5,linear,0.2335,0.10965209740251652
+A: false positive under drift (beta=0),pad,step@30%,0.0,0.55,0.3,1.5,0.5,quadratic,0.06,0.019222904819324343
+A: false positive under drift (beta=0),pad,step@30%,0.0,0.55,0.3,1.5,0.5,cubic,0.053,0.005341643400407027
+A: false positive under drift (beta=0),pad,step@30%,0.0,0.55,0.3,1.5,0.5,spline4,0.057,-0.020699998575710626
+A: false positive under drift (beta=0),pad,step@70%,0.0,0.55,0.3,1.5,0.5,none,0.873,-0.3156863974457869
+A: false positive under drift (beta=0),pad,step@70%,0.0,0.55,0.3,1.5,0.5,linear,0.2215,-0.11167401586206843
+A: false positive under drift (beta=0),pad,step@70%,0.0,0.55,0.3,1.5,0.5,quadratic,0.0745,-0.05451853090934731
+A: false positive under drift (beta=0),pad,step@70%,0.0,0.55,0.3,1.5,0.5,cubic,0.075,-0.05237050417276106
+A: false positive under drift (beta=0),pad,step@70%,0.0,0.55,0.3,1.5,0.5,spline4,0.052,-0.02645293300321884
+A: false positive under drift (beta=0),pad,ramp 30-70%,0.0,0.55,0.3,1.5,0.5,none,0.6605,-0.2385293403121248
+A: false positive under drift (beta=0),pad,ramp 30-70%,0.0,0.55,0.3,1.5,0.5,linear,0.044,0.022030018369586728
+A: false positive under drift (beta=0),pad,ramp 30-70%,0.0,0.55,0.3,1.5,0.5,quadratic,0.0435,0.018119264289359463
+A: false positive under drift (beta=0),pad,ramp 30-70%,0.0,0.55,0.3,1.5,0.5,cubic,0.054,0.014104868213134975
+A: false positive under drift (beta=0),pad,ramp 30-70%,0.0,0.55,0.3,1.5,0.5,spline4,0.0505,0.002558605720245879
+A: false positive under drift (beta=0),pad,rise-and-return,0.0,0.55,0.3,1.5,0.5,none,0.561,0.18866495382075738
+A: false positive under drift (beta=0),pad,rise-and-return,0.0,0.55,0.3,1.5,0.5,linear,0.635,0.2140410500921292
+A: false positive under drift (beta=0),pad,rise-and-return,0.0,0.55,0.3,1.5,0.5,quadratic,0.062,0.0354506581523994
+A: false positive under drift (beta=0),pad,rise-and-return,0.0,0.55,0.3,1.5,0.5,cubic,0.0505,0.026560314071366706
+A: false positive under drift (beta=0),pad,rise-and-return,0.0,0.55,0.3,1.5,0.5,spline4,0.039,0.006328213254004054
+A: false positive under drift (beta=0),pad,sigmoid@50%,0.0,0.55,0.3,1.5,0.5,none,0.6455,-0.23081698514365634
+A: false positive under drift (beta=0),pad,sigmoid@50%,0.0,0.55,0.3,1.5,0.5,linear,0.0445,0.02069745150118916
+A: false positive under drift (beta=0),pad,sigmoid@50%,0.0,0.55,0.3,1.5,0.5,quadratic,0.0405,0.017413006400566252
+A: false positive under drift (beta=0),pad,sigmoid@50%,0.0,0.55,0.3,1.5,0.5,cubic,0.0475,0.014692230930070925
+A: false positive under drift (beta=0),pad,sigmoid@50%,0.0,0.55,0.3,1.5,0.5,spline4,0.0445,0.005306777722144336
+A: false positive under drift (beta=0),pad,random,0.0,0.55,0.3,1.5,0.5,none,0.054,-0.0019903703885262615
+A: false positive under drift (beta=0),pad,random,0.0,0.55,0.3,1.5,0.5,linear,0.052,-0.0012690219562275322
+A: false positive under drift (beta=0),pad,random,0.0,0.55,0.3,1.5,0.5,quadratic,0.048,-0.001254834742992002
+A: false positive under drift (beta=0),pad,random,0.0,0.55,0.3,1.5,0.5,cubic,0.049,-0.001067359529014997
+A: false positive under drift (beta=0),pad,random,0.0,0.55,0.3,1.5,0.5,spline4,0.0495,-0.0011053894634984892
+B: power with drift,pad,none,0.2,0.55,0.3,0.0,0.5,none,0.6995,0.19989134134023406
+B: power with drift,pad,none,0.2,0.55,0.3,0.0,0.5,linear,0.678,0.20032422293530627
+B: power with drift,pad,none,0.2,0.55,0.3,0.0,0.5,quadratic,0.6685,0.20049435547414374
+B: power with drift,pad,none,0.2,0.55,0.3,0.0,0.5,cubic,0.67,0.20048358391609022
+B: power with drift,pad,none,0.2,0.55,0.3,0.0,0.5,spline4,0.662,0.20058772276891473
+B: power with drift,pad,none,0.3,0.55,0.3,0.0,0.5,none,0.9595,0.3006969069979648
+B: power with drift,pad,none,0.3,0.55,0.3,0.0,0.5,linear,0.953,0.3012719025425881
+B: power with drift,pad,none,0.3,0.55,0.3,0.0,0.5,quadratic,0.9495,0.3006382302666969
+B: power with drift,pad,none,0.3,0.55,0.3,0.0,0.5,cubic,0.938,0.3007102134025001
+B: power with drift,pad,none,0.3,0.55,0.3,0.0,0.5,spline4,0.93,0.3001384562955198
+B: power with drift,pad,none,0.4,0.55,0.3,0.0,0.5,none,0.9985,0.40392254964841195
+B: power with drift,pad,none,0.4,0.55,0.3,0.0,0.5,linear,0.998,0.4041638557146668
+B: power with drift,pad,none,0.4,0.55,0.3,0.0,0.5,quadratic,0.9965,0.4040605499848383
+B: power with drift,pad,none,0.4,0.55,0.3,0.0,0.5,cubic,0.9955,0.4042528170670336
+B: power with drift,pad,none,0.4,0.55,0.3,0.0,0.5,spline4,0.995,0.4037321467681898
+B: power with drift,pad,none,0.5,0.55,0.3,0.0,0.5,none,1.0,0.5013978785411495
+B: power with drift,pad,none,0.5,0.55,0.3,0.0,0.5,linear,1.0,0.5024661586516643
+B: power with drift,pad,none,0.5,0.55,0.3,0.0,0.5,quadratic,1.0,0.5026711839866979
+B: power with drift,pad,none,0.5,0.55,0.3,0.0,0.5,cubic,1.0,0.5021554698802173
+B: power with drift,pad,none,0.5,0.55,0.3,0.0,0.5,spline4,1.0,0.5020301730519742
+B: power with drift,pad,linear,0.2,0.55,0.3,1.5,0.5,none,0.0345,0.00749703070670815
+B: power with drift,pad,linear,0.2,0.55,0.3,1.5,0.5,linear,0.6925,0.20578626327792685
+B: power with drift,pad,linear,0.2,0.55,0.3,1.5,0.5,quadratic,0.66,0.20030011717393878
+B: power with drift,pad,linear,0.2,0.55,0.3,1.5,0.5,cubic,0.6675,0.20194619253894808
+B: power with drift,pad,linear,0.2,0.55,0.3,1.5,0.5,spline4,0.6655,0.20376975862081598
+B: power with drift,pad,linear,0.3,0.55,0.3,1.5,0.5,none,0.1865,0.10630793118520257
+B: power with drift,pad,linear,0.3,0.55,0.3,1.5,0.5,linear,0.948,0.3030659947585439
+B: power with drift,pad,linear,0.3,0.55,0.3,1.5,0.5,quadratic,0.935,0.2974097491066136
+B: power with drift,pad,linear,0.3,0.55,0.3,1.5,0.5,cubic,0.935,0.2988856690726235
+B: power with drift,pad,linear,0.3,0.55,0.3,1.5,0.5,spline4,0.937,0.3004701610073246
+B: power with drift,pad,linear,0.4,0.55,0.3,1.5,0.5,none,0.5895,0.20648162862597574
+B: power with drift,pad,linear,0.4,0.55,0.3,1.5,0.5,linear,0.998,0.40293421212045466
+B: power with drift,pad,linear,0.4,0.55,0.3,1.5,0.5,quadratic,0.9945,0.3974826950268074
+B: power with drift,pad,linear,0.4,0.55,0.3,1.5,0.5,cubic,0.9955,0.39881838279417897
+B: power with drift,pad,linear,0.4,0.55,0.3,1.5,0.5,spline4,0.995,0.39955310508787323
+B: power with drift,pad,linear,0.5,0.55,0.3,1.5,0.5,none,0.9105,0.3053777764172446
+B: power with drift,pad,linear,0.5,0.55,0.3,1.5,0.5,linear,1.0,0.5031359876469327
+B: power with drift,pad,linear,0.5,0.55,0.3,1.5,0.5,quadratic,1.0,0.4976254316059434
+B: power with drift,pad,linear,0.5,0.55,0.3,1.5,0.5,cubic,1.0,0.500876373125306
+B: power with drift,pad,linear,0.5,0.55,0.3,1.5,0.5,spline4,1.0,0.5024426491960152
+B: power with drift,pad,saturating,0.2,0.55,0.3,1.5,0.5,none,0.21,0.10244797895859471
+B: power with drift,pad,saturating,0.2,0.55,0.3,1.5,0.5,linear,0.8975,0.2766749162968707
+B: power with drift,pad,saturating,0.2,0.55,0.3,1.5,0.5,quadratic,0.663,0.20277203236692923
+B: power with drift,pad,saturating,0.2,0.55,0.3,1.5,0.5,cubic,0.6565,0.20330525766799595
+B: power with drift,pad,saturating,0.2,0.55,0.3,1.5,0.5,spline4,0.6485,0.20296247010035232
+B: power with drift,pad,saturating,0.3,0.55,0.3,1.5,0.5,none,0.637,0.20698790822921137
+B: power with drift,pad,saturating,0.3,0.55,0.3,1.5,0.5,linear,0.9965,0.38038349096042673
+B: power with drift,pad,saturating,0.3,0.55,0.3,1.5,0.5,quadratic,0.9555,0.30530922064644483
+B: power with drift,pad,saturating,0.3,0.55,0.3,1.5,0.5,cubic,0.9525,0.3061876299591095
+B: power with drift,pad,saturating,0.3,0.55,0.3,1.5,0.5,spline4,0.9535,0.3054757961536993
+B: power with drift,pad,saturating,0.4,0.55,0.3,1.5,0.5,none,0.9405,0.3076817332203866
+B: power with drift,pad,saturating,0.4,0.55,0.3,1.5,0.5,linear,0.9995,0.48096334855874046
+B: power with drift,pad,saturating,0.4,0.55,0.3,1.5,0.5,quadratic,0.9975,0.40567257568153525
+B: power with drift,pad,saturating,0.4,0.55,0.3,1.5,0.5,cubic,0.9985,0.4063619157091284
+B: power with drift,pad,saturating,0.4,0.55,0.3,1.5,0.5,spline4,0.9985,0.4061746105656771
+B: power with drift,pad,saturating,0.5,0.55,0.3,1.5,0.5,none,0.9985,0.40906640193777455
+B: power with drift,pad,saturating,0.5,0.55,0.3,1.5,0.5,linear,1.0,0.5818199274527988
+B: power with drift,pad,saturating,0.5,0.55,0.3,1.5,0.5,quadratic,1.0,0.5066658557854126
+B: power with drift,pad,saturating,0.5,0.55,0.3,1.5,0.5,cubic,1.0,0.5073108195622706
+B: power with drift,pad,saturating,0.5,0.55,0.3,1.5,0.5,spline4,1.0,0.507373081291704
+B: power with drift,pad,step@30%,0.2,0.55,0.3,1.5,0.5,none,0.0575,0.05467166382151496
+B: power with drift,pad,step@30%,0.2,0.55,0.3,1.5,0.5,linear,0.948,0.310827450092036
+B: power with drift,pad,step@30%,0.2,0.55,0.3,1.5,0.5,quadratic,0.726,0.21916807668886967
+B: power with drift,pad,step@30%,0.2,0.55,0.3,1.5,0.5,cubic,0.657,0.20636426937688587
+B: power with drift,pad,step@30%,0.2,0.55,0.3,1.5,0.5,spline4,0.547,0.1800136008424097
+B: power with drift,pad,step@30%,0.3,0.55,0.3,1.5,0.5,none,0.3155,0.15494823591969123
+B: power with drift,pad,step@30%,0.3,0.55,0.3,1.5,0.5,linear,0.997,0.4120334932230397
+B: power with drift,pad,step@30%,0.3,0.55,0.3,1.5,0.5,quadratic,0.9615,0.3215283562003086
+B: power with drift,pad,step@30%,0.3,0.55,0.3,1.5,0.5,cubic,0.9465,0.3087503689541791
+B: power with drift,pad,step@30%,0.3,0.55,0.3,1.5,0.5,spline4,0.9035,0.2821803162738406
+B: power with drift,pad,step@30%,0.4,0.55,0.3,1.5,0.5,none,0.73,0.2539972376501779
+B: power with drift,pad,step@30%,0.4,0.55,0.3,1.5,0.5,linear,1.0,0.5102849093201985
+B: power with drift,pad,step@30%,0.4,0.55,0.3,1.5,0.5,quadratic,0.9985,0.41958360969399516
+B: power with drift,pad,step@30%,0.4,0.55,0.3,1.5,0.5,cubic,0.9965,0.4065540380405524
+B: power with drift,pad,step@30%,0.4,0.55,0.3,1.5,0.5,spline4,0.9905,0.37946697880496977
+B: power with drift,pad,step@30%,0.5,0.55,0.3,1.5,0.5,none,0.958,0.35314423815543716
+B: power with drift,pad,step@30%,0.5,0.55,0.3,1.5,0.5,linear,1.0,0.6092239602476969
+B: power with drift,pad,step@30%,0.5,0.55,0.3,1.5,0.5,quadratic,0.9995,0.5179116755121534
+B: power with drift,pad,step@30%,0.5,0.55,0.3,1.5,0.5,cubic,1.0,0.5043687831348467
+B: power with drift,pad,step@30%,0.5,0.55,0.3,1.5,0.5,spline4,1.0,0.47823382744291365
+B: power with drift,pad,rise-and-return,0.2,0.55,0.3,1.5,0.5,none,0.9905,0.3853001687138809
+B: power with drift,pad,rise-and-return,0.2,0.55,0.3,1.5,0.5,linear,0.994,0.4110209966714995
+B: power with drift,pad,rise-and-return,0.2,0.55,0.3,1.5,0.5,quadratic,0.755,0.2304411670571058
+B: power with drift,pad,rise-and-return,0.2,0.55,0.3,1.5,0.5,cubic,0.7345,0.2222109739910251
+B: power with drift,pad,rise-and-return,0.2,0.55,0.3,1.5,0.5,spline4,0.666,0.20256140053711352
+B: power with drift,pad,rise-and-return,0.3,0.55,0.3,1.5,0.5,none,1.0,0.4873599493717293
+B: power with drift,pad,rise-and-return,0.3,0.55,0.3,1.5,0.5,linear,1.0,0.513453058933962
+B: power with drift,pad,rise-and-return,0.3,0.55,0.3,1.5,0.5,quadratic,0.9715,0.3338124581397542
+B: power with drift,pad,rise-and-return,0.3,0.55,0.3,1.5,0.5,cubic,0.961,0.3252541571821756
+B: power with drift,pad,rise-and-return,0.3,0.55,0.3,1.5,0.5,spline4,0.937,0.3055589155521302
+B: power with drift,pad,rise-and-return,0.4,0.55,0.3,1.5,0.5,none,1.0,0.5890612274197804
+B: power with drift,pad,rise-and-return,0.4,0.55,0.3,1.5,0.5,linear,1.0,0.6149737067565717
+B: power with drift,pad,rise-and-return,0.4,0.55,0.3,1.5,0.5,quadratic,0.9995,0.4352558887717694
+B: power with drift,pad,rise-and-return,0.4,0.55,0.3,1.5,0.5,cubic,0.999,0.4274754146959948
+B: power with drift,pad,rise-and-return,0.4,0.55,0.3,1.5,0.5,spline4,0.9975,0.407312580626267
+B: power with drift,pad,rise-and-return,0.5,0.55,0.3,1.5,0.5,none,1.0,0.686156174729454
+B: power with drift,pad,rise-and-return,0.5,0.55,0.3,1.5,0.5,linear,1.0,0.7119302878961602
+B: power with drift,pad,rise-and-return,0.5,0.55,0.3,1.5,0.5,quadratic,1.0,0.5314325181464321
+B: power with drift,pad,rise-and-return,0.5,0.55,0.3,1.5,0.5,cubic,1.0,0.523011120819141
+B: power with drift,pad,rise-and-return,0.5,0.55,0.3,1.5,0.5,spline4,0.9995,0.5034407020850895
+B: power with drift,pad,random,0.2,0.55,0.3,1.5,0.5,none,0.342,0.1966260659304979
+B: power with drift,pad,random,0.2,0.55,0.3,1.5,0.5,linear,0.6125,0.19850018766634758
+B: power with drift,pad,random,0.2,0.55,0.3,1.5,0.5,quadratic,0.6495,0.19969979466785676
+B: power with drift,pad,random,0.2,0.55,0.3,1.5,0.5,cubic,0.651,0.19929054969177318
+B: power with drift,pad,random,0.2,0.55,0.3,1.5,0.5,spline4,0.654,0.1984953156809631
+B: power with drift,pad,random,0.3,0.55,0.3,1.5,0.5,none,0.6535,0.30249273582502795
+B: power with drift,pad,random,0.3,0.55,0.3,1.5,0.5,linear,0.9345,0.303401167527256
+B: power with drift,pad,random,0.3,0.55,0.3,1.5,0.5,quadratic,0.9495,0.3033632601224251
+B: power with drift,pad,random,0.3,0.55,0.3,1.5,0.5,cubic,0.9485,0.3042283724773659
+B: power with drift,pad,random,0.3,0.55,0.3,1.5,0.5,spline4,0.947,0.3045765212798171
+B: power with drift,pad,random,0.4,0.55,0.3,1.5,0.5,none,0.8665,0.40256794661894185
+B: power with drift,pad,random,0.4,0.55,0.3,1.5,0.5,linear,0.995,0.4029844421683253
+B: power with drift,pad,random,0.4,0.55,0.3,1.5,0.5,quadratic,0.996,0.403563594947541
+B: power with drift,pad,random,0.4,0.55,0.3,1.5,0.5,cubic,0.996,0.4028935844934174
+B: power with drift,pad,random,0.4,0.55,0.3,1.5,0.5,spline4,0.997,0.4029158136292067
+B: power with drift,pad,random,0.5,0.55,0.3,1.5,0.5,none,0.961,0.49784984807157145
+B: power with drift,pad,random,0.5,0.55,0.3,1.5,0.5,linear,1.0,0.49874452306095846
+B: power with drift,pad,random,0.5,0.55,0.3,1.5,0.5,quadratic,1.0,0.49777905543473844
+B: power with drift,pad,random,0.5,0.55,0.3,1.5,0.5,cubic,1.0,0.49731569453963786
+B: power with drift,pad,random,0.5,0.55,0.3,1.5,0.5,spline4,0.9995,0.49704953646226796
+C: noise autocorrelation rho=0.8,pad,saturating,0.0,0.8,0.3,1.5,0.5,none,0.1595,-0.09602853164849977
+C: noise autocorrelation rho=0.8,pad,saturating,0.0,0.8,0.3,1.5,0.5,linear,0.129,0.07696096978183031
+C: noise autocorrelation rho=0.8,pad,saturating,0.0,0.8,0.3,1.5,0.5,quadratic,0.0435,0.0029154901244554977
+C: noise autocorrelation rho=0.8,pad,saturating,0.0,0.8,0.3,1.5,0.5,cubic,0.047,0.004027968824634241
+C: noise autocorrelation rho=0.8,pad,saturating,0.0,0.8,0.3,1.5,0.5,spline4,0.0465,0.003672056690234081
+C: noise autocorrelation rho=0.8,pad,saturating,0.2,0.8,0.3,1.5,0.5,none,0.18,0.10334166829510345
+C: noise autocorrelation rho=0.8,pad,saturating,0.2,0.8,0.3,1.5,0.5,linear,0.871,0.27619462449030985
+C: noise autocorrelation rho=0.8,pad,saturating,0.2,0.8,0.3,1.5,0.5,quadratic,0.6325,0.20187272287871352
+C: noise autocorrelation rho=0.8,pad,saturating,0.2,0.8,0.3,1.5,0.5,cubic,0.6445,0.20263917959951436
+C: noise autocorrelation rho=0.8,pad,saturating,0.2,0.8,0.3,1.5,0.5,spline4,0.6515,0.20272159718179947
+C: noise autocorrelation rho=0.8,pad,saturating,0.3,0.8,0.3,1.5,0.5,none,0.58,0.204731809673941
+C: noise autocorrelation rho=0.8,pad,saturating,0.3,0.8,0.3,1.5,0.5,linear,0.9915,0.3775491738911425
+C: noise autocorrelation rho=0.8,pad,saturating,0.3,0.8,0.3,1.5,0.5,quadratic,0.942,0.30311580919450254
+C: noise autocorrelation rho=0.8,pad,saturating,0.3,0.8,0.3,1.5,0.5,cubic,0.944,0.30458430830171795
+C: noise autocorrelation rho=0.8,pad,saturating,0.3,0.8,0.3,1.5,0.5,spline4,0.9465,0.30388642118830506
+C: noise autocorrelation rho=0.8,pad,saturating,0.4,0.8,0.3,1.5,0.5,none,0.9085,0.30663376780007445
+C: noise autocorrelation rho=0.8,pad,saturating,0.4,0.8,0.3,1.5,0.5,linear,0.999,0.47995253394282317
+C: noise autocorrelation rho=0.8,pad,saturating,0.4,0.8,0.3,1.5,0.5,quadratic,0.992,0.40425089437571887
+C: noise autocorrelation rho=0.8,pad,saturating,0.4,0.8,0.3,1.5,0.5,cubic,0.995,0.40550231149263893
+C: noise autocorrelation rho=0.8,pad,saturating,0.4,0.8,0.3,1.5,0.5,spline4,0.9965,0.4046292143880039
+C: noise autocorrelation rho=0.8,pad,saturating,0.5,0.8,0.3,1.5,0.5,none,0.989,0.40695351830738336
+C: noise autocorrelation rho=0.8,pad,saturating,0.5,0.8,0.3,1.5,0.5,linear,1.0,0.5803274689278289
+C: noise autocorrelation rho=0.8,pad,saturating,0.5,0.8,0.3,1.5,0.5,quadratic,1.0,0.5055254006126119
+C: noise autocorrelation rho=0.8,pad,saturating,0.5,0.8,0.3,1.5,0.5,cubic,1.0,0.5070452832819727
+C: noise autocorrelation rho=0.8,pad,saturating,0.5,0.8,0.3,1.5,0.5,spline4,1.0,0.5063411855411849
+C: noise autocorrelation rho=0.9,pad,saturating,0.0,0.9,0.3,1.5,0.5,none,0.132,-0.09500956951014747
+C: noise autocorrelation rho=0.9,pad,saturating,0.0,0.9,0.3,1.5,0.5,linear,0.144,0.07923104157646457
+C: noise autocorrelation rho=0.9,pad,saturating,0.0,0.9,0.3,1.5,0.5,quadratic,0.052,0.003923652674745189
+C: noise autocorrelation rho=0.9,pad,saturating,0.0,0.9,0.3,1.5,0.5,cubic,0.0495,0.005706367018031429
+C: noise autocorrelation rho=0.9,pad,saturating,0.0,0.9,0.3,1.5,0.5,spline4,0.045,0.005778594508146788
+C: noise autocorrelation rho=0.9,pad,saturating,0.2,0.9,0.3,1.5,0.5,none,0.168,0.10500191040676336
+C: noise autocorrelation rho=0.9,pad,saturating,0.2,0.9,0.3,1.5,0.5,linear,0.8555,0.27841091621329367
+C: noise autocorrelation rho=0.9,pad,saturating,0.2,0.9,0.3,1.5,0.5,quadratic,0.628,0.20353348045740371
+C: noise autocorrelation rho=0.9,pad,saturating,0.2,0.9,0.3,1.5,0.5,cubic,0.668,0.20510706494718292
+C: noise autocorrelation rho=0.9,pad,saturating,0.2,0.9,0.3,1.5,0.5,spline4,0.6885,0.20399612147386903
+C: noise autocorrelation rho=0.9,pad,saturating,0.3,0.9,0.3,1.5,0.5,none,0.533,0.20280578661232504
+C: noise autocorrelation rho=0.9,pad,saturating,0.3,0.9,0.3,1.5,0.5,linear,0.987,0.3760694652362218
+C: noise autocorrelation rho=0.9,pad,saturating,0.3,0.9,0.3,1.5,0.5,quadratic,0.9315,0.3014416663223534
+C: noise autocorrelation rho=0.9,pad,saturating,0.3,0.9,0.3,1.5,0.5,cubic,0.953,0.30308805149896406
+C: noise autocorrelation rho=0.9,pad,saturating,0.3,0.9,0.3,1.5,0.5,spline4,0.959,0.30425999336323456
+C: noise autocorrelation rho=0.9,pad,saturating,0.4,0.9,0.3,1.5,0.5,none,0.8815,0.30358856029087217
+C: noise autocorrelation rho=0.9,pad,saturating,0.4,0.9,0.3,1.5,0.5,linear,0.9995,0.4758217137601281
+C: noise autocorrelation rho=0.9,pad,saturating,0.4,0.9,0.3,1.5,0.5,quadratic,0.9965,0.40088815662089083
+C: noise autocorrelation rho=0.9,pad,saturating,0.4,0.9,0.3,1.5,0.5,cubic,0.997,0.40245942337652796
+C: noise autocorrelation rho=0.9,pad,saturating,0.4,0.9,0.3,1.5,0.5,spline4,0.999,0.4027345051683765
+C: noise autocorrelation rho=0.9,pad,saturating,0.5,0.9,0.3,1.5,0.5,none,0.9855,0.4048875277940881
+C: noise autocorrelation rho=0.9,pad,saturating,0.5,0.9,0.3,1.5,0.5,linear,1.0,0.5778872882441904
+C: noise autocorrelation rho=0.9,pad,saturating,0.5,0.9,0.3,1.5,0.5,quadratic,1.0,0.502517068854667
+C: noise autocorrelation rho=0.9,pad,saturating,0.5,0.9,0.3,1.5,0.5,cubic,1.0,0.5042664356133862
+C: noise autocorrelation rho=0.9,pad,saturating,0.5,0.9,0.3,1.5,0.5,spline4,1.0,0.5037814186137733
+D: slope heterogeneity het=0.15,pad,saturating,0.2,0.55,0.15,1.5,0.5,none,0.3435,0.10523246050921359
+D: slope heterogeneity het=0.15,pad,saturating,0.2,0.55,0.15,1.5,0.5,linear,0.996,0.2787562920050088
+D: slope heterogeneity het=0.15,pad,saturating,0.2,0.55,0.15,1.5,0.5,quadratic,0.9285,0.20485268153507477
+D: slope heterogeneity het=0.15,pad,saturating,0.2,0.55,0.15,1.5,0.5,cubic,0.9325,0.20587171507176177
+D: slope heterogeneity het=0.15,pad,saturating,0.2,0.55,0.15,1.5,0.5,spline4,0.924,0.2053777908528679
+D: slope heterogeneity het=0.15,pad,saturating,0.3,0.55,0.15,1.5,0.5,none,0.895,0.2042402895659221
+D: slope heterogeneity het=0.15,pad,saturating,0.3,0.55,0.15,1.5,0.5,linear,1.0,0.3776978009238638
+D: slope heterogeneity het=0.15,pad,saturating,0.3,0.55,0.15,1.5,0.5,quadratic,0.999,0.30354564799899714
+D: slope heterogeneity het=0.15,pad,saturating,0.3,0.55,0.15,1.5,0.5,cubic,1.0,0.3045735455565073
+D: slope heterogeneity het=0.15,pad,saturating,0.3,0.55,0.15,1.5,0.5,spline4,0.999,0.3045395904242915
+D: slope heterogeneity het=0.15,pad,saturating,0.4,0.55,0.15,1.5,0.5,none,1.0,0.30438990530403254
+D: slope heterogeneity het=0.15,pad,saturating,0.4,0.55,0.15,1.5,0.5,linear,1.0,0.4779814454640157
+D: slope heterogeneity het=0.15,pad,saturating,0.4,0.55,0.15,1.5,0.5,quadratic,1.0,0.40299737273046904
+D: slope heterogeneity het=0.15,pad,saturating,0.4,0.55,0.15,1.5,0.5,cubic,1.0,0.40407994289598
+D: slope heterogeneity het=0.15,pad,saturating,0.4,0.55,0.15,1.5,0.5,spline4,1.0,0.40367248662309313
+D: slope heterogeneity het=0.5,pad,saturating,0.2,0.55,0.5,1.5,0.5,none,0.114,0.10244486881518694
+D: slope heterogeneity het=0.5,pad,saturating,0.2,0.55,0.5,1.5,0.5,linear,0.58,0.27602509643373835
+D: slope heterogeneity het=0.5,pad,saturating,0.2,0.55,0.5,1.5,0.5,quadratic,0.3595,0.20086797595743783
+D: slope heterogeneity het=0.5,pad,saturating,0.2,0.55,0.5,1.5,0.5,cubic,0.3615,0.20255381920313392
+D: slope heterogeneity het=0.5,pad,saturating,0.2,0.55,0.5,1.5,0.5,spline4,0.3665,0.20206600584771278
+D: slope heterogeneity het=0.5,pad,saturating,0.3,0.55,0.5,1.5,0.5,none,0.34,0.20466250737609976
+D: slope heterogeneity het=0.5,pad,saturating,0.3,0.55,0.5,1.5,0.5,linear,0.8435,0.3796664802636926
+D: slope heterogeneity het=0.5,pad,saturating,0.3,0.55,0.5,1.5,0.5,quadratic,0.6625,0.30503804071583107
+D: slope heterogeneity het=0.5,pad,saturating,0.3,0.55,0.5,1.5,0.5,cubic,0.6625,0.30523778757912806
+D: slope heterogeneity het=0.5,pad,saturating,0.3,0.55,0.5,1.5,0.5,spline4,0.658,0.3047434827873557
+D: slope heterogeneity het=0.5,pad,saturating,0.4,0.55,0.5,1.5,0.5,none,0.662,0.3089509038281716
+D: slope heterogeneity het=0.5,pad,saturating,0.4,0.55,0.5,1.5,0.5,linear,0.9635,0.48221472027819656
+D: slope heterogeneity het=0.5,pad,saturating,0.4,0.55,0.5,1.5,0.5,quadratic,0.8965,0.40733690447452414
+D: slope heterogeneity het=0.5,pad,saturating,0.4,0.55,0.5,1.5,0.5,cubic,0.899,0.40853519936568916
+D: slope heterogeneity het=0.5,pad,saturating,0.4,0.55,0.5,1.5,0.5,spline4,0.8975,0.408671269623172
+E: larger drift A=3,pad,saturating,0.0,0.55,0.3,3.0,0.5,none,0.3715,-0.18564709289845613
+E: larger drift A=3,pad,saturating,0.0,0.55,0.3,3.0,0.5,linear,0.4155,0.15807082743521533
+E: larger drift A=3,pad,saturating,0.0,0.55,0.3,3.0,0.5,quadratic,0.042,0.009266446714833737
+E: larger drift A=3,pad,saturating,0.0,0.55,0.3,3.0,0.5,cubic,0.0455,0.012279370004019078
+E: larger drift A=3,pad,saturating,0.0,0.55,0.3,3.0,0.5,spline4,0.046,0.011508032742112255
+E: larger drift A=3,pad,saturating,0.3,0.55,0.3,3.0,0.5,none,0.1225,0.11015636912997338
+E: larger drift A=3,pad,saturating,0.3,0.55,0.3,3.0,0.5,linear,0.999,0.45769579308573793
+E: larger drift A=3,pad,saturating,0.3,0.55,0.3,3.0,0.5,quadratic,0.9485,0.30803322400224
+E: larger drift A=3,pad,saturating,0.3,0.55,0.3,3.0,0.5,cubic,0.9565,0.30967191567793373
+E: larger drift A=3,pad,saturating,0.3,0.55,0.3,3.0,0.5,spline4,0.9485,0.308825454355887
+E: larger drift A=3,pad,step@30%,0.0,0.55,0.3,3.0,0.5,none,0.5355,-0.2905294964461263
+E: larger drift A=3,pad,step@30%,0.0,0.55,0.3,3.0,0.5,linear,0.581,0.22186269863645375
+E: larger drift A=3,pad,step@30%,0.0,0.55,0.3,3.0,0.5,quadratic,0.053,0.03992702894157638
+E: larger drift A=3,pad,step@30%,0.0,0.55,0.3,3.0,0.5,cubic,0.041,0.013710863683796861
+E: larger drift A=3,pad,step@30%,0.0,0.55,0.3,3.0,0.5,spline4,0.07,-0.039388593006018977
+E: larger drift A=3,pad,step@30%,0.3,0.55,0.3,3.0,0.5,none,0.006,0.008820591804362352
+E: larger drift A=3,pad,step@30%,0.3,0.55,0.3,3.0,0.5,linear,1.0,0.5188074061522209
+E: larger drift A=3,pad,step@30%,0.3,0.55,0.3,3.0,0.5,quadratic,0.9645,0.3374402073021105
+E: larger drift A=3,pad,step@30%,0.3,0.55,0.3,3.0,0.5,cubic,0.9375,0.31284491482530513
+E: larger drift A=3,pad,step@30%,0.3,0.55,0.3,3.0,0.5,spline4,0.8305,0.2601239053714967
+E: larger drift A=3,pad,random,0.0,0.55,0.3,3.0,0.5,none,0.0475,-0.006514174414237681
+E: larger drift A=3,pad,random,0.0,0.55,0.3,3.0,0.5,linear,0.0505,-0.003887247923433504
+E: larger drift A=3,pad,random,0.0,0.55,0.3,3.0,0.5,quadratic,0.051,-0.004158036710354303
+E: larger drift A=3,pad,random,0.0,0.55,0.3,3.0,0.5,cubic,0.0565,-0.004251341783246954
+E: larger drift A=3,pad,random,0.0,0.55,0.3,3.0,0.5,spline4,0.0555,-0.004017374000455671
+E: larger drift A=3,pad,random,0.3,0.55,0.3,3.0,0.5,none,0.3045,0.2938654954202736
+E: larger drift A=3,pad,random,0.3,0.55,0.3,3.0,0.5,linear,0.8545,0.29857780990975763
+E: larger drift A=3,pad,random,0.3,0.55,0.3,3.0,0.5,quadratic,0.9395,0.29802097590196774
+E: larger drift A=3,pad,random,0.3,0.55,0.3,3.0,0.5,cubic,0.9345,0.2978818007873273
+E: larger drift A=3,pad,random,0.3,0.55,0.3,3.0,0.5,spline4,0.932,0.2976099464131225
+F: PAM as exposure,pam,none,0.0,0.55,0.3,0.0,0.5,none,0.054,0.00045016542282727627
+F: PAM as exposure,pam,none,0.0,0.55,0.3,0.0,0.5,linear,0.0545,5.039890390921249e-05
+F: PAM as exposure,pam,none,0.0,0.55,0.3,0.0,0.5,quadratic,0.0465,-0.0007613524402373512
+F: PAM as exposure,pam,none,0.0,0.55,0.3,0.0,0.5,cubic,0.0455,-0.001377633024540974
+F: PAM as exposure,pam,none,0.0,0.55,0.3,0.0,0.5,spline4,0.048,-0.0016666613756644117
+F: PAM as exposure,pam,none,0.2,0.55,0.3,0.0,0.5,none,0.6805,0.19842932598333
+F: PAM as exposure,pam,none,0.2,0.55,0.3,0.0,0.5,linear,0.636,0.1972538577616683
+F: PAM as exposure,pam,none,0.2,0.55,0.3,0.0,0.5,quadratic,0.6125,0.19777755535824648
+F: PAM as exposure,pam,none,0.2,0.55,0.3,0.0,0.5,cubic,0.611,0.1984053535564338
+F: PAM as exposure,pam,none,0.2,0.55,0.3,0.0,0.5,spline4,0.6,0.19869474367326248
+F: PAM as exposure,pam,none,0.3,0.55,0.3,0.0,0.5,none,0.953,0.2992665725179756
+F: PAM as exposure,pam,none,0.3,0.55,0.3,0.0,0.5,linear,0.938,0.3000308284722271
+F: PAM as exposure,pam,none,0.3,0.55,0.3,0.0,0.5,quadratic,0.9285,0.30138757025127866
+F: PAM as exposure,pam,none,0.3,0.55,0.3,0.0,0.5,cubic,0.919,0.3016319388824223
+F: PAM as exposure,pam,none,0.3,0.55,0.3,0.0,0.5,spline4,0.9165,0.30232353593393546
+F: PAM as exposure,pam,none,0.4,0.55,0.3,0.0,0.5,none,0.9975,0.3997526353719141
+F: PAM as exposure,pam,none,0.4,0.55,0.3,0.0,0.5,linear,0.9965,0.39832093791487694
+F: PAM as exposure,pam,none,0.4,0.55,0.3,0.0,0.5,quadratic,0.9965,0.39749161640196207
+F: PAM as exposure,pam,none,0.4,0.55,0.3,0.0,0.5,cubic,0.9955,0.3980017866385703
+F: PAM as exposure,pam,none,0.4,0.55,0.3,0.0,0.5,spline4,0.995,0.3982402881386331
+F: PAM as exposure,pam,saturating,0.0,0.55,0.3,1.5,0.5,none,0.1815,-0.10125922003515035
+F: PAM as exposure,pam,saturating,0.0,0.55,0.3,1.5,0.5,linear,0.2005,0.09944869101386256
+F: PAM as exposure,pam,saturating,0.0,0.55,0.3,1.5,0.5,quadratic,0.052,0.009188086525867141
+F: PAM as exposure,pam,saturating,0.0,0.55,0.3,1.5,0.5,cubic,0.0445,0.004054259326403008
+F: PAM as exposure,pam,saturating,0.0,0.55,0.3,1.5,0.5,spline4,0.046,0.005326143410427764
+F: PAM as exposure,pam,saturating,0.2,0.55,0.3,1.5,0.5,none,0.1785,0.10001752583214878
+F: PAM as exposure,pam,saturating,0.2,0.55,0.3,1.5,0.5,linear,0.925,0.2996573772425805
+F: PAM as exposure,pam,saturating,0.2,0.55,0.3,1.5,0.5,quadratic,0.6645,0.20926003778555527
+F: PAM as exposure,pam,saturating,0.2,0.55,0.3,1.5,0.5,cubic,0.6435,0.20479565633548663
+F: PAM as exposure,pam,saturating,0.2,0.55,0.3,1.5,0.5,spline4,0.631,0.2048856732743351
+F: PAM as exposure,pam,saturating,0.3,0.55,0.3,1.5,0.5,none,0.5905,0.19938199441029505
+F: PAM as exposure,pam,saturating,0.3,0.55,0.3,1.5,0.5,linear,0.9955,0.3996964432611962
+F: PAM as exposure,pam,saturating,0.3,0.55,0.3,1.5,0.5,quadratic,0.9315,0.309302413426666
+F: PAM as exposure,pam,saturating,0.3,0.55,0.3,1.5,0.5,cubic,0.9245,0.30490995555179906
+F: PAM as exposure,pam,saturating,0.3,0.55,0.3,1.5,0.5,spline4,0.92,0.30567777220862496
+F: PAM as exposure,pam,saturating,0.4,0.55,0.3,1.5,0.5,none,0.9195,0.29793976074321366
+F: PAM as exposure,pam,saturating,0.4,0.55,0.3,1.5,0.5,linear,1.0,0.49871229696931907
+F: PAM as exposure,pam,saturating,0.4,0.55,0.3,1.5,0.5,quadratic,0.998,0.40793234741422646
+F: PAM as exposure,pam,saturating,0.4,0.55,0.3,1.5,0.5,cubic,0.9975,0.4046632357339992
+F: PAM as exposure,pam,saturating,0.4,0.55,0.3,1.5,0.5,spline4,0.994,0.40540522240415755

@@ -1,0 +1,44 @@
+tabulated PAD-PCWP, baseline, first procedure per patient: n=73 bias +2.96 SD 5.10 LoA [-7.0,13.0] r 0.799 rho 0.801  PAD<PCWP in 11  |d|<=5: 55
+tabulated PAM-PCWP, baseline: n=73 bias +12.00 SD 6.26 LoA [-0.3,24.3] r 0.812 rho 0.823  PAD<PCWP in 0  |d|<=5: 5
+all 25: tab PAD-PCWP at baseline: n=25 bias +3.08 SD 5.52 LoA [-7.7,13.9] r 0.613 rho 0.607  PAD<PCWP in 4  |d|<=5: 19
+all 25: tab PAD-PCWP on drug: n=25 bias +4.48 SD 5.42 LoA [-6.2,15.1] r 0.485 rho 0.514  PAD<PCWP in 3  |d|<=5: 14
+all 25: dPAD vs dPCWP: n=25 bias +1.40 SD 4.76 LoA [-7.9,10.7] r 0.605 rho 0.459  PAD<PCWP in 9  |d|<=5: 17
+all 25: dPAM vs dPCWP: n=25 bias -1.44 SD 4.44 LoA [-10.1,7.3] r 0.712 rho 0.741  PAD<PCWP in 14  |d|<=5: 21
+   dPCWP = 0.79*dPAD -2.69 gradient (PAD-PCWP) change mean 1.40 SD 4.76
+systemic (excl NO, TRM199): tab PAD-PCWP at baseline: n=22 bias +1.82 SD 3.57 LoA [-5.2,8.8] r 0.830 rho 0.811  PAD<PCWP in 4  |d|<=5: 19
+systemic (excl NO, TRM199): tab PAD-PCWP on drug: n=22 bias +4.05 SD 4.78 LoA [-5.3,13.4] r 0.580 rho 0.622  PAD<PCWP in 3  |d|<=5: 12
+systemic (excl NO, TRM199): dPAD vs dPCWP: n=22 bias +2.23 SD 4.45 LoA [-6.5,10.9] r 0.664 rho 0.497  PAD<PCWP in 6  |d|<=5: 15
+systemic (excl NO, TRM199): dPAM vs dPCWP: n=22 bias -0.91 SD 3.98 LoA [-8.7,6.9] r 0.759 rho 0.759  PAD<PCWP in 12  |d|<=5: 20
+   dPCWP = 0.89*dPAD -2.84 gradient (PAD-PCWP) change mean 2.23 SD 4.45
+             id               drug  dur_min  valid_pct  pa_min  bl_vi_min  valid_between_pct  pa_between_min  max_invalid_gap_min  n_gaps_gt60s  max_pa_gap_min  n_pa_2min_bins  bins_total  pad_sd  pad_range  pad_bl  pcw_bl  pad_vi  pcw_vi
+0   TRM152-RHC1  Nipride Challenge     45.1      100.0    38.8       30.6              100.0            28.3                  0.2           0.0             1.2            16.0        16.0     2.9        8.6    20.8    16.0    16.6    11.0
+1   TRM158-RHC2  Nipride Challenge     65.4       88.5    38.8       50.9               87.5            34.2                  2.2           2.0             9.0            23.0        26.0     5.0       15.4    28.0    28.0    19.8    20.0
+2   TRM163-RHC1  Nipride Challenge     35.1       94.3    11.7       19.1              100.0            10.3                  0.2           0.0             2.7             9.0        10.0     6.0       19.1    34.0    35.0    23.2    10.0
+3   TRM164-RHC1  Nipride Challenge     52.9       97.8    35.7       25.6              100.0            18.8                  0.2           0.0             2.2            13.0        13.0     4.5       13.4    30.6    31.0    28.0    12.0
+4   TRM166-RHC1              Nitro     33.5       99.5    18.5       22.2              100.0            13.8                  0.2           0.0             1.5            11.0        12.0     2.4        7.8    14.2    14.0    11.9    10.0
+5   TRM172-RHC1              Nitro     45.1       61.5     5.0       17.9               66.4             3.3                  3.8           2.0             8.5             5.0         9.0     3.3        8.7    21.0    21.0    25.2    18.0
+6   TRM181-RHC1              Nitro     32.3       98.4     6.8       27.0               98.8             6.5                  0.3           0.0             3.5            13.0        14.0     4.3       14.5    26.2    22.0    20.0    16.0
+7   TRM198-RHC1  Nipride Challenge     87.0       73.1    41.5       79.2               72.4            39.0                 17.2           1.0            24.3            26.0        40.0     3.3       10.3    16.7    18.0    13.6     5.0
+8   TRM199-RHC1  Nipride Challenge     55.8       78.7    20.8       45.6               87.2            19.5                  4.5           1.0            17.7            14.0        23.0     7.8       18.7     NaN    20.0    44.2    10.0
+9   TRM203-RHC1       Nitric Oxide     33.8        0.0     0.0       25.0                0.0             0.0                 25.0           1.0            25.0             0.0        13.0     NaN        NaN     NaN    13.0     NaN     8.0
+10  TRM215-RHC1              Nitro     35.4       76.9    16.0       25.4               88.2            16.0                  3.1           1.0             3.3            11.0        13.0     2.3        8.1    20.4    18.0    18.7    13.0
+11  TRM234-RHC1              Nitro     30.6       90.2    12.3       12.2              100.0             8.7                  0.2           0.0             2.3             5.0         7.0     1.1        3.6    13.0    18.0    14.4    15.0
+12  TRM235-RHC1  Nipride Challenge     64.5       86.3    33.5        NaN                NaN             NaN                  NaN           NaN             NaN             NaN         NaN     NaN        NaN     NaN     NaN     NaN     NaN
+13  TRM243-RHC1              Nitro     29.5       93.2    15.3       18.8              100.0            13.7                  0.2           0.0             2.7            10.0        10.0     3.4       13.4    24.7    22.0    13.3    16.0
+14  TRM248-RHC1  Nipride Challenge     45.2       94.1     2.2       32.0               99.0             1.0                  0.5           0.0            20.8             4.0        16.0     4.2        9.9    20.4    24.0    10.2    12.0
+15  TRM253-RHC1       Nitric Oxide     46.8       92.9    29.5       26.6              100.0            23.2                  0.2           0.0             1.2            14.0        14.0     2.0        6.6    18.1    10.0    15.3    11.0
+16  TRM254-RHC1  Nipride Challenge     38.5       98.3    12.2       19.1               96.5             5.2                  0.3           0.0             2.7             9.0        10.0     6.9       21.4    35.2    26.0    25.9    13.0
+17  TRM255-RHC1  Nipride Challenge     60.2      100.0    28.3       53.1              100.0            24.0                  0.2           0.0             5.3            21.0        27.0     3.3       12.3    12.4    18.0    15.4    10.0
+18  TRM267-RHC1              Nitro     32.5       99.5     0.7       22.3              100.0             0.3                  0.2           0.0            13.3             2.0        12.0     1.3        NaN     NaN    23.0    18.5    22.0
+19  TRM268-RHC1  Nipride Challenge     49.5       89.2     6.7       17.9               93.5             3.3                  1.0           0.0             2.3             8.0         9.0     4.8       13.3    24.3    24.0    25.4    14.0
+20  TRM272-RHC1              Nitro     43.9       88.6    15.0       33.0               87.9            11.7                  1.7           1.0             7.8            12.0        17.0     2.6        8.7    21.1    28.0    18.9    28.0
+21  TRM273-RHC1              Nitro     55.2       83.4    14.2       42.1               78.6            11.0                  2.2           2.0            27.8             8.0        22.0     3.5       11.4    28.9    21.0    23.7    18.0
+22  TRM274-RHC1              Nitro     67.4       88.6    16.3       44.8               88.1            10.5                  1.2           1.0            27.3             9.0        23.0     3.4        9.5    27.0    26.0    27.3    15.0
+23  TRM276-RHC1              Nitro     27.8       97.0    12.2       19.7               98.3            10.3                  0.3           0.0             3.2             8.0        10.0     2.9        8.7    25.0    21.0    18.8    13.0
+24  TRM278-RHC1  Nipride Challenge     81.0       99.8    44.3       64.5              100.0            42.0                  0.2           0.0             8.7            28.0        33.0     1.9        5.3    19.1    20.0    18.9    16.0
+25  TRM279-RHC1              Nitro     35.0       87.1    19.5       17.6               96.2            13.5                  0.5           0.0             2.2             8.0         9.0     4.7       14.6    33.1    31.0    22.6    24.0
+TRACE PAD(nearest PA within 5 min) vs PCWP, baseline: n=22 bias +1.01 SD 4.29 LoA [-7.4,9.4] r 0.772 rho 0.807  PAD<PCWP in 9  |d|<=5: 17
+TRACE PAD vs PCWP, drug: n=23 bias +4.51 SD 6.21 LoA [-7.7,16.7] r 0.262 rho 0.333  PAD<PCWP in 7  |d|<=5: 10
+TRACE dPAD vs dPCWP: n=22 bias +3.86 SD 6.17 LoA [-8.2,16.0] r 0.359 rho 0.367  PAD<PCWP in 7  |d|<=5: 14
+TRACE PAD vs tabulated PAD, baseline: n=22 bias -1.08 SD 3.77 LoA [-8.5,6.3] r 0.836 rho 0.871  PAD<PCWP in 12  |d|<=5: 18
+patients with PA-like >=5 min between BL and VI: 19  >=10: 16  PA in >=50% of 2-min bins: 19 valid>=95% between: 15

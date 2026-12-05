@@ -1,0 +1,27 @@
+record,drug,t_bl,t_vi,ecg_window_rule,in_primary_set,in_leadII_set,windows_used_s,paperA_window,last_window_end_s,ends_before_bl_wedge,ends_before_drug_wedge
+TRM152-RHC1,Nipride Challenge,168.0,2004.0,first5min_no_start_time,True,True,280;20;80,True,290.0,False,True
+TRM158-RHC2,Nipride Challenge,531.0,3583.0,,,,,False,,False,False
+TRM163-RHC1,Nipride Challenge,255.0,1401.0,first5min_no_start_time,True,True,190;200;160,True,210.0,True,True
+TRM164-RHC1,Nipride Challenge,1122.0,2660.0,first5min_no_start_time,True,True,20;100;10,True,110.0,True,True
+TRM166-RHC1,Nitro,312.0,1642.0,first5min_no_start_time,False,False,,True,,False,False
+TRM172-RHC1,Nitro,320.0,1392.0,first5min_no_start_time,True,True,60;10;90,True,100.0,True,True
+TRM181-RHC1,Nitro,242.0,1861.0,first5min_no_start_time,True,True,210;90;280,True,290.0,False,True
+TRM198-RHC1,Nipride Challenge,202.0,4951.0,first5min_no_start_time,True,True,70;30;250,True,260.0,False,True
+TRM199-RHC1,Nipride Challenge,411.0,3149.0,first5min_no_start_time,False,True,140;180;270,True,280.0,True,True
+TRM203-RHC1,Nitric Oxide,437.0,1939.0,first5min_no_start_time,True,True,250;220;130,True,260.0,True,True
+TRM215-RHC1,Nitro,305.0,1832.0,first5min_no_start_time,False,True,230;210;250,True,260.0,True,True
+TRM234-RHC1,Nitro,825.0,1555.0,first5min_no_start_time,False,True,230;270;70,True,280.0,True,True
+TRM235-RHC1,Nipride Challenge,350.0,,first5min_no_start_time,True,True,0;20;100,True,110.0,True,False
+TRM243-RHC1,Nitro,561.0,1687.0,first5min_no_start_time,True,True,70;30;220,True,230.0,True,True
+TRM248-RHC1,Nipride Challenge,698.0,2615.0,first5min_no_start_time,False,True,250;100;240,True,260.0,True,True
+TRM253-RHC1,Nitric Oxide,611.0,2206.0,first5min_no_start_time,True,True,40;60;270,True,280.0,True,True
+TRM254-RHC1,Nipride Challenge,572.0,1716.0,first5min_no_start_time,False,False,,True,,False,False
+TRM255-RHC1,Nipride Challenge,32.0,3219.0,first5min_no_start_time,True,True,280;270,True,290.0,False,True
+TRM267-RHC1,Nitro,416.0,1754.0,first5min_no_start_time,False,True,230;210;10,True,240.0,True,True
+TRM268-RHC1,Nipride Challenge,1331.0,2405.0,first5min_no_start_time,True,True,260;220;270,True,280.0,True,True
+TRM272-RHC1,Nitro,453.0,2435.0,first5min_no_start_time,True,True,120;110;140,True,150.0,True,True
+TRM273-RHC1,Nitro,428.0,2954.0,first5min_no_start_time,True,True,10;50;90,True,100.0,True,True
+TRM274-RHC1,Nitro,946.0,3636.0,first5min_no_start_time,True,True,0;190;50,True,200.0,True,True
+TRM276-RHC1,Nitro,426.0,1606.0,first5min_no_start_time,False,False,,True,,False,False
+TRM278-RHC1,Nipride Challenge,685.0,4553.0,first5min_no_start_time,False,True,240;220;10,True,250.0,True,True
+TRM279-RHC1,Nitro,555.0,1609.0,first5min_no_start_time,False,True,260;250;150,True,270.0,True,True

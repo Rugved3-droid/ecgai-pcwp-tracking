@@ -1,0 +1,56 @@
+trace PAD vs tabulated PAD (bl): n=22 bias -1.08 SD 3.77 LoA [-8.5,6.3] r 0.84 rho 0.87
+trace PAM vs tabulated PAM (bl): n=22 bias -1.87 SD 4.73 LoA [-11.1,7.4] r 0.83 rho 0.82
+trace PAM vs PCWP (bl): n=22 bias +11.40 SD 5.83 LoA [-0.0,22.8] r 0.72 rho 0.73
+  median |PA window - wedge time| s: 60.0
+trace PAD vs tabulated PAD (vi): n=23 bias +0.55 SD 3.31 LoA [-5.9,7.0] r 0.80 rho 0.80
+trace PAM vs tabulated PAM (vi): n=23 bias +1.68 SD 3.09 LoA [-4.4,7.7] r 0.83 rho 0.78
+trace PAM vs PCWP (vi): n=23 bias +13.46 SD 6.39 LoA [0.9,26.0] r 0.28 rho 0.43
+  median |PA window - wedge time| s: 81.0
+d trace PAD vs d tabulated PAD: n=22 bias +1.81 SD 4.33 LoA [-6.7,10.3] r 0.54 rho 0.46
+d trace PAM vs d tab PAM: n=22 bias +3.68 SD 4.79 LoA [-5.7,13.1] r 0.68 rho 0.64
+d trace PAM vs dPCWP: n=22 bias +2.54 SD 6.08 LoA [-9.4,14.5] r 0.52 rho 0.57
+d trace PAD vs dPCWP: n=22 bias +3.86 SD 6.17 LoA [-8.2,16.0] r 0.36 rho 0.37
+rho d pad vs dPCWP bootstrap 95% CI [0.05 0.74]
+rho d pam vs dPCWP bootstrap 95% CI [0.48 0.9 ]
+rho d tr_pad vs dPCWP bootstrap 95% CI [-0.03  0.7 ]
+rho d tr_pam vs dPCWP bootstrap 95% CI [0.21 0.83]
+
+DENSE inventory (PA-like 10-s windows, BL-2 min .. VI+5 min)
+             id    n  span_min  r_time  r2_time  resid_sd   ac1    sys
+0   TRM152-RHC1  199     36.33   -0.73     0.54      1.94  0.30   True
+1   TRM158-RHC2  227     57.50   -0.81     0.66      2.90  0.71   True
+2   TRM163-RHC1   67     22.00   -0.28     0.08      5.68  0.61   True
+3   TRM164-RHC1  150     32.50   -0.39     0.16      4.14  0.43   True
+4   TRM166-RHC1  111     28.67   -0.61     0.37      1.92  0.76   True
+5   TRM172-RHC1   26     22.00    0.28     0.08      3.12  0.50   True
+6   TRM181-RHC1   41     26.67   -0.09     0.01      4.24  0.49   True
+7   TRM198-RHC1  249     83.17   -0.40     0.16      3.02  0.91   True
+8   TRM199-RHC1  125     31.00    0.74     0.55      5.20  0.91   True
+9   TRM215-RHC1   96     19.50    0.00     0.00      2.31  0.39   True
+10  TRM234-RHC1   62     16.83   -0.07     0.01      1.12  0.78   True
+11  TRM243-RHC1   90     22.00   -0.87     0.76      1.63  0.68   True
+12  TRM253-RHC1  168     33.17   -0.68     0.46      1.47  0.63  False
+13  TRM254-RHC1   49     22.50   -0.83     0.68      3.87  0.24   True
+14  TRM255-RHC1  170     58.33   -0.25     0.06      3.15  0.90   True
+15  TRM268-RHC1   25     22.50   -0.47     0.22      4.15  0.97   True
+16  TRM272-RHC1   86     38.00    0.04     0.00      2.53  0.44   True
+17  TRM273-RHC1   73     42.33   -0.64     0.41      2.71  0.48   True
+18  TRM274-RHC1   77     50.00   -0.31     0.10      3.24  0.13   True
+19  TRM276-RHC1   67     19.17   -0.62     0.38      2.28  0.21   True
+20  TRM278-RHC1  256     66.33   -0.64     0.41      1.46  0.77   True
+21  TRM279-RHC1  105     24.33   -0.59     0.34      3.83  0.75   True
+eligible systemic excl TRM199: 20 median n windows 88.0 total 2226 median |r(PAD,time)| 0.43 negative trend in 17 median resid SD after linear time 2.96 mmHg median lag-1 AC 0.55
+AR(1) effective n per patient of detrended PAD: median 21.3 total 587
+
+Two-state H2 (n=24): var(dPCWP) unexplained by baseline PCWP, elapsed time, dHR(Mac-Lab): 0.60
+largest residual dPCWP leverage case: TRM272-RHC1 resid 11.3
+n=24: MDE partial r, 3 covariates, 80% power two-sided 0.05 = 0.58; alpha 0.025 = 0.62
+n=22: MDE partial r, 3 covariates, 80% power two-sided 0.05 = 0.60; alpha 0.025 = 0.65
+n=18: MDE partial r, 3 covariates, 80% power two-sided 0.05 = 0.67; alpha 0.025 = 0.71
+n=17: MDE partial r, 3 covariates, 80% power two-sided 0.05 = 0.69; alpha 0.025 = 0.73
+
+DENSE power, 20 patients; beta = outcome SD per within-patient SD of PAD; drift SD 0.5; patient slope heterogeneity 0.3
+noise AR(1)=0.50 {0: np.float64(0.06), 0.2: np.float64(0.7), 0.3: np.float64(0.94), 0.4: np.float64(1.0), 0.5: np.float64(1.0), 0.7: np.float64(1.0)} | without time adjustment, beta=0 (false-positive rate): 0.06
+noise AR(1)=0.90 {0: np.float64(0.04), 0.2: np.float64(0.63), 0.3: np.float64(0.89), 0.4: np.float64(1.0), 0.5: np.float64(1.0), 0.7: np.float64(1.0)} | without time adjustment, beta=0 (false-positive rate): 0.05
+noise AR(1)=0.97 {0: np.float64(0.07), 0.2: np.float64(0.67), 0.3: np.float64(0.94), 0.4: np.float64(0.99), 0.5: np.float64(1.0), 0.7: np.float64(1.0)} | without time adjustment, beta=0 (false-positive rate): 0.06
+common linear drift, beta=0: false positive without time adj 1.00, with 0.06

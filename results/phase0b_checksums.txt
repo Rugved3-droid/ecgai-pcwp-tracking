@@ -1,0 +1,6 @@
+macLabData: listed 93, sha256 OK 84, mismatch or partial 1 [ TRM259.RHC2_macLabData.txt ], not on disk 8
+wearable_patch: listed 83, sha256 OK 26, mismatch or partial 0 [ ], not on disk 57
+CODE-15% part0: md5 OK
+CODE-15% part1: md5 OK
+CODE-15% part2: md5 OK
+checked 2026-12-05T03:47:50Z

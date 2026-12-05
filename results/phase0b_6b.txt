@@ -1,0 +1,31 @@
+s/ECG incl prep 0.034 feat (2000, 1024) finite True
+lead I head ATRIAL FIBRILLATION AUROC vs PTB-XL 0.993 n+ 152
+lead I head LEFT BUNDLE BRANCH BLOCK AUROC vs PTB-XL 0.991 n+ 61
+lead I head RIGHT BUNDLE BRANCH BLOCK AUROC vs PTB-XL 0.976 n+ 45
+lead I head SINUS BRADYCARDIA AUROC vs PTB-XL 0.952 n+ 58
+lead I head SINUS TACHYCARDIA AUROC vs PTB-XL 0.987 n+ 80
+lead I head LEFT VENTRICULAR HYPERTROPHY AUROC vs PTB-XL 0.802 n+ 213
+feature missing % {'hr': 0.0, 'pr': 12.2, 'qrs': 3.4, 'qt': 4.2, 'qtc_f': 4.2, 'p_dur': 12.2, 'p_amp': 12.2, 'qrs_ptp': 3.4}
+           hr     pr    qrs       qt    qtc_f  p_dur  p_amp  qrs_ptp
+0.05   52.081  116.0   54.0  292.880  333.171   62.0  0.031    0.407
+0.25   62.630  144.0   60.0  339.026  365.645   82.0  0.058    0.617
+0.50   71.770  162.0   70.0  363.789  384.298   94.0  0.077    0.819
+0.75   84.034  182.0   78.0  389.211  406.224  106.0  0.099    1.053
+0.95  112.370  224.0  124.8  452.565  469.669  140.0  0.133    1.487
+qrs CLBBB median 143.0 vs NORM 68.0 AUROC 0.934 n+ 58
+qrs CRBBB median 88.0 vs NORM 68.0 AUROC 0.746 n+ 44
+pr 1AVB median 208.0 vs NORM 158.0 AUROC 0.913 n+ 63
+qtc_f LNGQT median 503.9 vs NORM 377.1 AUROC 0.886 n+ 8
+hr SBRAD median 49.0 vs NORM 68.6 AUROC 0.073 n+ 58
+hr STACH median 109.5 vs NORM 68.6 AUROC 0.965 n+ 80
+P measurable: AFIB 0.22 NORM 0.96
+split-half hr n 860 median|d| 1.536 r 0.876
+split-half pr n 612 median|d| 10.000 r 0.748
+split-half qrs n 750 median|d| 2.000 r 0.887
+split-half qt n 743 median|d| 6.143 r 0.689
+split-half qtc_f n 743 median|d| 7.548 r 0.615
+split-half p_dur n 612 median|d| 12.000 r 0.504
+split-half p_amp n 612 median|d| 0.011 r 0.463
+split-half qrs_ptp n 750 median|d| 0.022 r 0.993
+PCA cum var k=4,8,16,32: [0.165 0.25  0.348 0.463]
+HR from embedding, patient-held-out R2 0.763

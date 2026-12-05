@@ -1,0 +1,111 @@
+patients 20; windows median 88 (range 25-256), total 2226; span median 27.7 min; median r(PAD,time) -0.43, r(PAM,time) -0.51
+nsim per cell 2000; seed 20261204; test: one-sample t on per-patient slopes, two-sided 0.05
+
+ASSUMED (not estimable before any model is run): output noise = unit SD; AR(1) rho = 0.55 (lag-1 autocorrelation of detrended PAD across adjacent 10-s windows, used only as a placeholder); slope heterogeneity SD het = 0.3; drift amplitude A = 1.5 noise SD with patient-to-patient SD of 50% of A. beta = output change in noise SD per within-patient SD of pressure.
+
+== A: false positive under drift (beta=0)
+analysis               none  linear  quadratic  cubic  spline4
+drift           beta                                          
+none            0.0   0.050   0.049      0.050  0.051    0.050
+linear          0.0   0.543   0.046      0.052  0.048    0.052
+saturating      0.0   0.156   0.140      0.046  0.046    0.048
+step@30%        0.0   0.280   0.234      0.060  0.053    0.057
+step@70%        0.0   0.873   0.222      0.074  0.075    0.052
+ramp 30-70%     0.0   0.660   0.044      0.044  0.054    0.050
+rise-and-return 0.0   0.561   0.635      0.062  0.050    0.039
+sigmoid@50%     0.0   0.646   0.044      0.040  0.048    0.044
+random          0.0   0.054   0.052      0.048  0.049    0.050 
+
+== B: power with drift
+analysis               none  linear  quadratic  cubic  spline4
+drift           beta                                          
+none            0.2   0.700   0.678      0.668  0.670    0.662
+                0.3   0.960   0.953      0.950  0.938    0.930
+                0.4   0.998   0.998      0.996  0.996    0.995
+                0.5   1.000   1.000      1.000  1.000    1.000
+linear          0.2   0.034   0.692      0.660  0.668    0.666
+                0.3   0.186   0.948      0.935  0.935    0.937
+                0.4   0.590   0.998      0.994  0.996    0.995
+                0.5   0.910   1.000      1.000  1.000    1.000
+saturating      0.2   0.210   0.898      0.663  0.656    0.648
+                0.3   0.637   0.996      0.956  0.952    0.954
+                0.4   0.940   1.000      0.998  0.998    0.998
+                0.5   0.998   1.000      1.000  1.000    1.000
+step@30%        0.2   0.058   0.948      0.726  0.657    0.547
+                0.3   0.316   0.997      0.962  0.946    0.904
+                0.4   0.730   1.000      0.998  0.996    0.990
+                0.5   0.958   1.000      1.000  1.000    1.000
+rise-and-return 0.2   0.990   0.994      0.755  0.734    0.666
+                0.3   1.000   1.000      0.972  0.961    0.937
+                0.4   1.000   1.000      1.000  0.999    0.998
+                0.5   1.000   1.000      1.000  1.000    1.000
+random          0.2   0.342   0.612      0.650  0.651    0.654
+                0.3   0.654   0.934      0.950  0.948    0.947
+                0.4   0.866   0.995      0.996  0.996    0.997
+                0.5   0.961   1.000      1.000  1.000    1.000 
+
+== C: noise autocorrelation rho=0.8
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+saturating 0.0   0.160   0.129      0.044  0.047    0.046
+           0.2   0.180   0.871      0.632  0.644    0.652
+           0.3   0.580   0.992      0.942  0.944    0.946
+           0.4   0.908   0.999      0.992  0.995    0.996
+           0.5   0.989   1.000      1.000  1.000    1.000 
+
+== C: noise autocorrelation rho=0.9
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+saturating 0.0   0.132   0.144      0.052  0.050    0.045
+           0.2   0.168   0.856      0.628  0.668    0.688
+           0.3   0.533   0.987      0.932  0.953    0.959
+           0.4   0.882   1.000      0.996  0.997    0.999
+           0.5   0.986   1.000      1.000  1.000    1.000 
+
+== D: slope heterogeneity het=0.15
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+saturating 0.2   0.344   0.996      0.928  0.932    0.924
+           0.3   0.895   1.000      0.999  1.000    0.999
+           0.4   1.000   1.000      1.000  1.000    1.000 
+
+== D: slope heterogeneity het=0.5
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+saturating 0.2   0.114   0.580      0.360  0.362    0.366
+           0.3   0.340   0.844      0.662  0.662    0.658
+           0.4   0.662   0.964      0.896  0.899    0.898 
+
+== E: larger drift A=3
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+saturating 0.0   0.372   0.416      0.042  0.046    0.046
+           0.3   0.122   0.999      0.948  0.956    0.948
+step@30%   0.0   0.536   0.581      0.053  0.041    0.070
+           0.3   0.006   1.000      0.964  0.938    0.830
+random     0.0   0.048   0.050      0.051  0.056    0.056
+           0.3   0.304   0.854      0.940  0.934    0.932 
+
+== F: PAM as exposure
+analysis          none  linear  quadratic  cubic  spline4
+drift      beta                                          
+none       0.0   0.054   0.054      0.046  0.046    0.048
+           0.2   0.680   0.636      0.612  0.611    0.600
+           0.3   0.953   0.938      0.928  0.919    0.916
+           0.4   0.998   0.996      0.996  0.996    0.995
+saturating 0.0   0.182   0.200      0.052  0.044    0.046
+           0.2   0.178   0.925      0.664  0.644    0.631
+           0.3   0.590   0.996      0.932  0.924    0.920
+           0.4   0.920   1.000      0.998  0.998    0.994 
+
+mean estimated slope (beta=0.3, block B), shows attenuation by time adjustment:
+analysis          none  linear  quadratic  cubic  spline4
+drift                                                    
+none             0.301   0.301      0.301  0.301    0.300
+linear           0.106   0.303      0.297  0.299    0.300
+saturating       0.207   0.380      0.305  0.306    0.305
+step@30%         0.155   0.412      0.322  0.309    0.282
+rise-and-return  0.487   0.513      0.334  0.325    0.306
+random           0.302   0.303      0.303  0.304    0.305
+
+Monte Carlo 95% half-width at a true rate of 0.05: +/-0.010; at 0.80: +/-0.018
