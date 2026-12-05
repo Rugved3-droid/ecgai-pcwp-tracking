@@ -1,0 +1,6 @@
+set: n 13449; primary c (1st pct) = 0.54; sensitivity c (5th pct) = 0.82 (unrounded 0.8214)
+all-component pass rate at primary / sensitivity c:
+  PTB-XL folds 1-8 unflagged: 98.82% / 94.83% (n 13480)
+  PTB-XL folds 1-8 any noise flag: 97.46% / 91.19% (n 3938)
+  CODE-15% full-length sample: 96.50% / 91.87% (n 6000)
+flat check (F) failures: PTB-XL 0 of 17418; CODE-15% 2 of 6000

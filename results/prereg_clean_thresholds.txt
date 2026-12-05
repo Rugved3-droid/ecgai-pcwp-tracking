@@ -1,0 +1,19 @@
+Clean-window thresholds, PTB-XL folds 1-8 (set) and CODE-15% (check). Seed 20261205.
+Fixed components: F flat run <= 1.0 s; H >= 4 beats and HR 30-180 bpm; W (|raw| <= 2e8) not applicable outside SCG-RHC raw patch.
+SET: c = 0.54  (1st percentile of median beat-template correlation, rounded down, among unflagged PTB-XL folds 1-8 passing F and H; n 13449)
+
+PTB-XL folds 1-8, lead I:
+  unflagged              F 100.00% (n 13480) | H 99.77% (n 13480) | C 99.01% (n 13480) | all clean 98.82% (n 13480)
+  any noise flag         F 100.00% (n 3938) | H 99.67% (n 3938) | C 97.74% (n 3938) | all clean 97.46% (n 3938)
+    baseline_drift       F 100.00% (n 1133) | H 99.56% (n 1133) | C 97.97% (n 1133) | all clean 97.53% (n 1133)
+    static_noise         F 100.00% (n 2613) | H 99.69% (n 2613) | C 97.13% (n 2613) | all clean 96.90% (n 2613)
+    burst_noise          F 100.00% (n 521) | H 99.81% (n 521) | C 98.46% (n 521) | all clean 98.27% (n 521)
+    electrodes_problems  F 100.00% (n 23) | H 100.00% (n 23) | C 86.96% (n 23) | all clean 86.96% (n 23)
+
+CODE-15% full-length sample (parts [0, 1, 2]), lead I:
+  all                    F 99.97% (n 6000) | H 98.78% (n 6000) | C 97.08% (n 6000) | all clean 96.50% (n 6000)
+
+Statistic distributions (median, 1st, 5th percentile of beat-template correlation):
+  PTB-XL unflagged   0.987 0.544 0.818 (n 13477)
+  PTB-XL flagged     0.977 0.390 0.705 (n 3938)
+  CODE-15%           0.989 0.442 0.711 (n 5964)

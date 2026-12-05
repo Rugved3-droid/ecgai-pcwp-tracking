@@ -61,7 +61,7 @@ All 25 pairs (including TRM199 and the 2 inhaled-NO pairs):
 | TRM268 | 17.9 | 93.5 | 3.3 | 2.3 | 8/9 |
 | TRM278 | 64.5 | 100.0 | 42.0 | 8.7 | 28/33 |
 
-7 of 10 have valid pressure for ≥ 95% of the interval and ≥ 10 min of PA-like signal; 9 of 10 have PA in ≥ 50% of 2-min bins. (TRM199: 45.6 min, 19.5 min PA-like. TRM235: no on-drug wedge.)
+7 of 10 have valid pressure for ≥ 95% of the interval; 7 of 10 have ≥ 10 min of PA-like signal; **both together: 5 of 10** (TRM152, 163, 164, 255, 278); 9 of 10 have PA in ≥ 50% of 2-min bins. *(Erratum 2026-12-05: this line first said "7 of 10 have … ≥ 95% … and ≥ 10 min"; the script reports the two counts separately.)* (TRM199: 45.6 min, 19.5 min PA-like. TRM235: no on-drug wedge.)
 
 *Fix during this phase:* 2-min bins were counted on absolute time but totalled from the baseline wedge, so one partial bin could be counted twice. They are now counted from the baseline wedge. Per-patient counts moved by 1–2; none of the summary counts changed.
 

@@ -1,0 +1,10 @@
+{
+ "c": 0.54,
+ "flat_max_s": 1.0,
+ "hr_min": 30,
+ "hr_max": 180,
+ "min_beats": 4,
+ "wrap_abs": 200000000.0,
+ "seed": 20261205,
+ "c_sensitivity": 0.82
+}

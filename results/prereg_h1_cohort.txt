@@ -1,0 +1,4 @@
+records with json: 83; age missing: 0; gender: {'Male': 55, 'Female': 28}
+first procedure per patient: n 73; PCWP>15 40 vs 33; >18 31 vs 42; age median 57 (range 26-84), missing 0; sex {'Male': 49, 'Female': 24}
+excluding TRM199-RHC1: n 72; PCWP>15 39 vs 33; >18 30 vs 42; age median 57 (range 26-84), missing 0; sex {'Male': 48, 'Female': 24}
+TRM199-RHC1 is a first procedure: True

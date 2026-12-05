@@ -1,0 +1,5 @@
+threshold  positives  negatives  minAUROC(alpha=0.05)  minAUROC(alpha=0.025)
+PCWP>15, n 73  40  33  0.68  0.69
+PCWP>18, n 73  31  42  0.68  0.70
+PCWP>15, n 72 (TRM199 out)  39  33  0.68  0.69
+PCWP>18, n 72 (TRM199 out)  30  42  0.68  0.70

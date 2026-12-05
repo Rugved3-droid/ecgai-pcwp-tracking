@@ -1,0 +1,4 @@
+part0: zip md5 OK; extracted exams_part0.hdf5 size OK (3932518664 vs 3932518664); CRC32 OK; tracings (20001, 4096, 12), exam_id 20001 -> PASS
+part1: zip md5 OK; extracted exams_part1.hdf5 size OK (3932518664 vs 3932518664); CRC32 OK; tracings (20001, 4096, 12), exam_id 20001 -> PASS
+part2: zip md5 OK; extracted exams_part2.hdf5 size OK (3932518664 vs 3932518664); CRC32 OK; tracings (20001, 4096, 12), exam_id 20001 -> PASS
+ALL PASS
