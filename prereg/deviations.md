@@ -72,16 +72,18 @@ Decided by Rugved Parmar before any strip was labelled. This replaces the strip 
 - **Superseded packet:** the 48-strip version (`1e44d1f`) was never labelled, and its images were deleted. Its key remains in git history.
 - **State rhythm:** the majority label of the state's 3 strips. Uninterpretable strips are ignored.
   - A state with one interpretable strip takes that strip's label.
-  - **Not specified in the decision; proposed, and to be confirmed before the key is joined:** a state with **no majority** (e.g. 1 vs 1 after ignoring an uninterpretable strip, or three different labels) is treated as **uninterpretable**.
+  - **No majority (confirmed by Rugved Parmar, 2026-12-05, before any labels):** a state with **no majority** (e.g. 1 vs 1 after ignoring an uninterpretable strip, or three different labels) is treated as **uninterpretable**, so its pair is excluded from the primary under the plan rule (§6).
   - A state with **no interpretable strip** is uninterpretable.
 - **Primary (plan §6, unchanged):** a pair is excluded if its two state labels differ. Under the plan rule, "uninterpretable" at either state counts as different, so such pairs are already excluded from the primary.
 - **New sensitivity set S9, rhythm stability:** additionally excludes pairs with a mixed state (the 3 strips do not all agree, counting only interpretable strips) or a state with no interpretable strip.
   - Under the plan rule the second condition already excludes the pair from the primary, so it adds nothing to S9 beyond the primary; it is listed for completeness.
   - S9 is reported like S1–S8.
 - **"Other":** two "other" labels (across states, or across strips within a state) are the same class only if the free text names the same rhythm.
-  - **Implementation:** the reader writes the rhythm name in `other_text` using consistent terms, and matching is exact after lower-casing and trimming spaces. Any normalisation of the terms is done blind, before the key is joined.
+  - **Fixed vocabulary (decided by Rugved Parmar, 2026-12-05, before any labels):** `other_text` must be exactly one of `junctional`, `atrial tachycardia`, `SVT`, `complete heart block`, `second-degree AV block`, `idioventricular`. Matching is exact after lower-casing and trimming spaces.
+  - Any other `other_text` is flagged by script for Rugved Parmar to recode into the vocabulary, or into one of the main options. The recoding is done blind to the key and committed before the key is joined.
 - **Labelling conventions:**
   - Label the underlying rhythm only; ectopy goes in the free-text comment.
   - AV-sequential pacing counts as ventricular-paced.
   - Atrial flutter counts as AF/flutter.
+  - Sinus with first-degree AV block or with ectopy counts as sinus.
 - **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.

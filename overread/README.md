@@ -14,14 +14,17 @@
   - `AF/flutter`
   - `atrial-paced`
   - `ventricular-paced`: includes biventricular pacing.
-  - `other`: describe it in `other_text`, e.g. junctional or ectopic atrial.
+  - `other`: put the rhythm in `other_text` (fixed list below).
   - `uninterpretable`
 - **`comment`:** optional, e.g. "frequent PVCs" or "patch noisy, Mac-Lab clear".
 
 **Rules:**
 - Label the underlying rhythm only. Ectopic beats do not change the label; note them in `comment`.
 - AV-sequential pacing → `ventricular-paced`. Atrial flutter → `AF/flutter`.
-- For `other`, use consistent terms in `other_text` (e.g. always `junctional`). Two "other" labels count as the same rhythm only if this text matches.
+- Sinus with first-degree AV block or with ectopy → `sinus`.
+- For `other`, `other_text` must be exactly one of: `junctional`, `atrial tachycardia`, `SVT`, `complete heart block`, `second-degree AV block`, `idioventricular`.
+  - Anything else is flagged, and you recode it, still blind to the key, before the key is joined.
+  - Two "other" labels count as the same rhythm only if this text matches.
 - Do not open `overread/KEY_DO_NOT_OPEN_until_reader1_labels_committed.csv`.
 - Do not run `git show`, `git diff` or `git log -p` on the commits that added or changed the key (`1e44d1f`, `1310ffc`).
 - Commit your labels first.
