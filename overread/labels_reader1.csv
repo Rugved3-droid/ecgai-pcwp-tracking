@@ -1,145 +1,145 @@
 strip_id,rhythm,other_text,comment
-S1094,,,
-S1168,,,
-S1212,,,
-S1252,,,
-S1407,,,
-S1464,,,
-S1680,,,
-S1699,,,
-S1802,,,
-S1891,,,
-S1915,,,
-S1931,,,
-S1968,,,
-S2067,,,
-S2069,,,
-S2089,,,
-S2122,,,
-S2237,,,
-S2277,,,
-S2337,,,
-S2339,,,
-S2358,,,
-S2366,,,
-S2479,,,
-S2519,,,
-S2614,,,
-S2705,,,
-S2779,,,
-S2806,,,
-S2859,,,
-S2868,,,
-S3044,,,
-S3098,,,
-S3112,,,
-S3197,,,
-S3237,,,
-S3263,,,
-S3283,,,
-S3369,,,
-S3371,,,
-S3385,,,
-S3450,,,
-S3546,,,
-S3572,,,
-S3576,,,
-S3609,,,
-S3612,,,
-S3694,,,
-S3765,,,
-S3802,,,
-S3819,,,
-S4040,,,
-S4099,,,
-S4185,,,
-S4339,,,
-S4401,,,
-S4433,,,
-S4464,,,
-S4470,,,
-S4563,,,
-S4610,,,
-S4645,,,
-S4752,,,
-S4876,,,
-S4950,,,
-S4986,,,
-S5026,,,
-S5072,,,
-S5081,,,
-S5193,,,
-S5330,,,
-S5510,,,
-S5607,,,
-S5691,,,
-S5702,,,
-S5724,,,
-S5733,,,
-S5776,,,
-S5901,,,
-S6004,,,
-S6009,,,
-S6121,,,
-S6180,,,
-S6224,,,
-S6391,,,
-S6516,,,
-S6595,,,
-S6643,,,
-S6679,,,
-S6722,,,
-S6817,,,
-S6847,,,
-S6886,,,
-S6912,,,
-S6970,,,
-S6992,,,
-S7012,,,
-S7170,,,
-S7230,,,
-S7387,,,
-S7452,,,
-S7459,,,
-S7484,,,
-S7538,,,
-S7602,,,
-S7638,,,
-S7672,,,
-S7743,,,
-S7780,,,
-S7859,,,
-S7872,,,
-S7896,,,
-S7971,,,
-S7976,,,
-S8003,,,
-S8027,,,
-S8067,,,
-S8142,,,
-S8191,,,
-S8339,,,
-S8453,,,
-S8680,,,
-S8702,,,
-S8842,,,
-S8855,,,
-S8864,,,
-S8874,,,
-S9000,,,
-S9035,,,
-S9037,,,
-S9061,,,
-S9066,,,
-S9082,,,
-S9116,,,
-S9130,,,
-S9182,,,
-S9234,,,
-S9270,,,
-S9609,,,
-S9878,,,
-S9886,,,
-S9891,,,
-S9924,,,
-S9945,,,
+S1094,sinus,,
+S1168,sinus,,
+S1212,uninterpretable,,all Mac-Lab leads flat; patch only
+S1252,uninterpretable,,Mac-Lab heavy artifact; patch suggests P before QRS
+S1407,sinus,,single PVC
+S1464,uninterpretable,,low-amplitude Mac-Lab; one wide beat
+S1680,uninterpretable,,4 wide beats then narrow rhythm; 2 patch spikes on wide beats
+S1699,sinus,,sinus bradycardia ~52
+S1802,sinus,,
+S1891,sinus,,
+S1915,ventricular-paced,,patch shows paired spikes ~200 ms apart (AV-sequential); spikes not seen in Mac-Lab
+S1931,uninterpretable,,mostly wide QRS ~72 bpm with intermittent narrow beats; no clear spikes
+S1968,sinus,,sinus tachycardia ~105
+S2067,ventricular-paced,,wide QRS negative inferior after each P; small notch before QRS (possible filtered spike)
+S2069,uninterpretable,,Mac-Lab I/II/aVR heavy artifact; III regular ~87 bpm
+S2089,uninterpretable,,"regular ~64 bpm, no P waves seen; junctional vs paced unclear"
+S2122,ventricular-paced,,wide QRS negative inferior after each P; one different beat (fusion/PVC)
+S2237,ventricular-paced,,"AV-sequential: paired spikes on patch and small ticks in Mac-Lab, wide QRS"
+S2277,ventricular-paced,,"patch spike ~75 ms before each QRS, P before spike; some fusion beats near end"
+S2337,AF/flutter,,2 wide beats early (PVCs/aberrant)
+S2339,sinus,,
+S2358,other,complete heart block,wide regular QRS ~60 bpm with dissociated P waves ~90 bpm; one PVC
+S2366,ventricular-paced,,patch: P then spike ~125 ms then QRS; spikes not seen in Mac-Lab; some fusion beats
+S2479,sinus,,sinus tachycardia ~113; patch shows sharp deflection at P timing (possible atrial pacing)
+S2519,sinus,,
+S2614,uninterpretable,,"regular ~66 bpm, no P waves seen; one wide beat at end"
+S2705,sinus,,
+S2779,sinus,,
+S2806,uninterpretable,,all Mac-Lab leads flat; patch only
+S2859,uninterpretable,,low-amplitude Mac-Lab; RR slightly irregular ~115 bpm; possible AF
+S2868,sinus,,
+S3044,AF/flutter,,low-amplitude Mac-Lab
+S3098,sinus,,2 PVCs
+S3112,AF/flutter,,
+S3197,sinus,,sinus tachycardia ~111; patch shows tall narrow P (not spike)
+S3237,ventricular-paced,,"AV-sequential: paired patch spikes ~160 ms apart, wide QRS on patch; spike remnant in Mac-Lab II/III"
+S3263,sinus,,3 wide ectopic beats mid-strip
+S3283,uninterpretable,,Mac-Lab I/II noisy with early wide/artifact beats; III regular ~90 bpm; patch suggests P before QRS
+S3369,uninterpretable,,"regular ~66 bpm, no P seen, wide QS in V1; junctional vs paced (no spike seen)"
+S3371,uninterpretable,,"regular ~64 bpm, no P seen, wide QS in V1; junctional vs paced (no spike seen)"
+S3385,uninterpretable,,"regular ~65 bpm, no P seen, QS V1 ~140 ms with notch at onset; junctional vs paced (no spike seen)"
+S3450,sinus,,
+S3546,sinus,,sinus tachycardia ~100; one ectopic/artifact beat mid-strip
+S3572,sinus,,
+S3576,sinus,,one PVC; long pause after first beat
+S3609,sinus,,sinus tachycardia ~112
+S3612,sinus,,sinus tachycardia ~114
+S3694,ventricular-paced,,patch shows paired spikes ~200 ms apart (AV-sequential); no spikes in Mac-Lab; QRS negative inferior
+S3765,ventricular-paced,,large pacing spikes visible in patch and Mac-Lab I/II before each wide QRS
+S3802,AF/flutter,,3 PVCs
+S3819,AF/flutter,,one wide beat
+S4040,ventricular-paced,,large pacing spikes in patch and Mac-Lab before wide QRS; some wide non-paced/fusion beats
+S4099,sinus,,sinus tachycardia ~105; one ectopic/artifact beat
+S4185,ventricular-paced,,AV-sequential: paired patch spikes ~160 ms apart; spike remnant in Mac-Lab II/III
+S4339,ventricular-paced,,P then spike before each wide QRS (atrial-tracked); spikes also cross Mac-Lab leads
+S4401,ventricular-paced,,spike before each QRS on patch; 2 different (fusion/intrinsic) beats
+S4433,ventricular-paced,,"first ~8 beats wide paced-looking with small patch spikes, last ~4 s narrow intrinsic beats; patch noisy"
+S4464,uninterpretable,,"regular ~64 bpm, no P seen, wide QS in V1; junctional vs paced (no spike seen)"
+S4470,ventricular-paced,,wide LBBB-like QRS ~70 bpm; small patch spikes before QRS in latter half; none in Mac-Lab
+S4563,sinus,,sinus tachycardia ~100
+S4610,other,complete heart block,regular wide QRS ~60 bpm with P waves ~90 bpm marching through (V1/patch); one PVC; tiny patch ticks before 2 QRS (possible VVI pacing)
+S4645,ventricular-paced,,"pacing spikes in patch and crossing Mac-Lab leads before wide QRS; 2 fusion beats, 1 PVC"
+S4752,ventricular-paced,,AV-sequential: paired patch spikes ~160 ms apart; spike remnant in Mac-Lab II/III
+S4876,ventricular-paced,,wide QRS negative inferior after each P; no spikes seen in patch or Mac-Lab
+S4950,ventricular-paced,,"P then spike before each QRS on patch, spike crosses Mac-Lab I"
+S4986,sinus,,one long pause early (sinus pause vs blocked PAC)
+S5026,uninterpretable,,all Mac-Lab leads flat; patch only
+S5072,sinus,,
+S5081,sinus,,sinus tachycardia ~103; one PVC
+S5193,sinus,,
+S5330,sinus,,sinus tachycardia ~111
+S5510,ventricular-paced,,wide regular QRS ~74 bpm; thin patch spikes before some QRS; heavy Mac-Lab artifact at start and end
+S5607,ventricular-paced,,large pacing spikes in patch crossing Mac-Lab leads before wide QRS
+S5691,AF/flutter,,
+S5702,ventricular-paced,,pacing spikes before wide QRS in patch and Mac-Lab; 3 PVCs
+S5724,sinus,,
+S5733,sinus,,sinus tachycardia ~106
+S5776,ventricular-paced,,P then pacing spike before each wide QRS on patch; spikes cross Mac-Lab I/II
+S5901,sinus,,one PAC and one PVC with pause
+S6004,sinus,,
+S6009,AF/flutter,,3 PVCs/aberrant beats
+S6121,other,complete heart block,regular wide QRS ~60 bpm with P waves ~90 bpm marching through (V1); tiny patch ticks before some QRS (possible VVI pacing)
+S6180,sinus,,irregular RR with pauses (sinus arrhythmia vs non-conducted PACs)
+S6224,sinus,,
+S6391,ventricular-paced,,wide QRS negative inferior after each P; one different (fusion/PVC) beat; no spikes seen
+S6516,sinus,,
+S6595,sinus,,
+S6643,ventricular-paced,,large pacing spikes in patch crossing Mac-Lab leads before wide QRS
+S6679,sinus,,
+S6722,ventricular-paced,,"AV-sequential: paired patch spikes ~160 ms apart, spike remnant in Mac-Lab II/III; one PVC"
+S6817,ventricular-paced,,wide QRS negative inferior after each P; no spikes seen
+S6847,ventricular-paced,,patch shows paired spikes (AV-sequential); no spikes in Mac-Lab; QRS negative inferior
+S6886,sinus,,
+S6912,AF/flutter,,
+S6970,AF/flutter,,2 PVCs and artifact early
+S6992,ventricular-paced,,pacing spikes before wide QRS in patch crossing Mac-Lab I; 4 PVCs
+S7012,ventricular-paced,,"AV-sequential: two spikes per beat on patch, small ticks in Mac-Lab; Mac-Lab baseline artifact"
+S7170,ventricular-paced,,"large pacing spikes; first half mixed narrow beats and wide PVCs, second half regular paced wide QRS"
+S7230,ventricular-paced,,"intermittent pacing: patch spikes before 6 wide beats, 5 narrow intrinsic beats; patch noisy"
+S7387,sinus,,
+S7452,uninterpretable,,Mac-Lab I/II artifact; III/V1 regular ~90 bpm without visible P; patch suggests P before QRS
+S7459,uninterpretable,,mix of wide (possible paced) and narrow beats; patch very noisy; spikes uncertain
+S7484,sinus,,sinus tachycardia ~107; Mac-Lab II baseline wander
+S7538,other,complete heart block,regular wide QRS ~60 bpm with P waves marching through at faster rate (V1); one PVC
+S7602,sinus,,
+S7638,AF/flutter,,one PVC
+S7672,sinus,,sinus tachycardia ~109
+S7743,sinus,,
+S7780,sinus,,
+S7859,sinus,,sinus tachycardia ~105
+S7872,sinus,,2 PVCs
+S7896,sinus,,sinus tachycardia ~110
+S7971,other,complete heart block,regular wide QRS ~60 bpm with P waves marching through (V1); one PVC
+S7976,sinus,,sinus tachycardia ~102; V1 artifact early
+S8003,AF/flutter,,
+S8027,uninterpretable,,gross Mac-Lab artifact in first ~1.5 s and mid-strip; patch shows pacing spikes before some QRS
+S8067,ventricular-paced,,"AV-sequential: paired patch spikes ~160 ms apart, spike remnant in Mac-Lab II/III; 2 PVCs"
+S8142,AF/flutter,,one PVC
+S8191,sinus,,sinus tachycardia ~102
+S8339,sinus,,sinus tachycardia ~105; frequent artifact and 2 PVCs
+S8453,ventricular-paced,,AV-sequential: paired patch spikes ~160 ms apart; spike remnant in Mac-Lab II/III
+S8680,ventricular-paced,,"AV-sequential: two spikes per beat on patch, small ticks in Mac-Lab; wide QRS"
+S8702,ventricular-paced,,patch shows paired spikes (AV-sequential); no spikes in Mac-Lab; QRS negative inferior
+S8842,AF/flutter,,
+S8855,ventricular-paced,,P then pacing spike before each wide QRS on patch; spikes cross Mac-Lab I/II
+S8864,AF/flutter,,
+S8874,ventricular-paced,,"large pacing spikes; first half mixed narrow beats and wide PVCs, second half regular paced wide QRS"
+S9000,other,complete heart block,regular wide QRS ~60 bpm with P waves marching through at faster rate (V1/patch)
+S9035,AF/flutter,,low-amplitude narrow QRS ~85 bpm; 2 PVCs
+S9037,uninterpretable,,low-amplitude Mac-Lab; RR slightly irregular ~105 bpm; P waves not identifiable
+S9061,ventricular-paced,,P then pacing spike before each QRS on patch (atrial-tracked); spikes not visible in Mac-Lab; V1 baseline wander
+S9066,ventricular-paced,,wide QRS negative inferior after each P; no spikes seen
+S9082,ventricular-paced,,AV-sequential spikes on patch; Mac-Lab heavy baseline artifact; 1-2 ectopic beats
+S9116,AF/flutter,,2 PVCs; patch noisy
+S9130,sinus,,
+S9182,ventricular-paced,,patch shows paired spikes (AV-sequential); no spikes in Mac-Lab; QRS negative inferior
+S9234,ventricular-paced,,intermittent: wide beats with patch spikes alternate with narrow intrinsic run mid-strip; patch noisy
+S9270,AF/flutter,,
+S9609,AF/flutter,,patch fibrillatory baseline
+S9878,ventricular-paced,,patch shows paired spikes (AV-sequential); no spikes in Mac-Lab; QRS negative inferior
+S9886,uninterpretable,,Mac-Lab I/II noise; regular ~80 bpm in III/V1 without clear P; patch noisy
+S9891,ventricular-paced,,"AV-sequential: two spikes per beat on patch, small ticks in Mac-Lab; wide QRS"
+S9924,sinus,,
+S9945,uninterpretable,,Mac-Lab noisy with baseline artifact; one PVC; patch suggests P before QRS ~85 bpm

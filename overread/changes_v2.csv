@@ -1,0 +1,71 @@
+strip_id,old_label,new_label,confidence,reason
+S1212,uninterpretable,AF/flutter,low,"v2 rule 5; patch only, P could be hidden in noise"
+S1252,uninterpretable,sinus,low,v2 rule 5; patch P waves small in noise
+S1464,uninterpretable,uninterpretable,low,still no row allows a rhythm judgement
+S1680,uninterpretable,uninterpretable,low,"v2 rule 6: intrinsic majority, but intrinsic rhythm unclear"
+S1915,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S1931,uninterpretable,ventricular-paced,low,v2 rule 6; spikes partly lost in noise
+S2067,ventricular-paced,sinus,low,v2 rule 2; small notch before QRS could be a filtered spike
+S2069,uninterpretable,sinus,low,v2 rule 5; patch P waves small
+S2089,uninterpretable,other: junctional,high,v2 rule 4
+S2122,ventricular-paced,sinus,high,v2 rule 2
+S2277,ventricular-paced,ventricular-paced,high,v2 rule 1: patch spikes count
+S2358,other: complete heart block,ventricular-paced,low,v2 rule 3: any spike -> paced; ticks are small and near noise level
+S2366,ventricular-paced,ventricular-paced,high,v2 rule 1: patch spikes count
+S2479,sinus,ventricular-paced,low,v2 rule 1 maps any spike to ventricular-paced; first spike may be atrial
+S2614,uninterpretable,other: junctional,high,v2 rule 4
+S2806,uninterpretable,AF/flutter,low,v2 rule 5; patch only
+S2859,uninterpretable,AF/flutter,low,no row allows a confident P judgement but irregularity is visible
+S3044,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S3112,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S3283,uninterpretable,sinus,low,v2 rule 5; patch noisy
+S3369,uninterpretable,other: junctional,low,v2 rule 4; patch noise could hide spikes
+S3371,uninterpretable,other: junctional,high,v2 rule 4
+S3385,uninterpretable,other: junctional,low,v2 rule 4; patch noise could hide spikes
+S3694,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S3802,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S3819,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S4433,ventricular-paced,ventricular-paced,low,v2 rule 6; spikes small
+S4464,uninterpretable,other: junctional,high,v2 rule 4
+S4470,ventricular-paced,ventricular-paced,high,v2 rule 1: patch spikes before QRS
+S4610,other: complete heart block,ventricular-paced,low,v2 rule 3: any spike -> paced; ticks small
+S4876,ventricular-paced,sinus,high,v2 rule 2
+S4986,sinus,sinus,low,v2 does not change this case; v1 reading kept
+S5026,uninterpretable,AF/flutter,low,v2 rule 5; patch only
+S5510,ventricular-paced,ventricular-paced,low,v2 rule 1; spikes on only some beats
+S5691,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S6121,other: complete heart block,ventricular-paced,low,v2 rule 3: any spike -> paced; ticks small
+S6180,sinus,sinus,low,v2 does not change this case; v1 reading kept
+S6391,ventricular-paced,sinus,high,v2 rule 2
+S6817,ventricular-paced,sinus,high,v2 rule 2
+S6847,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S6912,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S6970,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S7170,ventricular-paced,ventricular-paced,high,v2 rule 6
+S7230,ventricular-paced,ventricular-paced,low,v2 rule 6; near-even split
+S7452,uninterpretable,sinus,low,v2 rule 5; patch noisy
+S7459,uninterpretable,ventricular-paced,low,v2 rule 6
+S7538,other: complete heart block,other: complete heart block,low,"v2 rule 3, no spike; patch noisy"
+S7638,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S7971,other: complete heart block,other: complete heart block,low,"v2 rule 3, no spike; patch noisy"
+S8003,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S8027,uninterpretable,ventricular-paced,high,v2 rule 5 read from patch; rule 1 spikes
+S8142,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S8339,sinus,sinus,low,v2 does not change this case; v1 reading kept
+S8702,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S8842,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S8864,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S8874,ventricular-paced,ventricular-paced,high,v2 rule 6
+S9000,other: complete heart block,ventricular-paced,low,v2 rule 3: any spike -> paced; ticks small
+S9035,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S9037,uninterpretable,AF/flutter,low,patch readable; irregularity modest
+S9066,ventricular-paced,sinus,high,v2 rule 2
+S9082,ventricular-paced,ventricular-paced,high,v2 rule 1 + rule 5
+S9116,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S9182,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S9234,ventricular-paced,ventricular-paced,low,v2 rule 6; spikes on few beats
+S9270,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S9609,AF/flutter,AF/flutter,low,v2 does not change this case; v1 reading kept
+S9878,ventricular-paced,ventricular-paced,high,v2 rule 1: spikes on patch row count
+S9886,uninterpretable,sinus,low,v2 rule 5; patch noisy
+S9945,uninterpretable,sinus,high,v2 rule 5

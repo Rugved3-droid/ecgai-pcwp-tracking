@@ -137,3 +137,35 @@ Decided by Rugved Parmar.
 **Note (2026-12-05):** the line "Use `uninterpretable` only when no row allows a rhythm judgement." in `README_v2.md` (under "Conventions kept from version 1") was added by the AI assistant (Claude Code), not specified by Rugved Parmar, and was approved by Rugved Parmar after the fact. `README_v2.md` is unchanged: sha256 `24034c5007805ecb6d6b957506f2e49e2ac029f9e37e8d5e46f406ae533f66cc`, as recorded above.
 
 **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
+
+## 9. 2026-12-05: AI v2 labels accepted without strip-by-strip clinician review; new sensitivity set S10 (change; before the key was opened)
+
+Decided by Rugved Parmar. Recorded and committed before the key was opened.
+- **What:** Rugved Parmar accepted reader 1's AI labels under the version-2 conventions (`labels_reader1_v2.csv`) as they stand, without reviewing strips one by one. So the human review promised in deviation 7 ("Rugved reviews every AI label and records overrides") **was not done**, and the proposal there to use clinician-reviewed labels does not apply.
+- **Final reader-1 labels:** `overread/labels_reader1_v2.csv`.
+- **Also kept:**
+  - `labels_reader1.csv`: AI labels under version 1;
+  - `reader1_confidence.csv`: version-1 confidence per strip;
+  - `changes_v2.csv`: the 70 strips the AI re-read under version 2, with old label, new label, version-2 confidence and reason. The rhythm label changed in 31 of them.
+  - Copied unchanged from `D:\overread_reader1\`. Files in that folder that were not copied: `review_sheet.csv` and `scratch/`.
+- **Checks before the key was opened:**
+  - All 144 strips are labelled.
+  - Every label is one of the 6 options.
+  - Every `other_text` is on the fixed list (version 2: junctional 6, complete heart block 2), so no recoding was needed.
+  - `changes_v2.csv` agrees with the difference between the two label files.
+
+| File | sha256 |
+|---|---|
+| `labels_reader1_v2.csv` | `8a4b22f0afb4a7ded312065372f30600727aea444174787b9546069b63ed4fdc` |
+| `labels_reader1.csv` | `3fcf731cc75a0a7ce3cefce91f4f1894fd1296eeeed5e3c48c10181813891c3f` |
+| `reader1_confidence.csv` | `86f28aba233e988dd3176d52f9239b250bb689ed9d70a31ec2d2ebf6e14b3601` |
+| `changes_v2.csv` | `ba3c072a57e7176744e5b4cd21b23f71560c4bfd07ef22681cba85d8456fb1f4` |
+
+- **Safeguard, new sensitivity set S10, low-confidence strips:**
+  - S10 excludes any pair with at least one low-confidence strip at either state, in addition to the primary exclusions.
+  - **A strip's confidence:** its version-2 confidence (`changes_v2.csv`) if it was re-read under version 2, otherwise its version-1 confidence (`reader1_confidence.csv`). This definition was fixed here, before the key was opened.
+  - **Counts:** version 1 has 67 of 144 strips low. Of the 70 re-read strips, 47 are low under version 2.
+  - S10 is reported like S1–S9.
+- **Reader 2** (Md Fahim, 5 pairs, 30 strips) is unchanged. That comparison is now between the unreviewed AI labels and a human reader.
+- **Disclosure in the methods:** rhythm labels came from an AI model and were accepted by the clinician without strip-by-strip review. Reader-2 agreement, S9 and S10 are the checks.
+- **Outcome-linked model output seen:** none. No model has been run on SCG-RHC.

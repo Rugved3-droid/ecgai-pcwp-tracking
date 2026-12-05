@@ -1,0 +1,145 @@
+strip_id,confidence,note
+S1094,high,"regular narrow QRS ~84 bpm, P before each QRS in II/III"
+S1168,high,"regular narrow QRS ~63 bpm, P before each QRS"
+S1212,high,"all Mac-Lab leads flat, cannot judge from cath leads"
+S1252,low,regular ~90 bpm in III but no clear P in Mac-Lab leads; large artifact
+S1407,high,"regular narrow QRS ~80 bpm, clear P before each QRS; one PVC"
+S1464,low,"low amplitude, P waves unclear, RR slightly irregular"
+S1680,low,"mixed wide (possible paced) and narrow beats, P unclear"
+S1699,high,"regular narrow QRS ~52 bpm, clear P before each QRS"
+S1802,high,"regular narrow QRS ~81 bpm, P before each QRS"
+S1891,high,"regular narrow QRS ~66 bpm, P before each QRS"
+S1915,low,possible AV-sequential pacing spikes on patch only; Mac-Lab QRS negative inferior
+S1931,low,"wide vs narrow mix, paced vs idioventricular unclear"
+S1968,high,"regular ~105 bpm, small P before each QRS in I/III"
+S2067,low,"wide QRS with P before each, possible atrial-tracked V pacing; spikes not clearly seen"
+S2069,low,no clear P in Mac-Lab leads; patch suggests P before QRS
+S2089,low,"regular, no visible P, QS in V1 borderline wide"
+S2122,low,"wide QRS with P before each, possible atrial-tracked V pacing; spikes not clearly seen"
+S2237,high,two small spikes per beat (~280 ms apart) then wide QRS
+S2277,low,"large patch spikes before QRS, QRS only borderline wide; possible fusion"
+S2337,high,"irregularly irregular narrow QRS, no consistent P waves"
+S2339,high,"regular narrow QRS ~71 bpm, clear P before each QRS"
+S2358,low,"P waves (V1/patch) march through at faster rate, varying PR; paced vs escape unclear"
+S2366,low,atrial-sensed V pacing on patch; Mac-Lab QRS wide-ish multiphasic
+S2479,low,"P before each QRS in II, no spikes in Mac-Lab; patch suggests possible atrial spike"
+S2519,high,"regular narrow QRS ~75 bpm, P before each QRS"
+S2614,low,"regular, no visible P, QS in V1 borderline wide"
+S2705,high,"regular narrow QRS ~64 bpm, P before each QRS"
+S2779,high,"regular narrow QRS ~58 bpm, P before each QRS"
+S2806,high,"all Mac-Lab leads flat, cannot judge from cath leads"
+S2859,low,"low amplitude, P waves not identifiable, RR mildly irregular"
+S2868,high,"regular narrow QRS ~60 bpm, P before each QRS"
+S3044,low,"irregularly irregular RR, no clear P waves, but low amplitude"
+S3098,high,"regular narrow QRS ~80 bpm, small P before each QRS; 2 PVCs"
+S3112,low,"irregular narrow QRS ~70 bpm, no consistent P waves; low-amplitude atrial activity"
+S3197,high,"regular ~111 bpm, P before each QRS in II"
+S3237,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S3263,high,"regular narrow QRS ~95 bpm, P before each QRS; ventricular ectopy"
+S3283,low,no clear P in Mac-Lab leads; artifact and ectopy early in strip
+S3369,low,"regular, no visible P, wide QS V1, small notch at QRS onset"
+S3371,low,"regular, no visible P, wide QS V1, small notch at QRS onset"
+S3385,low,"regular, no visible P, wide QS V1, small notch at QRS onset"
+S3450,high,"regular narrow QRS ~87 bpm, P before each QRS"
+S3546,high,"regular ~100 bpm, P before each QRS in II"
+S3572,high,"regular narrow QRS ~68 bpm, clear P before each QRS"
+S3576,high,narrow QRS ~70 bpm with P before each; one pause and one PVC
+S3609,high,"regular ~112 bpm, P before each QRS in II"
+S3612,high,"regular ~114 bpm, P before each QRS in II"
+S3694,low,AV-sequential spikes on patch only; Mac-Lab morphology consistent with RV pacing
+S3765,high,"pacing spike before every wide QRS, ~80 bpm"
+S3802,low,irregular narrow QRS with no clear P waves; frequent PVCs make regularity hard to judge
+S3819,low,"irregular narrow QRS ~75 bpm, no consistent P waves"
+S4040,high,pacing spike before most wide QRS complexes
+S4099,high,"regular ~105 bpm, small P before each QRS in II"
+S4185,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S4339,high,"pacing spike before every wide QRS, ~82 bpm"
+S4401,high,"pacing spike at onset of each wide QRS, ~91 bpm"
+S4433,low,mixed paced then intrinsic rhythm within strip; spikes small
+S4464,low,"regular, no visible P, wide QS V1"
+S4470,low,wide QRS with possible pacing spikes on patch only
+S4563,high,"regular ~100 bpm, P before each QRS"
+S4610,low,AV dissociation with wide regular escape; paced vs escape unclear
+S4645,high,"pacing spike before most wide QRS, ~76 bpm"
+S4752,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S4876,low,wide QRS with P before each; atrial-tracked pacing vs sinus with wide QRS
+S4950,high,"pacing spike before every QRS, ~95 bpm"
+S4986,low,"narrow QRS ~70 bpm, small P before QRS; low amplitude; one pause"
+S5026,high,"all Mac-Lab leads flat, cannot judge from cath leads"
+S5072,high,"regular narrow QRS ~72 bpm, P before each QRS"
+S5081,high,"regular ~103 bpm, P before each QRS; one PVC"
+S5193,high,"regular narrow QRS ~62 bpm, P before each QRS"
+S5330,high,"regular ~111 bpm, P before each QRS in II"
+S5510,low,wide QRS with intermittent spike-like deflections on patch; artifact
+S5607,high,"pacing spike before wide QRS, ~89 bpm"
+S5691,low,"irregular narrow QRS ~60-75 bpm, no consistent P waves"
+S5702,high,"pacing spike before most wide QRS, ~75 bpm"
+S5724,high,"regular narrow QRS ~80 bpm, P before each QRS; patch noisy mid-strip"
+S5733,high,"regular ~106 bpm, small P before each QRS in II"
+S5776,high,"pacing spike before every wide QRS, ~82 bpm"
+S5901,high,"narrow QRS ~75 bpm, small P before each QRS; ectopy"
+S6004,high,"regular narrow QRS ~72 bpm, P before each QRS"
+S6009,high,"irregularly irregular narrow QRS, no P waves, fibrillatory baseline on patch"
+S6121,low,AV dissociation with wide regular escape; paced vs escape unclear
+S6180,low,"P before each QRS on patch and II, but RR irregular"
+S6224,high,"regular narrow QRS ~80 bpm, P before each QRS; patch noisy"
+S6391,low,wide QRS with P before each; atrial-tracked pacing vs sinus with wide QRS
+S6516,high,"regular narrow QRS ~72 bpm, P before each QRS"
+S6595,high,"regular narrow QRS ~61 bpm, P before each QRS"
+S6643,high,"pacing spike before wide QRS, ~87 bpm"
+S6679,high,"regular narrow QRS ~75 bpm, P before each QRS"
+S6722,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S6817,low,wide QRS with P before each; atrial-tracked pacing vs sinus with wide QRS
+S6847,low,"AV-sequential spikes on patch only, ~60 bpm"
+S6886,high,"regular narrow QRS ~81 bpm, P before each QRS"
+S6912,low,"irregular narrow QRS ~70 bpm, no visible P waves, flat baseline"
+S6970,low,"mildly irregular narrow QRS, no P waves, small baseline undulations"
+S6992,high,pacing spike before most wide QRS
+S7012,high,"paired pacing spikes then wide QRS, ~72 bpm"
+S7170,low,pacing spikes with mixed intrinsic/ectopic beats early in strip
+S7230,low,mix of paced wide and intrinsic narrow beats; underlying atrial rhythm unclear
+S7387,high,"regular narrow QRS ~61 bpm, P before each QRS"
+S7452,low,no clear P in Mac-Lab leads; artifact
+S7459,low,"wide vs narrow mix, spikes not clearly separable from noise"
+S7484,high,"regular ~107 bpm, P before each QRS in V1/patch"
+S7538,low,AV dissociation with wide regular escape; no spikes seen
+S7602,high,"regular narrow QRS ~64 bpm, P before each QRS"
+S7638,low,"irregular narrow QRS ~70 bpm, no consistent P waves"
+S7672,high,"regular ~109 bpm, P before each QRS in II"
+S7743,high,"regular narrow QRS ~84 bpm, P before each QRS"
+S7780,high,"regular narrow QRS ~62 bpm, P before each QRS"
+S7859,high,"regular ~105 bpm, P before each QRS on patch/V1"
+S7872,high,"regular narrow QRS ~75 bpm, small P before each QRS; ectopy"
+S7896,high,"regular ~110 bpm, P before each QRS on patch/V1"
+S7971,low,AV dissociation with wide regular escape; no spikes seen
+S7976,high,"regular ~102 bpm, P before each QRS in II/I"
+S8003,low,"irregular narrow QRS ~65 bpm, no consistent P waves"
+S8027,low,heavy artifact; possible paced beats but mixed
+S8067,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S8142,low,"irregular narrow QRS ~70 bpm, no consistent P waves"
+S8191,high,"regular ~102 bpm, P before each QRS on patch/V1"
+S8339,low,"mostly regular with P-like waves in II, but artifact and ectopy"
+S8453,high,"paired pacing spikes then wide QRS, ~70 bpm"
+S8680,high,"paired pacing spikes then wide QRS, ~72 bpm"
+S8702,low,"AV-sequential spikes on patch only, ~55 bpm"
+S8842,low,"irregular narrow QRS ~65 bpm, no consistent P waves"
+S8855,high,"pacing spike before every wide QRS, ~77 bpm"
+S8864,low,"irregular narrow QRS ~65 bpm, no consistent P waves"
+S8874,low,pacing spikes with mixed intrinsic/ectopic beats early in strip
+S9000,low,AV dissociation with wide regular escape; no spikes seen
+S9035,low,"irregular low-amplitude narrow QRS, no clear P waves"
+S9037,low,"low amplitude, P waves not identifiable, RR mildly irregular"
+S9061,high,"pacing spike before every QRS on patch, ~95 bpm"
+S9066,low,wide QRS with P before each; atrial-tracked pacing vs sinus with wide QRS
+S9082,low,paired spikes then wide QRS on patch; Mac-Lab noisy
+S9116,low,"irregular narrow QRS ~75 bpm, no consistent P waves"
+S9130,high,"regular narrow QRS ~78 bpm, clear P before each QRS"
+S9182,low,"AV-sequential spikes on patch only, ~55 bpm"
+S9234,low,mix of paced-looking wide and intrinsic narrow beats; spikes uncertain in noise
+S9270,low,"irregular narrow QRS ~80 bpm, no consistent P waves"
+S9609,low,"irregular narrow QRS ~90 bpm, no consistent P waves"
+S9878,low,"AV-sequential spikes on patch only, ~55 bpm"
+S9886,low,no clear P in Mac-Lab leads; artifact
+S9891,high,"paired pacing spikes then wide QRS, ~71 bpm"
+S9924,high,"regular narrow QRS ~72 bpm, clear P before each QRS"
+S9945,low,no clear P in Mac-Lab leads; artifact
