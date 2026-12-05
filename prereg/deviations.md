@@ -100,3 +100,38 @@ Decided by Rugved Parmar. No strip had been labelled (`overread/labels_reader1.c
 - **How isolated the AI reader is:** it works in a separate folder and is told to use only those files. Whether it can read other folders on the same computer depends on that session's permission settings; this is a procedural safeguard, not a technical one unless those settings deny it.
 - **Disclosure:** stated in the methods as a limitation: rhythm labels were produced by an AI model with clinician review, not by an independent clinician reader.
 - **Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
+
+## 8. 2026-12-05: revised labelling conventions (version 2), set after seeing blinded AI labels (change; before any labels are committed or the key is opened)
+
+Decided by Rugved Parmar.
+- **What was seen first:** reader 1's AI labels (deviation 7), blind. Rugved Parmar had no access to the key, the state or any pressure. No label has been committed and the key has not been opened.
+- **Why disclose this:** the conventions are therefore not independent of the labels: they were revised after seeing how the AI labelled the blinded strips. They were not revised in light of record identity, state or outcome.
+
+**Revised conventions** (they apply to the final reviewed labels; where version 1 differs, version 2 wins):
+1. **Pacing spikes:** visible on ANY row, including the patch → ventricular-paced. Reason: the cath-lab ECG sampling rate may not resolve pacing spikes, or the cath-lab system may filter them out.
+2. **Wide QRS with P waves:** a P wave before every QRS and no spike on any row → sinus, with the BBB pattern noted in the comment.
+3. **Regular wide rhythm with AV dissociation:** no spike → other: complete heart block. Any spike → ventricular-paced.
+4. **No P waves:** regular, no spike → other: junctional.
+5. **Cath-lab leads flat or artefactual:** read from the patch.
+6. **Mixed paced and intrinsic beats in one strip:** ventricular-paced if paced beats are the majority; otherwise the intrinsic rhythm. The mix is noted in the comment.
+
+**Sampling rates** (from Phase 0/0b, `results/phase0b_raw.txt`, `reports/phase0b.md` §4):
+
+| Source | Raw rate | Notes |
+|---|---|---|
+| Mac-Lab ECG and pressure, raw export | **240 Hz** | 22 of the 24 pairs have 240 rows per second of recording. Two records have 235 and 186 rows per second, consistent with export gaps; not investigated. |
+| Patch ECG, raw | **1,024 Hz nominal** | All 24 pairs. The time steps alternate with 819 Hz. |
+| Processed records shown on the strips | **500 Hz** | Both sources are resampled to 500 Hz. |
+
+- At 240 Hz the samples are 4.2 ms apart, so a pacing spike of about 0.5–1 ms can be missed or flattened.
+- The Mac-Lab's internal acquisition rate and any pacing filter applied before export are not documented in the dataset files we have.
+
+**Points to settle before the key is joined:**
+- **No route to atrial-paced.** Rule 1 as written sends any visible spike to ventricular-paced, which leaves no route to "atrial-paced" (a spike followed by a P wave and an intrinsic QRS). Whether atrial-only pacing should stay "atrial-paced" needs Rugved Parmar's confirmation.
+- **Rule 6 against rule 1:** a strip with spikes where intrinsic beats are the majority would be ventricular-paced under rule 1 but intrinsic under rule 6. Proposed: rule 6, the more specific rule, takes precedence.
+- **Labels made under version 1:** the existing AI labels were made under version 1. The final labels are Rugved Parmar's review under version 2, with the AI labels kept unchanged for the AI–human comparison.
+- **Reader 2** (Md Fahim) should label under version 2, so that agreement is measured under the same rules.
+
+**Instructions file:** the version-2 conventions are copied into `D:\overread_reader1\README_v2.md` (sha256 `24034c5007805ecb6d6b957506f2e49e2ac029f9e37e8d5e46f406ae533f66cc`).
+
+**Outcome-linked model output seen:** none. No clean-window check, polarity rule or model has been run on SCG-RHC.
