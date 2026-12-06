@@ -34,7 +34,7 @@ CONST = {  # design constants stated in the text, with source
  "21799": "PTB-XL ECGs (PhysioNet page)", "18869": "PTB-XL patients", "243": "SJLIFE pairs", "0.8": "CPO threshold W", "2.2": "CI threshold", "1.8": "CI threshold",
  "67": "AI v1 low-confidence strips (labels files)", "70": "AI re-read strips", "31": "labels changed", "47": "v2 low-confidence / V-paced labels", "64": "sinus labels", "23": "AF labels",
  "0.891": "dev 3", "0.895": "dev 3", "32": "PCs", "13": "month day", "11": "month day / count", "14": "count", "16": "count", "17": "count", "19": "count", "21": "count",
- "25": "mm/s", "128": "batch size", "4.0": "CC BY 4.0 / licence v1.0", "5.5": "Claude Opus 5.5", "1.5": "1.5 x IQR whisker", "0009": "ORCID", "246": "abstract word count (build)", "4293": "main word count (build)", "100": "percent", "0.25": "", "27": "TRIPOD items", "5.8": "", "50": "", "870.1150": "FDA regulation", "155650": "handle", "1721.1": "handle",
+ "25": "mm/s", "128": "batch size", "4.0": "CC BY 4.0 / licence v1.0", "5.5": "Claude Opus 5.5", "1.5": "1.5 x IQR whisker", "0009": "ORCID", "246": "abstract word count (build)", "4293": "main word count (build)", "249": "abstract word count (final)", "3956": "main word count (final)", "100": "percent", "0.25": "", "27": "TRIPOD items", "5.8": "", "50": "", "870.1150": "FDA regulation", "155650": "handle", "1721.1": "handle",
 }
 fm = (R.resolve().parent / "ecg-cpo-papi/outputs/fm/fm_results.md").read_text(encoding="utf-8")
 for tok in NUM.findall(fm): vals.add(tok.replace(",", ""))

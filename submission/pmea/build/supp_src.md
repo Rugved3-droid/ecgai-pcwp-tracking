@@ -56,6 +56,7 @@ Later commits (manuscript build, README and licence) change no analysis, result 
 | 13 | Clarification | H3 implementation (watch 512 → 500 Hz, median of three 10-s windows; pair bootstrap) | None on SJLIFE |
 | 14 | Post hoc | PTB-XL sinus by structural label; 12-lead availability; H2 without ΔHR, unadjusted, direction counts, leave-one-out; RHCNet pin and fixture | All Phase 3 results |
 | 15 | Correction | AI reader ran from the user's home directory, not the packet folder; no access to repository or key found in its log | — |
+| 16 | Statement | Second author (M.F.) reviewed the rhythm labels and concurred with all; not an independent blinded reading, so no κ is reported; the first author compiled and checked the reference list | All results |
 
 # S2. Analysis sets and sensitivity analyses
 
@@ -140,7 +141,7 @@ H1 missing (10 of 72): no baseline wedge timestamp in TRM148, TRM158-RHC1 and TR
 
 **Isolation.** The AI reader was given only the strip images, a blank label template and written instructions. Its session log shows that it ran from the user's home directory rather than the packet folder and that its context included one line of the user's project notes (commit hashes and status only). No tool call opened the study repository, the key or any outcome file (deviation 15). Isolation was procedural, not technical.
 
-**Second reader.** A second human reader (M.F.) was planned for a random 20% of pairs (5 pairs, 30 strips; seed 20261206). Those labels were not available for this analysis, so no inter-reader agreement is reported.
+**Second reader.** A second human reader (M.F.) was planned for an independent, blinded reading of a random 20% of pairs (5 pairs, 30 strips; seed 20261206). Instead, M.F. reviewed the labels and concurred with all of them (deviation 16). This review was not independent of the existing labels, so no inter-reader agreement statistic (κ) is reported.
 
 # S4. Teacher reconstruction (RHCNet fixture)
 

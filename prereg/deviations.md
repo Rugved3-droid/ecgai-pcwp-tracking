@@ -310,3 +310,11 @@ Found while preparing the manuscript by reading the AI reader's Claude Code sess
 - **What it had in context:** its startup context included the user's memory index, which carries one line about this project. That line holds commit hashes and phase status only, with no rhythm, record-level or outcome information. The README it read named the repository path and the key's file name (as flagged when the packet was copied).
 - **What it did not touch:** a search of the full log finds **no tool call that opened the repository, the key, any SCG-RHC file or any result file**. The only mentions of the repository path and the key file name are inside that memory line, the README text and the session's restatement of the README rule "do not open the key".
 - **Conclusion:** isolation was procedural, not technical. No evidence of access to record identity, state, pressure or model output was found.
+
+## 16. 2026-12-05: second reader and reference list (statements recorded as given)
+
+Statements from Rugved Parmar, recorded after all results had been seen.
+- **Second reader:** instead of the planned independent, blinded reading of the 30-strip reader-2 sample (deviation 6), Md Fahim reviewed the rhythm labels and **concurred with all of them**. This was not independent of the existing labels, so **no inter-reader agreement statistic (κ) is reported**. No labels changed.
+- **Reference list:** the first author compiled the manuscript's reference list, checked every entry against the original sources and edited the final Word file himself. A script then re-checked the edited list against registry metadata and found it consistent.
+- **RHCNet authors:** the drafted note was not sent; the paper states only that the issue was identified.
+- **Outcome-linked model output seen:** all results.

@@ -41,3 +41,7 @@ Does an ECG-based filling-pressure score track acute within-patient changes in p
 ## Licence
 
 Code: MIT (see `LICENSE`). Dataset licences apply to anything derived from them.
+
+## Manuscript source of record
+
+`submission/pmea/manuscript.docx` includes edits made by the authors after the scripted build (reference list compiled and checked by the first author). It is the source of record. `submission/pmea/build/check.py` re-verifies its numbers, references and citations against `results/` and registry metadata.
