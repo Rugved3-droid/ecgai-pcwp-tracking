@@ -248,3 +248,33 @@ Requested by Rugved Parmar after seeing all Phase 3 results (`63d9341`). They ar
    - So n = 65 with W not applied to these three records is reported as a **post hoc sensitivity**. Its values are the "W not applied" rows of the prespecified run (only these three records fail W in H1).
 
 **Outcome-linked model output seen:** all Phase 3 results had been seen.
+
+## 12. 2026-12-05: physician review of all 144 AI rhythm labels (statement recorded as given)
+
+Statement from Rugved Parmar, recorded verbatim: "Rugved Parmar (physician) reviewed all 144 AI rhythm labels (labels_reader1_v2.csv) with the strip images, with the AI labels visible and blinded to record, state, pressure and model output, and concurred with all 144; no labels were changed."
+- **Not independent:** the review was **not independent** of the AI labels, which were visible during it.
+- **Timing:** this statement was recorded after the key had been joined (`2ac4a37`) and after the Phase 3 results (`63d9341`). Deviation 9 recorded that at the time the labels were committed (`a5bf4d9`) they had been accepted without strip-by-strip review.
+- **No analysis changes:** no labels were changed (`labels_reader1_v2.csv` sha256 unchanged: `8a4b22f0…4fdc`), so no analysis is affected.
+
+## 13. 2026-12-05: Phase 4 (H3, SJLIFE) implementation details fixed before any model run on SJLIFE (clarification)
+
+Recorded and committed before any model was run on SJLIFE.
+1. **Pairs:** all 243 pairs that load. Pairing is by file number (Phase 0 §4). There is one pair per participant (243 unique `sudoID`), so the "patient bootstrap" resamples pairs: 2,000 resamples, seed 20261205.
+2. **Teacher:**
+   - restored RHCNet (`src/teacher.py`, head_relu=True) on the clinical 12-lead `clinical_ecg_N.npy`, shape (1, 12, 5000);
+   - lead order I, II, III, aVR, aVL, aVF, V1–V6. The limb-lead order was verified by the Einthoven and Goldberger identities (residual 0 in 40 of 40 checked); the precordial order is assumed;
+   - bp variant (deviation 1);
+   - logit for PCWP > 15.
+3. **Student on clinical lead I:** row 0, 5,000 samples at 500 Hz → `prep()` (0.5–40 Hz, 250 Hz, z-score) → `models/student_base.pt`.
+4. **Student on the watch:**
+   - the 30-s Apple Watch strip (15,360 samples at 512 Hz) → `resample_poly(x, 125, 128)` to 500 Hz (15,000 samples; deviation 1) → three non-overlapping 10-s windows → student;
+   - the watch value is the **median of the three window logits** (the same median-of-windows rule as plan §2.1);
+   - no polarity correction: the plan's polarity rule is for the patch only. About 4% of watch–clinical beat correlations are negative (Phase 0 §4); this is reported.
+5. **No exclusions on ECG quality or output** (plan §1.4).
+6. **Metrics** for student-clinical-I vs teacher, student-watch vs teacher, and student-watch vs student-clinical-I:
+   - ICC(3,1), Spearman, Bland–Altman on logits, κ at P > 0.46 (the functions of `src/phase2_eval.py`);
+   - bootstrap CIs;
+   - set against the Phase 1 noise floor (bp, all gaps: ICC 0.755, κ 0.608).
+7. **Range restriction:** teacher logit range, IQR and the number above the threshold. The watch–clinical time gap is reported.
+
+**Outcome-linked model output seen on SJLIFE:** none.
