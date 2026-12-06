@@ -301,3 +301,12 @@ Requested by Rugved Parmar as additions to the post hoc set of item 11, after al
 - **Item 4 of the earlier request (a new human re-read packet) was cancelled** by Rugved Parmar and not built.
 
 **Outcome-linked model output seen:** all Phase 3 results.
+
+## 15. 2026-12-05: correction to deviation 7, how isolated reader 1 actually was (from the reader session's log)
+
+Found while preparing the manuscript by reading the AI reader's Claude Code session log (session `04ced042`, 22:03–23:48 UTC on 2026-12-05).
+- **Model:** `claude-opus-5-5` (Claude Opus 5.5, Anthropic), image input.
+- **Working directory:** the session ran with working directory `C:\Users\Deven`, **not** inside `D:\overread_reader1\` as deviation 7 described. It read and wrote the packet in `D:\overread_reader1\` by absolute path.
+- **What it had in context:** its startup context included the user's memory index, which carries one line about this project. That line holds commit hashes and phase status only, with no rhythm, record-level or outcome information. The README it read named the repository path and the key's file name (as flagged when the packet was copied).
+- **What it did not touch:** a search of the full log finds **no tool call that opened the repository, the key, any SCG-RHC file or any result file**. The only mentions of the repository path and the key file name are inside that memory line, the README text and the session's restatement of the README rule "do not open the key".
+- **Conclusion:** isolation was procedural, not technical. No evidence of access to record identity, state, pressure or model output was found.
