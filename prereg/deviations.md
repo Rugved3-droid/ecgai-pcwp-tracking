@@ -230,3 +230,21 @@ Decided by Rugved Parmar after the step-7 n were seen (`2ac4a37`). Recorded and 
     - Each set's state values come from that set's own clean windows.
 
 **Outcome-linked model output seen:** none.
+
+## 11. 2026-12-05: POST HOC analyses after GATE 3 (not prespecified; reported separately)
+
+Requested by Rugved Parmar after seeing all Phase 3 results (`63d9341`). They are **post hoc**, are reported in `reports/phase3_posthoc.md` separately from the prespecified results, and change none of the prespecified conclusions. Script: `src/posthoc_gate3.py`; output: `results/posthoc_gate3.txt`.
+
+1. **PH1, H1 with Mac-Lab lead I at baseline, against HR + age + sex:** identical to the prespecified H1 lead-I sensitivity (same n of 49, same methods). The values are read from `results/phase3_h1.csv`; nothing was re-run.
+2. **PH2, student baseline logits by rhythm class:** SCG-RHC 24 pairs at baseline (patch and Mac-Lab lead I) against PTB-XL folds 9–10.
+   - **PTB-XL classes**, from `scp_codes` in this order of precedence: paced = PACE; AF = AFIB or AFLT; sinus = SR; other = none of these.
+   - **Purpose:** to tell domain shift apart from case mix.
+3. **PH3, the H2 primary CI in interpretable units:** the Δlogit for a 10 mmHg PCWP fall at each CI bound, divided by:
+   - the SCG-RHC between-patient SD of baseline logits;
+   - the SD of the student's logits on PTB-XL NORM-reference ECGs (teacher SD also shown).
+4. **PH4, H1 wrap rule:**
+   - n = 62 stays primary.
+   - TRM137 and TRM260 were checked and fail only W, through a steady DC offset under an intact ECG, like TRM267: all samples are > 200 mV (TRM137 about +225, TRM260 about +378), all far below the int32 limit, and all 12 windows of each pass the flat, HR and correlation checks. TRM137 has larger negative excursions (1st percentile −19 mV about its median).
+   - So n = 65 with W not applied to these three records is reported as a **post hoc sensitivity**. Its values are the "W not applied" rows of the prespecified run (only these three records fail W in H1).
+
+**Outcome-linked model output seen:** all Phase 3 results had been seen.

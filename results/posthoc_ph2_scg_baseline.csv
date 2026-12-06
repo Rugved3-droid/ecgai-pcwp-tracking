@@ -1,0 +1,25 @@
+record,cls,patch,leadI,class
+TRM152-RHC1,ventricular-paced,1.02805185,0.738804615,ventricular-paced
+TRM158-RHC2,ventricular-paced,0.8411437,,ventricular-paced
+TRM163-RHC1,ventricular-paced,0.51186955,0.23777086,ventricular-paced
+TRM164-RHC1,sinus,0.6220697150000001,1.0414349999999999,sinus
+TRM166-RHC1,other: complete heart block,1.0121932500000002,,other
+TRM172-RHC1,AF/flutter,0.57872607,0.783199755,AF/flutter
+TRM181-RHC1,ventricular-paced,1.1278514,1.4330417999999998,ventricular-paced
+TRM198-RHC1,sinus,-0.1251770375,-0.15112996,sinus
+TRM203-RHC1,sinus,-0.012671076,-0.488821105,sinus
+TRM215-RHC1,AF/flutter,0.35531738,,AF/flutter
+TRM234-RHC1,ventricular-paced,0.91857685,,ventricular-paced
+TRM243-RHC1,AF/flutter,,1.5571332,AF/flutter
+TRM248-RHC1,sinus,0.93483235,0.75183545,sinus
+TRM253-RHC1,sinus,0.17625804,0.63857405,sinus
+TRM254-RHC1,sinus,0.9805169300000001,,sinus
+TRM255-RHC1,ventricular-paced,0.47898534,0.5630202,ventricular-paced
+TRM267-RHC1,other: junctional,0.66545826,,other
+TRM268-RHC1,sinus,0.817696585,0.69215162,sinus
+TRM272-RHC1,sinus,0.000244408,0.10832933,sinus
+TRM273-RHC1,sinus,0.7340722749999999,0.5943320750000001,sinus
+TRM274-RHC1,sinus,1.07661765,0.563299165,sinus
+TRM276-RHC1,AF/flutter,0.34425768,1.5492318,AF/flutter
+TRM278-RHC1,ventricular-paced,1.0558527,,ventricular-paced
+TRM279-RHC1,sinus,0.129899553,,sinus

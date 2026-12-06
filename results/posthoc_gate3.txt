@@ -1,0 +1,32 @@
+PH1 / PH4: H1 rows (from the prespecified run, results/phase3_h1.csv)
+                       input threshold  n  n_pos  auroc    lo    hi  p_mw  auroc_hr  auroc_hr_age_sex  d_auroc_vs_hr_age_sex   d_lo   d_hi  p_holm
+             patch (primary)       >15 62     33  0.567 0.413 0.709 0.367     0.592             0.718                 -0.150 -0.333  0.031   0.715
+             patch (primary)       >18 62     26  0.569 0.421 0.715 0.358     0.620             0.784                 -0.215 -0.391 -0.020   0.715
+        patch, W not applied       >15 65     34  0.548 0.408 0.684 0.507     0.586             0.716                 -0.168 -0.341  0.014   0.920
+        patch, W not applied       >18 65     27  0.555 0.412 0.697 0.460     0.608             0.779                 -0.224 -0.408 -0.040   0.920
+Mac-Lab lead I (sensitivity)       >15 49     26  0.605 0.440 0.761 0.211     0.477             0.602                  0.003 -0.206  0.214   0.211
+Mac-Lab lead I (sensitivity)       >18 49     23  0.637 0.470 0.790 0.103     0.488             0.704                 -0.067 -0.276  0.141   0.205
+ PH2: baseline student logits by rhythm class (logit for PCWP > 15; threshold P > 0.46 = logit -0.16)
+           rhythm                    source      n  median    q25    q75  share_above_thr
+            sinus             SCG-RHC patch   11.0   0.622  0.065  0.876            1.000
+            sinus    SCG-RHC Mac-Lab lead I    9.0   0.594  0.108  0.692            0.889
+            sinus PTB-XL folds 9-10 student 3342.0  -1.033 -1.582 -0.340            0.197
+            sinus PTB-XL folds 9-10 teacher 3342.0  -1.040 -1.692 -0.285            0.212
+ventricular-paced             SCG-RHC patch    7.0   0.919  0.677  1.042            1.000
+ventricular-paced    SCG-RHC Mac-Lab lead I    4.0   0.651  0.482  0.912            1.000
+ventricular-paced PTB-XL folds 9-10 student   57.0   0.739  0.526  0.955            1.000
+ventricular-paced PTB-XL folds 9-10 teacher   57.0   1.154  0.811  1.387            0.930
+       AF/flutter             SCG-RHC patch    3.0   0.355  0.350  0.467            1.000
+       AF/flutter    SCG-RHC Mac-Lab lead I    3.0   1.549  1.166  1.553            1.000
+       AF/flutter PTB-XL folds 9-10 student  312.0   1.103  0.740  1.437            0.949
+       AF/flutter PTB-XL folds 9-10 teacher  312.0   1.450  0.808  1.823            0.933
+            other             SCG-RHC patch    2.0   0.839  0.752  0.926            1.000
+            other    SCG-RHC Mac-Lab lead I    NaN     NaN    NaN    NaN              NaN
+            other PTB-XL folds 9-10 student  670.0  -0.635 -1.378  0.252            0.367
+            other PTB-XL folds 9-10 teacher  670.0  -0.596 -1.494  0.188            0.348
+SCG-RHC other = TRM166 other: complete heart block, TRM267 other: junctional
+ PH3: H2 primary b -0.0096 (95% CI -0.0305 to 0.0114) logit/mmHg. For a 10 mmHg PCWP fall, delta-logit = -10 b:
+  at the point estimate +0.096; at the upper bound of b (largest fall consistent with the CI) -0.114; at the lower bound +0.305
+  SCG-RHC baseline between-patient SD (patch, n 22): SD 0.390 logit -> upper-bound fall 0.29 SD; point estimate +0.25 SD; lower bound +0.78 SD
+  PTB-XL folds 9-10 NORM-reference SD, student (n 1891): SD 0.551 logit -> upper-bound fall 0.21 SD; point estimate +0.17 SD; lower bound +0.55 SD
+  PTB-XL folds 9-10 NORM-reference SD, teacher (n 1891): SD 0.663 logit -> upper-bound fall 0.17 SD; point estimate +0.14 SD; lower bound +0.46 SD
