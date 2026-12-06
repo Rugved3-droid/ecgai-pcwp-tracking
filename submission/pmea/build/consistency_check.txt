@@ -1,0 +1,9 @@
+1. Number trace: 2 untraced numeric tokens
+   UNTRACED build/supplementary.docx: 2.4
+   UNTRACED manuscript.docx: 248
+2. Set sizes (results file vs manuscript/figure 1 value): H2 primary 22=22 OK; dense 19=19 OK; H1 62=62 OK; S7 12=12 OK; S3 16=16 OK
+   Flow arithmetic (24-2=H2, 72-10=H1, 20-1=dense): OK
+3. Claim scan, phrases exceeding the narrow claim: [('no tracking', 't this n", with the minimum detectable effect, and not as evidence of no tracking'), ('prespecified equivalence margin', ' for the size of effects that could be excluded (lakens 2017), not as prespecified equivalence margin')]
+   Sentences mentioning (not/no) + track(ing), for manual review: 2
+   - A non-significant b was to be reported as "not detected at this n", with the minimum detectable effect, and not as evidence of no tracking.
+   - For ECG-based filling-pressure estimation, a validation of level does not establish tracking.
