@@ -1,0 +1,55 @@
+{
+ "repository": "https://github.com/daphneschles/RHCnet",
+ "pinned_commit": "9c6bc33e9568b5d991854af07e4335293cd77364",
+ "commit_date": "2023-05-18",
+ "refactor_commit": "787aacae50d8e854a6262aa23e7bee7ac8a6959c (2023-05-18, 'corrected dropout bug')",
+ "git_blob_sha1": {
+  "Models/hnet.py": "10d855cf763faa6c261987fa3d527c96b7f5633b",
+  "SavedModels/ecg_supervised_416.h5": "cfe4e6b354dd861996bea5992021ae0d08296006",
+  "SavedModels/trained_model/best_val_weights.pkl": "de4dfa88faed5001a338414fc155cad2077a253b",
+  "Examples/model_loading_demo.ipynb": "3ba3e5fd452bb0527dcb0fd1f3a710b879cf8604"
+ },
+ "sha256": {
+  "ecg_supervised_416.h5": "12fc435c21aa3204c1ce3044154e2dd3abbeb5c1a57ae4ce1ec2d9308696b046",
+  "best_val_weights.pkl": "38414bf44a50b32957c376978435104f49de729d54518abb2db507b79349eed3"
+ },
+ "license": "MIT (Copyright (c) 2021 Daphne Schlesinger): permits use, modification and redistribution, including of derived weights, provided the copyright and permission notice is included. This project redistributes no RHCNet weights; it reconstructs the architecture in src/teacher.py.",
+ "example_outputs_order": [
+  "mPAP>20",
+  "PCWP>15",
+  "PVR>3",
+  "CO"
+ ],
+ "demo_notebook_published": [
+  0.85131407,
+  0.6292422,
+  0.27870268,
+  0.761517
+ ],
+ "reconstructed_relu_restored": [
+  0.8513140678405762,
+  0.6292422413825989,
+  0.2787027359008789,
+  0.7615170478820801
+ ],
+ "reconstructed_maxdiff": 5.590087892581863e-08,
+ "as_released_main": [
+  0.93742,
+  0.99627,
+  0.99166,
+  0.99923
+ ],
+ "ptbxl_1000": {
+  "PCWP>15 above threshold": {
+   "reconstructed": "28.9%",
+   "as_released": "99.9%"
+  },
+  "Spearman of logits reconstructed vs as released": {
+   "mPAP>20": 0.202,
+   "PCWP>15": 0.735,
+   "PVR>3": 0.299,
+   "CO": 0.824
+  },
+  "source": "reports/rhcnet_bug_note.md (Phase 0, seed 20261201)"
+ }
+}

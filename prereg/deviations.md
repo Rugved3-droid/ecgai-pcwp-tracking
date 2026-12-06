@@ -278,3 +278,26 @@ Recorded and committed before any model was run on SJLIFE.
 7. **Range restriction:** teacher logit range, IQR and the number above the threshold. The watch–clinical time gap is reported.
 
 **Outcome-linked model output seen on SJLIFE:** none.
+
+## 14. 2026-12-05: further POST HOC items requested after GATE 3 (not prespecified)
+
+Requested by Rugved Parmar as additions to the post hoc set of item 11, after all Phase 3 results had been seen. Script: `src/posthoc2.py`; output: `results/posthoc2.txt`. Reported separately from the prespecified results.
+1. **PTB-XL sinus rhythm by structural label** against SCG-RHC sinus: the "PTB-XL structural-label sinus comparison" requested before Phase 4.
+2. **12-lead teacher check:**
+   - SCG-RHC procedures with all 12 standard leads available: 4 of 83 (TRM137, TRM159, TRM201, TRM222); **0 of the 24 pair candidates**.
+   - So the teacher could not be run on the same patients and windows as the student.
+3. **H2 primary, further analyses:**
+   - the model without ΔHR, and unadjusted;
+   - counts of falls and rises, post minus pre;
+   - leave-one-patient-out influence on b;
+   - per-patient values for the scatter figure.
+4. **Wording correction** to `reports/phase3_posthoc.md` PH2 and PH3:
+   - the CI limits a **concordant** score decrease to about 0.11 logit per 10 mmHg fall, and does **not** exclude a **discordant** rise of up to about 0.31 logit;
+   - the 1.6-logit sinus shift is not explained by rhythm and is not patch-specific; its cause is unresolved.
+5. **RHCNet:**
+   - pinned to GitHub `daphneschles/RHCnet` HEAD `9c6bc33` (2023-05-18); git blob hashes of `hnet.py`, both weight files and the demo notebook match the local copy;
+   - as-released vs reconstructed fixture in `results/rhcnet_fixture.json`;
+   - license MIT: modification and redistribution are permitted with the notice. No weights are redistributed.
+- **Item 4 of the earlier request (a new human re-read packet) was cancelled** by Rugved Parmar and not built.
+
+**Outcome-linked model output seen:** all Phase 3 results.

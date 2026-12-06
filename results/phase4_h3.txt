@@ -1,0 +1,10 @@
+H3 SJLIFE: n 243 pairs (243 participants); sex {'Male': 122, 'Female': 121}; age median 35 (range 22-69)
+watch-clinical gap: median 66 min; > 120 min 4
+Range restriction: teacher logit median -1.33 (IQR -1.76 to -0.77; range -2.84 to 1.27); above threshold (P > 0.46): 11 of 243
+Student logits: clinical lead I median -1.47, watch median -0.89
+Noise floor (PTB-XL teacher repeat ECG, bp): ICC(3,1) 0.755 (0.730-0.778); kappa 0.608
+
+                              comparison   n  ICC31  ICC_lo  ICC_hi  spearman  sp_lo  sp_hi  kappa  k_lo  k_hi  mean_diff  loa_lo  loa_hi  pos_first  pos_second
+      student clinical lead I vs teacher 243  0.835   0.782   0.876     0.801  0.739  0.851  0.524 0.194 0.759     -0.067  -0.810   0.677         11          11
+                student watch vs teacher 243  0.646   0.530   0.736     0.622  0.524  0.703  0.337 0.168 0.497      0.427  -0.715   1.568         41          11
+student watch vs student clinical lead I 243  0.678   0.576   0.763     0.643  0.545  0.726  0.379 0.204 0.529      0.493  -0.567   1.554         41          11

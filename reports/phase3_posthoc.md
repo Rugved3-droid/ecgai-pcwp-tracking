@@ -45,6 +45,9 @@ Logit for PCWP > 15. The threshold P > 0.46 corresponds to a logit of −0.16.
 - **Paced rhythm is not shifted:** SCG-RHC paced ECGs (0.92 patch, 0.65 lead I) sit where PTB-XL paced ECGs do (0.74).
 - **AF/flutter is inconsistent:** patch 0.36 vs lead I 1.55, both with n = 3.
 - **Overall:** part of the "all above threshold" observation is case mix (paced and AF ECGs are high in PTB-XL too). The rest, in sinus rhythm, is a shift that appears on both patch and lead I.
+- **Correction (deviation 14):** the 1.6-logit sinus shift is **not explained by rhythm** and is **not patch-related**; its cause is unresolved.
+  - PTB-XL sinus ECGs with structural labels fall in the same range (CLBBB median 0.64; any H4 structural label −0.05; `results/posthoc2.txt` P1).
+  - So structural case mix remains possible but is not shown.
 
 ## PH3. The H2 primary CI in interpretable units
 
@@ -63,9 +66,10 @@ Logit for PCWP > 15. The threshold P > 0.46 corresponds to a logit of −0.16.
 | PTB-XL folds 9–10 NORM reference, student (n 1,891) | 0.55 | **0.21 SD** | +0.17 SD | +0.55 SD |
 | PTB-XL NORM reference, teacher (n 1,891) | 0.66 | 0.17 SD | +0.14 SD | +0.46 SD |
 
-**Reading:**
-- The data exclude a tracking response larger than about **0.2–0.3 SD of the output per 10 mmHg fall**, under the primary model at n 22.
-- They do not exclude smaller falls, or a rise of up to about 0.5–0.8 SD.
+**Reading** (wording corrected 2026-12-05, deviation 14):
+- **Direction:** post minus pre. For a 10 mmHg PCWP fall, the 95% CI limits a **concordant** score decrease to about **0.11 logit** (0.29 SD between patients; 0.21 SD of the PTB-XL normal reference).
+- **What it does not exclude:** a **discordant** rise of up to about **0.31 logit** (0.78 SD; 0.55 SD).
+- **Scope:** this holds under the primary model at n 22. It is not a pressure-error estimate.
 
 ## PH4. H1 wrap-rule sensitivity
 

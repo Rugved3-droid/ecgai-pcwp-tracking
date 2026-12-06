@@ -1,0 +1,19 @@
+P1 PTB-XL folds 9-10 sinus rhythm by structural label vs SCG-RHC sinus (student logit for PCWP>15)
+                        group    n  student_median  student_q25  student_q75  teacher_median  share_above
+      NORM only (no H4 label) 1640          -1.456       -1.772       -1.003          -1.532        0.018
+                          LVH  298          -0.220       -1.025        0.302          -0.273        0.466
+                      LAO/LAE   67           0.150       -0.510        0.581          -0.124        0.597
+                        CLBBB   66           0.636        0.378        0.883           0.530        0.985
+                        LVOLT   23          -0.575       -0.995       -0.356          -0.756        0.174
+      any structural H4 label  424          -0.045       -0.859        0.442          -0.111        0.528
+                    all sinus 3342          -1.033       -1.582       -0.340          -1.040        0.197
+         SCG-RHC sinus, patch   11           0.622        0.065        0.876             NaN          NaN
+SCG-RHC sinus, Mac-Lab lead I    9           0.594        0.108        0.692             NaN          NaN
+ P2 SCG-RHC procedures 83: with I and II 62; with all six precordial channels 4; all 12 standard leads available (channels present) 4 (TRM137-RHC1, TRM159-RHC1, TRM201-RHC1, TRM222-RHC1).
+   Among the 24 two-state pair candidates: all 12 available in 0; precordial channels present: {'TRM152-RHC1': 1, 'TRM158-RHC2': 1, 'TRM163-RHC1': 1, 'TRM164-RHC1': 1, 'TRM166-RHC1': 1, 'TRM172-RHC1': 1, 'TRM181-RHC1': 1, 'TRM198-RHC1': 1, 'TRM203-RHC1': 1, 'TRM215-RHC1': 1, 'TRM234-RHC1': 1, 'TRM243-RHC1': 1, 'TRM248-RHC1': 0, 'TRM253-RHC1': 1, 'TRM254-RHC1': 1, 'TRM255-RHC1': 1, 'TRM267-RHC1': 1, 'TRM268-RHC1': 1, 'TRM272-RHC1': 1, 'TRM273-RHC1': 1, 'TRM274-RHC1': 1, 'TRM276-RHC1': 1, 'TRM278-RHC1': 5, 'TRM279-RHC1': 4}
+   -> the 12-lead teacher check on the same patients and windows as the student is not possible (fewer than the 3 pairs needed even for a description).
+ P3a H2 without dHR (n 22): b -0.0108 (95% CI -0.0316 to 0.0101), p 0.292
+     unadjusted (dPCWP only): b -0.0036 (95% CI -0.0194 to 0.0122), p 0.636
+P3b PCWP (post minus pre): fell 20, rose 1, unchanged 1; student logit (post minus pre): fell 10, rose 12; both fell (concordant) 10
+P3c leave-one-patient-out b: min -0.0182 (TRM272-RHC1), max -0.0056 (TRM267-RHC1); CI excludes 0 in 0 of 22; b > 0 in 0
+ P4 RHCNet fixture written: results/rhcnet_fixture.json
